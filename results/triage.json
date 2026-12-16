@@ -1,0 +1,42 @@
+{
+  "threshold": 0.45,
+  "validation_target_met": true,
+  "synthetic_training_negatives": 18,
+  "ml": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "confusion": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "n": 8,
+    "brier": 0.13995626278546985
+  },
+  "combined": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "confusion": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "n": 8,
+    "brier": 0.13995626278546985
+  },
+  "errors": []
+}

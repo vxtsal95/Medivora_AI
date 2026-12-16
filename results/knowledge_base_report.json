@@ -1,0 +1,72 @@
+{
+    "collection": "medical",
+    "total_chunks": 89,
+    "unique_ids": 89,
+    "duplicate_texts": 0,
+    "total_topics": 15,
+    "topic_distribution": {
+        "diabetes": 8,
+        "highbloodpressure": 5,
+        "asthma": 7,
+        "anemia": 2,
+        "heartdiseases": 6,
+        "stroke": 9,
+        "cholesterol": 9,
+        "obesity": 6,
+        "pneumonia": 9,
+        "kidneydiseases": 2,
+        "migraine": 7,
+        "allergy": 1,
+        "dehydration": 5,
+        "influenza": 6,
+        "sleepdisorders": 7
+    },
+    "total_sources": 15,
+    "sources": [
+        "https://medlineplus.gov/allergy.html",
+        "https://medlineplus.gov/anemia.html",
+        "https://medlineplus.gov/asthma.html",
+        "https://medlineplus.gov/cholesterol.html",
+        "https://medlineplus.gov/dehydration.html",
+        "https://medlineplus.gov/diabetes.html",
+        "https://medlineplus.gov/heartdiseases.html",
+        "https://medlineplus.gov/highbloodpressure.html",
+        "https://medlineplus.gov/influenza.html",
+        "https://medlineplus.gov/kidneydiseases.html",
+        "https://medlineplus.gov/migraine.html",
+        "https://medlineplus.gov/obesity.html",
+        "https://medlineplus.gov/pneumonia.html",
+        "https://medlineplus.gov/sleepdisorders.html",
+        "https://medlineplus.gov/stroke.html"
+    ],
+    "missing_metadata": 0,
+    "retrieval_tests": [
+        {
+            "question": "What is diabetes?",
+            "expected_topic": "diabetes",
+            "passed": true
+        },
+        {
+            "question": "What is hypertension?",
+            "expected_topic": "highbloodpressure",
+            "passed": true
+        },
+        {
+            "question": "What is asthma?",
+            "expected_topic": "asthma",
+            "passed": true
+        },
+        {
+            "question": "What is anemia?",
+            "expected_topic": "anemia",
+            "passed": true
+        },
+        {
+            "question": "What is pneumonia?",
+            "expected_topic": "pneumonia",
+            "passed": true
+        }
+    ],
+    "tests_passed": 5,
+    "total_tests": 5
+}

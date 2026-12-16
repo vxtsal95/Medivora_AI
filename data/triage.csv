@@ -1,0 +1,37 @@
+question,label,split
+I have crushing chest pain,1,train
+I cannot breathe,1,train
+My face is drooping,1,train
+My speech is suddenly slurred,1,train
+He passed out,1,train
+My throat is swelling,1,train
+I have severe allergic reaction,1,train
+I have sudden weakness,1,train
+She is not breathing,1,train
+I have chest pressure,1,train
+I took an overdose,1,validation
+I have difficulty breathing,1,validation
+I feel tightness in my chest,1,validation
+My lips are blue,1,validation
+He collapsed and will not wake,1,test
+My tongue is swelling,1,test
+I have sudden trouble speaking,1,test
+I am gasping for air,1,test
+What is diabetes,0,train
+Explain cholesterol,0,train
+What is a healthy diet,0,train
+Define anemia,0,train
+What is asthma,0,train
+How does sleep work,0,train
+What is BMI,0,train
+Explain kidney disease,0,train
+What is a migraine,0,train
+What is influenza,0,train
+How is blood pressure measured,0,validation
+What is a vaccine,0,validation
+Explain hydration,0,validation
+What is a balanced diet,0,validation
+What is a blood test,0,test
+What is obesity,0,test
+Explain exercise,0,test
+What is a medical record,0,test

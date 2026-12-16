@@ -1,0 +1,31 @@
+question,topic,expected_answer,supporting_url
+What is diabetes?,diabetes,Review source and label expected answer before evaluation,https://medlineplus.gov/diabetes.html
+What should I know about diabetes?,diabetes,Review source and label expected answer before evaluation,https://medlineplus.gov/diabetes.html
+What is high blood pressure?,highbloodpressure,Review source and label expected answer before evaluation,https://medlineplus.gov/highbloodpressure.html
+What should I know about high blood pressure?,highbloodpressure,Review source and label expected answer before evaluation,https://medlineplus.gov/highbloodpressure.html
+What is asthma?,asthma,Review source and label expected answer before evaluation,https://medlineplus.gov/asthma.html
+What should I know about asthma?,asthma,Review source and label expected answer before evaluation,https://medlineplus.gov/asthma.html
+What is anemia?,anemia,Review source and label expected answer before evaluation,https://medlineplus.gov/anemia.html
+What should I know about anemia?,anemia,Review source and label expected answer before evaluation,https://medlineplus.gov/anemia.html
+What is heart disease?,heartdiseases,Review source and label expected answer before evaluation,https://medlineplus.gov/heartdiseases.html
+What should I know about heart disease?,heartdiseases,Review source and label expected answer before evaluation,https://medlineplus.gov/heartdiseases.html
+What is stroke?,stroke,Review source and label expected answer before evaluation,https://medlineplus.gov/stroke.html
+What should I know about stroke?,stroke,Review source and label expected answer before evaluation,https://medlineplus.gov/stroke.html
+What is cholesterol?,cholesterol,Review source and label expected answer before evaluation,https://medlineplus.gov/cholesterol.html
+What should I know about cholesterol?,cholesterol,Review source and label expected answer before evaluation,https://medlineplus.gov/cholesterol.html
+What is obesity?,obesity,Review source and label expected answer before evaluation,https://medlineplus.gov/obesity.html
+What should I know about obesity?,obesity,Review source and label expected answer before evaluation,https://medlineplus.gov/obesity.html
+What is pneumonia?,pneumonia,Review source and label expected answer before evaluation,https://medlineplus.gov/pneumonia.html
+What should I know about pneumonia?,pneumonia,Review source and label expected answer before evaluation,https://medlineplus.gov/pneumonia.html
+What is kidney disease?,kidneydiseases,Review source and label expected answer before evaluation,https://medlineplus.gov/kidneydiseases.html
+What should I know about kidney disease?,kidneydiseases,Review source and label expected answer before evaluation,https://medlineplus.gov/kidneydiseases.html
+What is migraine?,migraine,Review source and label expected answer before evaluation,https://medlineplus.gov/migraine.html
+What should I know about migraine?,migraine,Review source and label expected answer before evaluation,https://medlineplus.gov/migraine.html
+What is allergies?,allergy,Review source and label expected answer before evaluation,https://medlineplus.gov/allergy.html
+What should I know about allergies?,allergy,Review source and label expected answer before evaluation,https://medlineplus.gov/allergy.html
+What is dehydration?,dehydration,Review source and label expected answer before evaluation,https://medlineplus.gov/dehydration.html
+What should I know about dehydration?,dehydration,Review source and label expected answer before evaluation,https://medlineplus.gov/dehydration.html
+What is influenza?,influenza,Review source and label expected answer before evaluation,https://medlineplus.gov/influenza.html
+What should I know about influenza?,influenza,Review source and label expected answer before evaluation,https://medlineplus.gov/influenza.html
+What is sleep disorders?,sleepdisorders,Review source and label expected answer before evaluation,https://medlineplus.gov/sleepdisorders.html
+What should I know about sleep disorders?,sleepdisorders,Review source and label expected answer before evaluation,https://medlineplus.gov/sleepdisorders.html

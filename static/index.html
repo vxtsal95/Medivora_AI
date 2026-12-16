@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medivora AI</title>
+<style>
+:root{--nav:#102c3b;--ink:#183543;--muted:#647985;--accent:#087f79;--line:#dce8e9;--bg:#f2f7f7}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;display:flex}aside{width:246px;flex-shrink:0;background:var(--nav);color:white;padding:28px 18px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:7px}aside h2{font-size:23px;margin:0 8px;color:white!important;letter-spacing:-1px}aside a{display:block;padding:13px 14px;color:#c4d8df;text-decoration:none;border-radius:9px}aside a:hover,aside a:focus-visible{background:#ffffff15;color:white}aside a:first-of-type{background:#ffffff13;color:white}aside button{margin-top:auto;background:#ffffff12;border:1px solid #ffffff25}main{flex:1;min-width:0;padding:32px clamp(18px,3vw,48px);max-width:1600px}h1{font-size:clamp(26px,3vw,38px);letter-spacing:-1.5px;margin:8px 0;line-height:1.2}h2{font-size:20px;letter-spacing:-.4px;margin:0 0 12px}h3{margin:0 0 8px}p{margin:8px 0 16px}small,.muted{color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase}.grid{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:20px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #153b4610;margin-bottom:20px;scroll-margin-top:20px}form .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #ccdce0;background:#fbfdfd;color:var(--ink);border-radius:9px;margin:5px 0 14px;font:inherit}input:focus,textarea:focus,select:focus{outline:2px solid #52b9af;outline-offset:1px}textarea{resize:vertical}button{background:var(--accent);color:white;border:1px solid transparent;border-radius:9px;padding:10px 14px;cursor:pointer;margin:3px 3px 3px 0;font:600 13px system-ui;min-height:40px}button:hover{filter:brightness(.94)}button:focus-visible,a:focus-visible{outline:3px solid #65c7bf;outline-offset:3px}button:disabled{opacity:.55;cursor:wait}label{font-size:13px;font-weight:600}.secondary,.chip{background:#edf7f5;color:#126d66;border-color:#d2e8e4}.chip{font-size:12px;min-height:32px;padding:7px 10px}.banner{background:linear-gradient(110deg,#103d49,#087f79);color:white;padding:28px 30px;position:relative;overflow:hidden}.banner:after{content:'+';position:absolute;right:30px;top:-85px;font-size:260px;font-weight:200;color:#ffffff12;pointer-events:none}.banner h2{font-size:26px}.banner small{color:#d4f1ec}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:20px}.metric{background:white;border:1px solid var(--line);border-radius:13px;padding:15px 18px}.metric strong{display:block;font-size:20px}.metric small{font-size:12px}.section-tag{display:block;color:var(--accent);font-size:11px;letter-spacing:1.3px;font-weight:750;margin-bottom:8px}.answer-wrap{margin-top:16px;background:#f5f9f9;border:1px solid var(--line);border-radius:12px;padding:17px;min-height:130px}#answer{line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}#sources p{margin:8px 0;padding:8px 10px;background:white;border:1px solid var(--line);border-radius:8px}#sources a{overflow-wrap:anywhere;color:#087f79}.risk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}.risk-card,.comparison,.difference{background:#f7fafb;border:1px solid var(--line);border-radius:12px;padding:14px}.risk-label{font-weight:650;font-size:13px}.risk-value{font-size:28px;font-weight:750;margin:10px 0}.lr{color:#3565a9}.gb{color:#087f79}.track{height:9px;background:#dce8e9;border-radius:10px;overflow:hidden}.fill{height:100%;border-radius:10px;transition:width .5s}.lr-bar{background:#3565a9}.gb-bar{background:#087f79}.comparison,.difference,.warning{margin-top:14px}.chart-label,.axis{display:flex;justify-content:space-between;gap:8px;margin:12px 0 6px;font-size:13px}.axis{color:var(--muted);font-size:11px}.difference strong{display:block;font-size:22px}.warning,.error{padding:12px;border-radius:8px;background:#fff7e8;color:#854c13;border-left:3px solid #d79a35;line-height:1.5;margin-top:12px}.warning{font-size:13px}.side-label{margin:22px 14px 5px;font-size:10px;letter-spacing:1.5px;color:#8db2be}.brand-sub{margin:0 9px;color:#a4c5cd;font-size:11px}.privacy{font-size:12px;color:var(--muted)}footer{font-size:12px;color:var(--muted);padding:8px 0 20px} @media(max-width:1050px){aside{width:200px}.grid{grid-template-columns:1fr}}@media(max-width:700px){body{display:block}aside{position:static;width:100%;height:auto;padding:16px;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center}aside h2{width:100%}aside a{font-size:12px;padding:8px}aside button{margin:0}.side-label,.brand-sub{display:none}main{padding:16px}.metrics{gap:8px}.metric{padding:10px}.metric strong{font-size:15px}.card{padding:17px}}@media(max-width:400px){.risk-grid,form .grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<aside>
+<h2 style="color:#4565e9">✚ Medivora AI</h2><div class="brand-sub">Medical knowledge intelligence</div><div class="side-label">WORKSPACE</div>
+<a href="#dashboard">▦ Dashboard</a><a href="#profile">♙ Patient Digital Twin</a><a href="#assistant">✦ AI Health Assistant</a><a href="#risk">♡ Risk Analysis</a><a href="/docs">▤ API Documentation</a>
+<button onclick="localStorage.removeItem('token');location.reload()">Clear session</button>
+</aside>
+<main id="dashboard">
+<small class="eyebrow">Workspace / Overview</small><h1>Welcome to Medivora AI</h1><p>Educational health information · Not a diagnostic system</p>
+<div class="card banner"><div class="eyebrow">Research prototype · Educational use</div><h2>Medical intelligence, made accessible.</h2><small>Explore source-grounded answers, patient context and experimental model estimates in one workspace.</small></div><div class="metrics"><div class="metric"><small>Knowledge engine</small><strong>Medical RAG</strong></div><div class="metric"><small>Interaction</small><strong>Text + Voice</strong></div><div class="metric"><small>Risk analysis</small><strong>2 ML models</strong></div></div>
+<div class="grid"><section>
+<div class="card" id="profile"><span class="section-tag">01 / PATIENT CONTEXT</span><h2>Patient Digital Twin</h2><p class="privacy">Use fictional patient information for this demonstration.</p>
+<form id="form"><div class="grid">
+<label>Age<input name="age" type="number" value="45" required></label>
+<label>Dataset sex coding<select name="sex"><option value="0">Female (0)</option><option value="1">Male (1)</option></select></label>
+<label>Systolic BP (mmHg)<input name="trestbps" type="number" value="120" required></label>
+<label>Cholesterol (mg/dL)<input name="chol" type="number" value="180" required></label>
+<label>Heart rate (optional)<input name="heart_rate" type="number"></label>
+<label>BMI (optional)<input name="bmi" type="number" step="any"></label></div>
+<label>Conditions<input name="conditions"></label><label>Medications<input name="medications"></label>
+<button type="submit">Save profile</button><button class="secondary" type="button" onclick="newProfile()">New profile</button></form><small id="notice" role="status"></small></div>
+<div class="card" id="risk"><span class="section-tag">02 / MODEL LAB</span><h2>Experimental Risk Analysis</h2><p class="muted">Compare machine learning model estimates</p><button id="riskButton" onclick="risk()">Compare models</button><div id="riskout" role="status">No estimate yet.</div></div>
+</section><section>
+<div class="card" id="assistant"><span class="section-tag">03 / KNOWLEDGE ASSISTANT</span><h2>AI Health Assistant</h2><p><small>Use fictional data for this demo. Questions may be sent to Groq; browser speech may use a remote service.</small></p>
+<label><input type="checkbox" id="personalize" style="width:auto"> Include relevant saved profile values locally (optional)</label><div class="privacy">Try a sample question</div><div id="samples"><button type="button" class="chip">What is diabetes?</button><button type="button" class="chip">What is hypertension?</button><button type="button" class="chip">What are asthma symptoms?</button></div><label for="question">Your medical question</label><textarea id="question" rows="4" placeholder="What is high blood pressure?"></textarea><button id="askButton" onclick="ask()">Ask AI</button><button class="secondary" onclick="listen()">🎙 Speak</button><button class="secondary" onclick="speak()">▶ Read answer</button><p id="voiceStatus" role="status"></p><div class="answer-wrap"><span class="section-tag">ASSISTANT RESPONSE</span><div id="answer" role="status">Create a profile to begin.</div><div id="sources"></div></div></div>
+<div class="card"><h3>Safety controls</h3><p>Emergency screening runs before retrieval or cached answers. For urgent symptoms, contact local emergency services.</p></div>
+</section></div><footer>Medivora AI · Educational research prototype · Not a substitute for professional medical care.</footer></main>
+<script>
+let token = localStorage.getItem('token') || '', last = '', voice = false;
+const $ = id => document.getElementById(id);
+function message(id, text, error=false) {
+    $(id).textContent = text;
+    $(id).classList.toggle('error', error);
+}
+async function api(path, method='GET', body) {
+    const r = await fetch(path, {method, headers:{'Content-Type':'application/json', Authorization:'Bearer '+token}, body:body === undefined ? undefined : JSON.stringify(body)});
+    if (!r.ok) {
+        const raw = await r.text();
+        if (r.status === 401) throw Error('Please save or reload your patient profile first.');
+        if (r.status === 422) {
+            if (path === '/ask') throw Error('Please enter a valid medical question.');
+            throw Error('Please check your input and try again.');
+        }
+        if (r.status >= 500) throw Error('Service unavailable. Please try again later.');
+        let detail;
+        try { detail = JSON.parse(raw).detail; } catch (_) {}
+        throw Error(typeof detail === 'string' ? detail : 'Request failed. Please try again.');
+    }
+    return r;
+}
+async function load() {
+    if (!token) return;
+    try {
+        const p = await (await api('/profile')).json();
+        for (const k in p) if ($('form').elements[k]) $('form').elements[k].value = p[k] ?? '';
+        message('notice','Profile loaded');
+    } catch(e) { message('notice',e.message,true); }
+}
+function newProfile() {
+    $('personalize').checked=false; token=''; localStorage.removeItem('token'); $('form').reset(); last=''; voice=false;
+    $('question').value=''; $('sources').replaceChildren();
+    message('notice','New profile ready'); message('riskout','No estimate yet.'); message('answer','Create a profile to begin.'); message('voiceStatus','');
+}
+$('form').onsubmit = async e => {
+    e.preventDefault();
+    const p = Object.fromEntries(new FormData(e.target));
+    for (const k of ['age','sex','trestbps','chol','heart_rate','bmi']) p[k] = p[k] === '' ? null : Number(p[k]);
+    try {
+        const r = await (await api('/profile',token?'PUT':'POST',p)).json();
+        if(r.token){token=r.token;localStorage.setItem('token',token);}
+        message('notice','Profile saved'); message('riskout','No estimate yet.');
+    } catch(e){message('notice',e.message,true);}
+};
+async function ask() {
+    if ($('askButton').disabled) return;
+    const question = $('question').value.trim();
+    const fromVoice = voice; voice=false; last=''; $('sources').replaceChildren();
+    if (!question){message('answer','Please enter or speak a medical question.',true);$('question').focus();return;}
+    $('askButton').disabled=true;
+    try {
+        message('answer','Retrieving evidence…');
+        const r = await (await api('/ask','POST',{question,voice:fromVoice,personalize:$('personalize').checked})).json();
+        last = typeof r.answer === 'string' ? r.answer : '';
+        message('answer',last || 'No answer available.');
+        for(const c of (Array.isArray(r.citations)?r.citations:[])) {
+            const p=document.createElement('p');
+            try {
+                const url=new URL(c.url);
+                if(!['https:','http:'].includes(url.protocol)) continue;
+                const a=document.createElement('a');a.href=url.href;a.textContent=c.title||url.hostname;a.target='_blank';a.rel='noopener noreferrer';p.append(a);$('sources').append(p);
+            } catch(_) {}
+        }
+    } catch(e){message('answer',e.message,true);} finally{$('askButton').disabled=false;}
+}
+function listen(){
+    const R=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!R){message('voiceStatus','Speech recognition unavailable; use Chrome or Edge.',true);return;}
+    const r=new R();r.lang='en-US';
+    r.onresult=e=>{$('question').value=e.results[0][0].transcript;voice=true;message('voiceStatus','Transcript captured');ask();};
+    r.onerror=e=>message('voiceStatus','Speech recognition: '+e.error,true);
+    try{r.start();}catch(e){message('voiceStatus',e.message,true);}
+}
+async function speak(){
+    if(!last){message('voiceStatus','Ask a question before reading an answer.',true);return;}
+    let u;
+    try{const r=await api('/speak','POST',{text:last});u=URL.createObjectURL(await r.blob());const a=new Audio(u);a.onended=a.onerror=()=>URL.revokeObjectURL(u);await a.play();}
+    catch(e){if(u)URL.revokeObjectURL(u);message('voiceStatus',e.message,true);}
+}
+function renderRiskResults(data){
+    const lr=data?.estimates?.lr,gb=data?.estimates?.gb;
+    if(![lr,gb].every(v=>Number.isFinite(v)&&v>=0&&v<=1)){message('riskout','Unable to calculate model estimates. Please try again.',true);return;}
+    const l=(lr*100).toFixed(2),g=(gb*100).toFixed(2),diff=(Math.abs(lr-gb)*100).toFixed(2);
+    $('riskout').classList.remove('error');
+    const track=(v,cls)=>`<div class="track" role="progressbar" aria-label="Classification probability" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}"><div class="fill ${cls}" style="width:${v}%"></div></div>`;
+    $('riskout').innerHTML=`<div class="risk-grid">
+        <div class="risk-card"><div class="risk-label">Logistic Regression</div><div class="risk-value lr">${l}%</div>${track(l,'lr-bar')}<small>Classification probability</small></div>
+        <div class="risk-card"><div class="risk-label">Gradient Boosting</div><div class="risk-value gb">${g}%</div>${track(g,'gb-bar')}<small>Classification probability</small></div>
+        </div><div class="comparison"><strong>Model comparison</strong>
+        <div class="chart-label"><span>Logistic Regression</span><strong>${l}%</strong></div>${track(l,'lr-bar')}
+        <div class="chart-label"><span>Gradient Boosting</span><strong>${g}%</strong></div>${track(g,'gb-bar')}
+        <div class="axis"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
+        <div class="difference"><small>Difference between model estimates</small><strong>${diff} percentage points</strong></div>
+        <div class="warning"><strong>Medical disclaimer</strong><div id="riskWarning"></div></div>`;
+    $('riskWarning').textContent='Experimental dataset classification probabilities, not future risk or diagnosis.';
+}
+async function risk(){
+    $('riskButton').disabled=true;
+    try{message('riskout','Calculating model estimates…');renderRiskResults(await(await api('/risk')).json());}
+    catch(e){message('riskout',e.message,true);}finally{$('riskButton').disabled=false;}
+}
+document.querySelectorAll("#samples button").forEach(b=>b.addEventListener("click",()=>{$("question").value=b.textContent;voice=false;$("question").focus();}));
+load();
+</script>
+</body>
+</html>

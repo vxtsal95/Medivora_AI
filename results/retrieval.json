@@ -1,0 +1,1627 @@
+{
+  "n": 30,
+  "topic_hit_at_5": 1.0,
+  "mrr": 1.0,
+  "details": [
+    {
+      "question": "What is diabetes?",
+      "topic": "diabetes",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/diabetes.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "topic": "diabetes",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "id": "51dea16188e3b1d8de74b0b4d73a048801669cbab5b02daa48366dabca5b82aa",
+          "text": "What is diabetes? Diabetes, also known as diabetes mellitus, is a disease in which your blood glucose , or blood sugar, levels are too high. Glucose is your body's main source of energy. Your body can make glucose, but it also comes from the food you eat. Insulin is a hormone made by your pancreas. Insulin helps move glucose from your bloodstream into your cells, where it can be used for energy. If you have diabetes, your body can't make insulin, can't use insulin as well as it should, or both. Too much glucose stays in your blood and doesn't reach your cells. This can cause glucose levels to get too high. Over time, high blood glucose levels can lead to serious health conditions . But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different",
+          "score": 0.7011707425117493
+        },
+        {
+          "topic": "diabetes",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "updated": "unknown",
+          "id": "c25c22ef8de9b1f80b1d07f55373569a196bcc8e89715b21f4bdcd5d54f0b990",
+          "text": "to serious health conditions . But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different types of diabetes: Type 1 diabetes . If you have type 1 diabetes, your body makes little or no insulin. It happens when your immune system attacks and destroys the cells that produce insulin. Type 2 diabetes . This is the most common form of diabetes. If you have type 2 diabetes, your body may still be able to make insulin, but your cells don't respond well to insulin. They can't easily take up enough glucose from your blood. Gestational diabetes . This is a form of diabetes that develops during pregnancy. It happens when your body can't make the extra insulin it needs during pregnancy. What causes diabetes? The different types of diabetes have different causes: Researchers think type",
+          "score": 0.5492373704910278
+        },
+        {
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "topic": "diabetes",
+          "id": "16e7c26a11b54c330b099b8b9c9add534b261ead42effb0ecb2f2b9ec8fad861",
+          "text": "most often starts in childhood. Having a parent or sibling with type 1 diabetes may increase your chance of developing it. You are at higher risk of developing type 2 diabetes if you: Are overweight or have obesity. Are over age 35. Children, teenagers, and younger adults can get diabetes, but it is more common in middle-aged and older adults. Have a family history of diabetes. Have prediabetes . This means that your blood glucose is higher than normal, but it's not high enough to be called diabetes. Had gestational diabetes. Have given birth to a baby weighing 9 pounds or more. Are African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander. Are not physically active. Have certain other health conditions, such as high blood pressure or polycystic ovary syndrome (PCOS). You are at higher risk of developing gestational diabetes if you: Are overweight or have obesity. Have a",
+          "score": 0.5174355506896973
+        },
+        {
+          "url": "https://medlineplus.gov/diabetes.html",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "updated": "unknown",
+          "topic": "diabetes",
+          "id": "91d7f3c675fb80df89b45be1fc9e2d994f434ba51d2c86598e21191395ae96e3",
+          "text": "during pregnancy. It happens when your body can't make the extra insulin it needs during pregnancy. What causes diabetes? The different types of diabetes have different causes: Researchers think type 1 diabetes is caused by genes and factors in the environment that might trigger the disease. Type 2 diabetes is caused by several factors, including lifestyle factors and genes . The lifestyle factors include not being physically active and being overweight or having obesity . Researchers think gestational diabetes is caused by the hormonal changes of pregnancy along with genetic and lifestyle factors. Who is more likely to develop diabetes? The different types of diabetes have different risk factors: You can develop type 1 diabetes at any age, but it most often starts in childhood. Having a parent or sibling with type 1 diabetes may increase your chance of developing it. You are at higher risk of developing type 2",
+          "score": 0.5097060203552246
+        },
+        {
+          "topic": "diabetes",
+          "updated": "unknown",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "id": "718c8cb77380197f9f16d40c4f070db44df1ac4277850b43cf7e11cd7f8f220d",
+          "text": "health conditions, such as high blood pressure or polycystic ovary syndrome (PCOS). You are at higher risk of developing gestational diabetes if you: Are overweight or have obesity. Have a family history of diabetes. Had gestational diabetes in a previous pregnancy. Have given birth to a baby weighing 9 pounds or more. Have polycystic ovary syndrome (PCOS). Are African American, Hispanic/Latino, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander. What are the symptoms of diabetes? The symptoms of diabetes may include: Feeling very thirsty Feeling very hungry Urinating (peeing) more often, including at night Fatigue Blurry vision Numbness or tingling in the feet or hands Sores that do not heal Losing weight without trying But it's important to know that your symptoms may vary, depending on which type you have: The symptoms of type 1 diabetes usually come on quickly and can be severe. With type 2 diabetes, the",
+          "score": 0.4862830638885498
+        }
+      ]
+    },
+    {
+      "question": "What should I know about diabetes?",
+      "topic": "diabetes",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/diabetes.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/diabetes.html",
+          "topic": "diabetes",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "updated": "unknown",
+          "id": "51dea16188e3b1d8de74b0b4d73a048801669cbab5b02daa48366dabca5b82aa",
+          "text": "What is diabetes? Diabetes, also known as diabetes mellitus, is a disease in which your blood glucose , or blood sugar, levels are too high. Glucose is your body's main source of energy. Your body can make glucose, but it also comes from the food you eat. Insulin is a hormone made by your pancreas. Insulin helps move glucose from your bloodstream into your cells, where it can be used for energy. If you have diabetes, your body can't make insulin, can't use insulin as well as it should, or both. Too much glucose stays in your blood and doesn't reach your cells. This can cause glucose levels to get too high. Over time, high blood glucose levels can lead to serious health conditions . But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different",
+          "score": 0.6781368851661682
+        },
+        {
+          "updated": "unknown",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "topic": "diabetes",
+          "id": "42419d2c50701713b192fd15a14bb76837c20ac1acfb38fca552b55ecaf02d9c",
+          "text": "that your symptoms may vary, depending on which type you have: The symptoms of type 1 diabetes usually come on quickly and can be severe. With type 2 diabetes, the symptoms often develop slowly, over several years. The symptoms can be so mild that you might not even notice them. Gestational diabetes often has no symptoms. If you do have symptoms, they may be mild. If you are pregnant, you will usually be screened for this condition between 24 and 28 weeks of pregnancy. How is diabetes diagnosed? To find out if you have diabetes, your health care provider will use one or more glucose blood tests . There are several types, including the A1C test . What are the treatments for diabetes? Treatment for diabetes involves managing your blood glucose levels: If you have type 1 diabetes, you will need to take daily doses of insulin, either by injection",
+          "score": 0.6097670793533325
+        },
+        {
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "updated": "unknown",
+          "topic": "diabetes",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "id": "718c8cb77380197f9f16d40c4f070db44df1ac4277850b43cf7e11cd7f8f220d",
+          "text": "health conditions, such as high blood pressure or polycystic ovary syndrome (PCOS). You are at higher risk of developing gestational diabetes if you: Are overweight or have obesity. Have a family history of diabetes. Had gestational diabetes in a previous pregnancy. Have given birth to a baby weighing 9 pounds or more. Have polycystic ovary syndrome (PCOS). Are African American, Hispanic/Latino, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander. What are the symptoms of diabetes? The symptoms of diabetes may include: Feeling very thirsty Feeling very hungry Urinating (peeing) more often, including at night Fatigue Blurry vision Numbness or tingling in the feet or hands Sores that do not heal Losing weight without trying But it's important to know that your symptoms may vary, depending on which type you have: The symptoms of type 1 diabetes usually come on quickly and can be severe. With type 2 diabetes, the",
+          "score": 0.601762592792511
+        },
+        {
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "updated": "unknown",
+          "topic": "diabetes",
+          "id": "16e7c26a11b54c330b099b8b9c9add534b261ead42effb0ecb2f2b9ec8fad861",
+          "text": "most often starts in childhood. Having a parent or sibling with type 1 diabetes may increase your chance of developing it. You are at higher risk of developing type 2 diabetes if you: Are overweight or have obesity. Are over age 35. Children, teenagers, and younger adults can get diabetes, but it is more common in middle-aged and older adults. Have a family history of diabetes. Have prediabetes . This means that your blood glucose is higher than normal, but it's not high enough to be called diabetes. Had gestational diabetes. Have given birth to a baby weighing 9 pounds or more. Are African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander. Are not physically active. Have certain other health conditions, such as high blood pressure or polycystic ovary syndrome (PCOS). You are at higher risk of developing gestational diabetes if you: Are overweight or have obesity. Have a",
+          "score": 0.575114369392395
+        },
+        {
+          "updated": "unknown",
+          "topic": "diabetes",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "id": "c25c22ef8de9b1f80b1d07f55373569a196bcc8e89715b21f4bdcd5d54f0b990",
+          "text": "to serious health conditions . But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different types of diabetes: Type 1 diabetes . If you have type 1 diabetes, your body makes little or no insulin. It happens when your immune system attacks and destroys the cells that produce insulin. Type 2 diabetes . This is the most common form of diabetes. If you have type 2 diabetes, your body may still be able to make insulin, but your cells don't respond well to insulin. They can't easily take up enough glucose from your blood. Gestational diabetes . This is a form of diabetes that develops during pregnancy. It happens when your body can't make the extra insulin it needs during pregnancy. What causes diabetes? The different types of diabetes have different causes: Researchers think type",
+          "score": 0.5561332106590271
+        }
+      ]
+    },
+    {
+      "question": "What is high blood pressure?",
+      "topic": "highbloodpressure",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/highbloodpressure.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "updated": "unknown",
+          "topic": "highbloodpressure",
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "id": "8cbd2652544f7b830c96ba9a941a4a20714c3128f946bfbe88168a7c3c7969bb",
+          "text": "What is blood pressure? Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure. Your blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will",
+          "score": 0.6347171068191528
+        },
+        {
+          "updated": "unknown",
+          "topic": "highbloodpressure",
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "id": "14adfd982e3e1af0ea5837cad1f47e33a3c2777514515b8ee11780b1538ac9ce",
+          "text": "blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure? When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney",
+          "score": 0.5291256308555603
+        },
+        {
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "topic": "highbloodpressure",
+          "updated": "unknown",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "id": "566ae9f19b7b3c2fd64b7c1f2fa2ab97b8371db7d9c2f96d252c0d04e777a35c",
+          "text": "is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis. Blood Pressure Category Systolic Blood Pressure Diastolic Blood Pressure Normal Less than 120 and Less than 80 Elevated 120 - 129 and Less than 80 High Blood Pressure Stage 1 130 - 139 or 80 - 89 High Blood Pressure Stage 2 140 or higher or 90 or higher Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) Higher than 180 and Higher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two",
+          "score": 0.5074531435966492
+        },
+        {
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "topic": "highbloodpressure",
+          "updated": "unknown",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "id": "a66dbbaef7831df3e0add46ae21e2ec03725bcf8285db128e4a68e39625d9f5c",
+          "text": "type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5049251914024353
+        },
+        {
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "updated": "unknown",
+          "topic": "highbloodpressure",
+          "id": "24ef84074483ae82b6868c7d9657f0d2b4dbb02b3cd56aa4ab065f9f2372ceaa",
+          "text": "over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure . What are the treatments for high blood pressure? Treatments for high blood pressure include heart-healthy lifestyle changes and medicines . You will work with your provider to come up with a treatment plan. It may include only the lifestyle changes. These changes, such as heart-healthy eating and exercise, can be very effective. But sometimes the changes do not control or lower your high blood pressure. Then you may need to take medicine. There are different types of blood pressure medicines. Some people need to take more than one type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung,",
+          "score": 0.43070149421691895
+        }
+      ]
+    },
+    {
+      "question": "What should I know about high blood pressure?",
+      "topic": "highbloodpressure",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/highbloodpressure.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "topic": "highbloodpressure",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "id": "14adfd982e3e1af0ea5837cad1f47e33a3c2777514515b8ee11780b1538ac9ce",
+          "text": "blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure? When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney",
+          "score": 0.6315163373947144
+        },
+        {
+          "topic": "highbloodpressure",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "id": "8cbd2652544f7b830c96ba9a941a4a20714c3128f946bfbe88168a7c3c7969bb",
+          "text": "What is blood pressure? Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure. Your blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will",
+          "score": 0.624280571937561
+        },
+        {
+          "topic": "highbloodpressure",
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "id": "566ae9f19b7b3c2fd64b7c1f2fa2ab97b8371db7d9c2f96d252c0d04e777a35c",
+          "text": "is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis. Blood Pressure Category Systolic Blood Pressure Diastolic Blood Pressure Normal Less than 120 and Less than 80 Elevated 120 - 129 and Less than 80 High Blood Pressure Stage 1 130 - 139 or 80 - 89 High Blood Pressure Stage 2 140 or higher or 90 or higher Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) Higher than 180 and Higher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two",
+          "score": 0.5691593885421753
+        },
+        {
+          "title": "High Blood Pressure | Hypertension | MedlinePlus",
+          "topic": "highbloodpressure",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/highbloodpressure.html",
+          "id": "24ef84074483ae82b6868c7d9657f0d2b4dbb02b3cd56aa4ab065f9f2372ceaa",
+          "text": "over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure . What are the treatments for high blood pressure? Treatments for high blood pressure include heart-healthy lifestyle changes and medicines . You will work with your provider to come up with a treatment plan. It may include only the lifestyle changes. These changes, such as heart-healthy eating and exercise, can be very effective. But sometimes the changes do not control or lower your high blood pressure. Then you may need to take medicine. There are different types of blood pressure medicines. Some people need to take more than one type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung,",
+          "score": 0.5002814531326294
+        },
+        {
+          "topic": "cholesterol",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "updated": "unknown",
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "id": "dc5ef59e756fdf46e1be358d858b8ccff520a5eb24fa3ea06338ecdde13e140e",
+          "text": "it can mostly or completely block blood flow in a coronary artery. If the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina (chest pain) or a heart attack . Plaque also can build up in other arteries in your body, including the arteries that bring oxygen-rich blood to your brain and limbs. This can lead to problems such as carotid artery disease , stroke , and peripheral arterial disease . How is high cholesterol diagnosed? There are usually no signs or symptoms that you have high cholesterol. A blood test can measure your cholesterol levels . When and how often you should get this test depends on your age, risk factors, and family history. The general recommendations are: For people who are age 19 or younger: The first test should be between ages 9 to 11 Children should have the test again",
+          "score": 0.4536609649658203
+        }
+      ]
+    },
+    {
+      "question": "What is asthma?",
+      "topic": "asthma",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/asthma.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "asthma",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "url": "https://medlineplus.gov/asthma.html",
+          "updated": "unknown",
+          "id": "514746b63cb5e0b77fc84aaf05177dc808114bd088fb1295babb38041b56c8d9",
+          "text": "What is asthma? Asthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing , and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up. What causes asthma? The exact cause of asthma is unknown. Genetics and your environment likely play a role in who gets asthma. An asthma attack can happen when you are exposed to an asthma trigger. An asthma trigger is something that can set off or worsen your asthma symptoms. Different triggers can cause different types of asthma: Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such",
+          "score": 0.7265992164611816
+        },
+        {
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "updated": "unknown",
+          "topic": "asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "id": "65549d29cd1b7ef2a728339a2687e1b6954fc818f85024201d7b6e17fc80c870",
+          "text": "asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such as cockroaches and mice Nonallergic asthma is caused by triggers that are not allergens, such as: Breathing in cold air Certain medicines Household chemicals Infections such as colds and the flu Outdoor air pollution Tobacco smoke Occupational asthma is caused by breathing in chemicals or industrial dusts at work Exercise-induced asthma happens during physical exercise, especially when the air is dry Asthma triggers may be different for each person and can change over time. Who is at risk for asthma? Asthma affects people of all ages, but it often starts during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child.",
+          "score": 0.6557436585426331
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/asthma.html",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "topic": "asthma",
+          "id": "91626320b4c0dbb7b7a1e6aa267f178164f8a8860eb6753d30ddffbdcff62dc2",
+          "text": "during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child. Being exposed to certain substances at work , such as chemical irritants or industrial dusts. Genetics and family history. You are more likely to have asthma if one of your parents has it, especially if it's your mother. Race or ethnicity. Black and African Americans and Puerto Ricans are at higher risk of asthma than people of other races or ethnicities. Having other diseases or conditions such as obesity and allergies . Often having viral respiratory infections as a young child. Sex. In children, asthma is more common in boys. In teens and adults, it is more common in women. What are the symptoms of asthma? The symptoms of asthma include: Chest tightness Coughing, especially at night or early morning",
+          "score": 0.6026845574378967
+        },
+        {
+          "topic": "asthma",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/asthma.html",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "id": "b4662415f379cb30afabe5368bc8c542e858df685e516ce97455c65160d4494a",
+          "text": "In teens and adults, it is more common in women. What are the symptoms of asthma? The symptoms of asthma include: Chest tightness Coughing, especially at night or early morning Shortness of breath Wheezing, which causes a whistling sound when you breathe out These symptoms can range from mild to severe. You may have them every day or only once in a while. When you are having an asthma attack, your symptoms get much worse. The attacks may come on gradually or suddenly. Sometimes they can be life-threatening. They are more common in people who have severe asthma. If you are having asthma attacks, you may need a change in your treatment. How is asthma diagnosed? Your health care provider may use many tools to diagnose asthma: Physical exam. Medical history. Lung function tests , including spirometry, to test how well your lungs work. Tests to measure how your airways",
+          "score": 0.5385552048683167
+        },
+        {
+          "url": "https://medlineplus.gov/asthma.html",
+          "updated": "unknown",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "topic": "asthma",
+          "id": "329cf6711a160784bbd2820c2dafd38ec2ffdcdfdcdea5cc03706ef69661806b",
+          "text": "allergies. These tests check which allergens cause a reaction from your immune system. What are the treatments for asthma? If you have asthma, you will work with your health care provider to create a treatment plan. The plan will include ways to manage your asthma symptoms and prevent asthma attacks. It will include: Strategies to avoid triggers. For example, if tobacco smoke is a trigger for you, you should not smoke or allow other people to smoke in your home or car. Short-term relief medicines, also called quick-relief medicines. They help prevent symptoms or relieve symptoms during an asthma attack. They include an inhaler to carry with you all the time. It may also include other types of medicines which work quickly to help open your airways. Control medicines. You take them every day to help prevent symptoms. They work by reducing airway inflammation and preventing narrowing of the airways.",
+          "score": 0.511131763458252
+        }
+      ]
+    },
+    {
+      "question": "What should I know about asthma?",
+      "topic": "asthma",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/asthma.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "updated": "unknown",
+          "id": "b4662415f379cb30afabe5368bc8c542e858df685e516ce97455c65160d4494a",
+          "text": "In teens and adults, it is more common in women. What are the symptoms of asthma? The symptoms of asthma include: Chest tightness Coughing, especially at night or early morning Shortness of breath Wheezing, which causes a whistling sound when you breathe out These symptoms can range from mild to severe. You may have them every day or only once in a while. When you are having an asthma attack, your symptoms get much worse. The attacks may come on gradually or suddenly. Sometimes they can be life-threatening. They are more common in people who have severe asthma. If you are having asthma attacks, you may need a change in your treatment. How is asthma diagnosed? Your health care provider may use many tools to diagnose asthma: Physical exam. Medical history. Lung function tests , including spirometry, to test how well your lungs work. Tests to measure how your airways",
+          "score": 0.6771027445793152
+        },
+        {
+          "updated": "unknown",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "topic": "asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "id": "91626320b4c0dbb7b7a1e6aa267f178164f8a8860eb6753d30ddffbdcff62dc2",
+          "text": "during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child. Being exposed to certain substances at work , such as chemical irritants or industrial dusts. Genetics and family history. You are more likely to have asthma if one of your parents has it, especially if it's your mother. Race or ethnicity. Black and African Americans and Puerto Ricans are at higher risk of asthma than people of other races or ethnicities. Having other diseases or conditions such as obesity and allergies . Often having viral respiratory infections as a young child. Sex. In children, asthma is more common in boys. In teens and adults, it is more common in women. What are the symptoms of asthma? The symptoms of asthma include: Chest tightness Coughing, especially at night or early morning",
+          "score": 0.6670025587081909
+        },
+        {
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "updated": "unknown",
+          "topic": "asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "id": "514746b63cb5e0b77fc84aaf05177dc808114bd088fb1295babb38041b56c8d9",
+          "text": "What is asthma? Asthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing , and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up. What causes asthma? The exact cause of asthma is unknown. Genetics and your environment likely play a role in who gets asthma. An asthma attack can happen when you are exposed to an asthma trigger. An asthma trigger is something that can set off or worsen your asthma symptoms. Different triggers can cause different types of asthma: Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such",
+          "score": 0.6508642435073853
+        },
+        {
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "topic": "asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "updated": "unknown",
+          "id": "65549d29cd1b7ef2a728339a2687e1b6954fc818f85024201d7b6e17fc80c870",
+          "text": "asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such as cockroaches and mice Nonallergic asthma is caused by triggers that are not allergens, such as: Breathing in cold air Certain medicines Household chemicals Infections such as colds and the flu Outdoor air pollution Tobacco smoke Occupational asthma is caused by breathing in chemicals or industrial dusts at work Exercise-induced asthma happens during physical exercise, especially when the air is dry Asthma triggers may be different for each person and can change over time. Who is at risk for asthma? Asthma affects people of all ages, but it often starts during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child.",
+          "score": 0.6219861507415771
+        },
+        {
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/asthma.html",
+          "topic": "asthma",
+          "id": "ce0a365c0c42e1f1601237f0119e0d4b01590e6a7b1fc501a5dece0ec19efd87",
+          "text": "may use many tools to diagnose asthma: Physical exam. Medical history. Lung function tests , including spirometry, to test how well your lungs work. Tests to measure how your airways react to specific exposures. During this test, you inhale different concentrations of allergens or medicines that may tighten the muscles in your airways. Spirometry is done before and after the test. Peak expiratory flow (PEF) tests to measure how fast you can blow air out using maximum effort Fractional exhaled nitric oxide (FeNO) tests to measure levels of nitric oxide in your breath when you breathe out. High levels of nitric oxide may mean that your lungs are inflamed. Allergy skin or blood tests, if you have a history of allergies. These tests check which allergens cause a reaction from your immune system. What are the treatments for asthma? If you have asthma, you will work with your health care",
+          "score": 0.6064760088920593
+        }
+      ]
+    },
+    {
+      "question": "What is anemia?",
+      "topic": "anemia",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/anemia.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "anemia",
+          "url": "https://medlineplus.gov/anemia.html",
+          "title": "Anemia | MedlinePlus",
+          "updated": "unknown",
+          "id": "f8ebf09c6e2f1a6159ea8b181470a4df08db613b3e28d0d82bbfde71759bd57d",
+          "text": "If you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body. Anemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction. Conditions that may lead to anemia include: Heavy periods Pregnancy Ulcers Colon polyps or colon cancer Inherited disorders A diet that does not have enough iron, folic acid or vitamin B12 Blood disorders such as sickle cell anemia and thalassemia , or cancer Aplastic anemia , a condition that can be inherited or acquired G6PD deficiency , a metabolic disorder Anemia can make you feel tired, cold, dizzy, and",
+          "score": 0.6469031572341919
+        },
+        {
+          "title": "Anemia | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/anemia.html",
+          "topic": "anemia",
+          "id": "048e160f7a9ffa44f13a800e2d8ad2809c9c79c1ba0b248c0047b802085462c2",
+          "text": "thalassemia , or cancer Aplastic anemia , a condition that can be inherited or acquired G6PD deficiency , a metabolic disorder Anemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache. Your doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5272548198699951
+        },
+        {
+          "updated": "unknown",
+          "topic": "diabetes",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "id": "51dea16188e3b1d8de74b0b4d73a048801669cbab5b02daa48366dabca5b82aa",
+          "text": "What is diabetes? Diabetes, also known as diabetes mellitus, is a disease in which your blood glucose , or blood sugar, levels are too high. Glucose is your body's main source of energy. Your body can make glucose, but it also comes from the food you eat. Insulin is a hormone made by your pancreas. Insulin helps move glucose from your bloodstream into your cells, where it can be used for energy. If you have diabetes, your body can't make insulin, can't use insulin as well as it should, or both. Too much glucose stays in your blood and doesn't reach your cells. This can cause glucose levels to get too high. Over time, high blood glucose levels can lead to serious health conditions . But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different",
+          "score": 0.2619137167930603
+        },
+        {
+          "url": "https://medlineplus.gov/stroke.html",
+          "topic": "stroke",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "updated": "unknown",
+          "id": "b74aca4f674e407936000013a83f67cec11aeb7de5ced0d4976ed523f9714f29",
+          "text": "What is a stroke? A stroke happens when there is a loss of blood flow to part of the brain. Your brain cells cannot get the oxygen and nutrients they need from blood, and they start to die within a few minutes. This can cause lasting brain damage, long-term disability, or even death. If you think that you or someone else is having a stroke, call 911 right away. Immediate treatment may save someone's life and increase the chances for successful rehabilitation and recovery. What are the types of stroke? There are two types of stroke: Ischemic stroke is caused by a blood clot that blocks or plugs a blood vessel in the brain. This is the most common type; about 80% of strokes are ischemic. Hemorrhagic stroke is caused by a blood vessel that breaks and bleeds into the brain. Another condition that's similar to a stroke is a",
+          "score": 0.24768662452697754
+        },
+        {
+          "topic": "dehydration",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+          "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+          "score": 0.22659313678741455
+        }
+      ]
+    },
+    {
+      "question": "What should I know about anemia?",
+      "topic": "anemia",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/anemia.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "anemia",
+          "updated": "unknown",
+          "title": "Anemia | MedlinePlus",
+          "url": "https://medlineplus.gov/anemia.html",
+          "id": "f8ebf09c6e2f1a6159ea8b181470a4df08db613b3e28d0d82bbfde71759bd57d",
+          "text": "If you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body. Anemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction. Conditions that may lead to anemia include: Heavy periods Pregnancy Ulcers Colon polyps or colon cancer Inherited disorders A diet that does not have enough iron, folic acid or vitamin B12 Blood disorders such as sickle cell anemia and thalassemia , or cancer Aplastic anemia , a condition that can be inherited or acquired G6PD deficiency , a metabolic disorder Anemia can make you feel tired, cold, dizzy, and",
+          "score": 0.6759152412414551
+        },
+        {
+          "topic": "anemia",
+          "updated": "unknown",
+          "title": "Anemia | MedlinePlus",
+          "url": "https://medlineplus.gov/anemia.html",
+          "id": "048e160f7a9ffa44f13a800e2d8ad2809c9c79c1ba0b248c0047b802085462c2",
+          "text": "thalassemia , or cancer Aplastic anemia , a condition that can be inherited or acquired G6PD deficiency , a metabolic disorder Anemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache. Your doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5413345694541931
+        },
+        {
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "url": "https://medlineplus.gov/diabetes.html",
+          "topic": "diabetes",
+          "updated": "unknown",
+          "id": "51dea16188e3b1d8de74b0b4d73a048801669cbab5b02daa48366dabca5b82aa",
+          "text": "What is diabetes? Diabetes, also known as diabetes mellitus, is a disease in which your blood glucose , or blood sugar, levels are too high. Glucose is your body's main source of energy. Your body can make glucose, but it also comes from the food you eat. Insulin is a hormone made by your pancreas. Insulin helps move glucose from your bloodstream into your cells, where it can be used for energy. If you have diabetes, your body can't make insulin, can't use insulin as well as it should, or both. Too much glucose stays in your blood and doesn't reach your cells. This can cause glucose levels to get too high. Over time, high blood glucose levels can lead to serious health conditions . But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different",
+          "score": 0.3385133147239685
+        },
+        {
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "d910fff563815ec8dacb87e5cd695cad4ae04d98d3cd4391ef26baef75f0e4bd",
+          "text": "be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing Shock How is dehydration diagnosed? To find out if you have dehydration, your health care provider will: Do a physical exam Check your vital signs Ask about your symptoms Your provider may also order tests, such as: Blood tests to check your electrolyte levels, especially potassium and sodium . Electrolytes are minerals in your body that have an electric charge. They have many important jobs, including helping to keep a balance of fluids in your body. Blood tests to check your kidney function . Urine tests to check for dehydration and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just",
+          "score": 0.3311668038368225
+        },
+        {
+          "url": "https://medlineplus.gov/diabetes.html",
+          "title": "Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus",
+          "updated": "unknown",
+          "topic": "diabetes",
+          "id": "42419d2c50701713b192fd15a14bb76837c20ac1acfb38fca552b55ecaf02d9c",
+          "text": "that your symptoms may vary, depending on which type you have: The symptoms of type 1 diabetes usually come on quickly and can be severe. With type 2 diabetes, the symptoms often develop slowly, over several years. The symptoms can be so mild that you might not even notice them. Gestational diabetes often has no symptoms. If you do have symptoms, they may be mild. If you are pregnant, you will usually be screened for this condition between 24 and 28 weeks of pregnancy. How is diabetes diagnosed? To find out if you have diabetes, your health care provider will use one or more glucose blood tests . There are several types, including the A1C test . What are the treatments for diabetes? Treatment for diabetes involves managing your blood glucose levels: If you have type 1 diabetes, you will need to take daily doses of insulin, either by injection",
+          "score": 0.2884927988052368
+        }
+      ]
+    },
+    {
+      "question": "What is heart disease?",
+      "topic": "heartdiseases",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/heartdiseases.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "f8b073d19756410cdcf64ae94712ef848b65f1843fe1fe0ab21aeb924b31cc9d",
+          "text": "What is heart disease? Heart disease is a general term that includes many types of heart problems. It's a type of cardiovascular disease, which means heart and blood vessel disease. Heart disease is the leading cause of death in the United States, but there are ways to prevent and manage many types of heart disease. What are the types of heart disease? There are many different types of heart disease. Some you may be born with, called congenital heart disease . Other types develop during your lifetime. Coronary artery disease (also called coronary heart disease) is the most common type of heart disease. It happens slowly over time when a sticky substance called plaque builds up in the arteries that supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack",
+          "score": 0.724495530128479
+        },
+        {
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "e57f2c32be4990c1485f6180672f4b543590a7f22a7c0da18b437161518dda78",
+          "text": "supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack of blood flow Heart attacks - when part of the heart muscle dies from loss of blood flow Heart failure - when your heart can't pump enough blood to meet your body's needs Arrhythmia - a problem with the rate or rhythm of your heartbeat Other types of heart diseases may affect your heart valves or heart muscle ( cardiomyopathy ). What causes heart diseases? The causes of heart disease depend on the type of disease. Some possible causes include lifestyle, genetics, infections, medicines, and other diseases. Who is more likely to develop heart diseases? There are many different factors that can make you more likely to develop heart disease. Some of these factors you can change, but others you",
+          "score": 0.6103049516677856
+        },
+        {
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "topic": "heartdiseases",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "updated": "unknown",
+          "id": "05240f50c63ccd499b74aa2f1d0dbb86183d67987c0067699ebf77800620038f",
+          "text": "people, and American Indian/Alaska Native people. Lifestyle habits. Over time, unhealthy lifestyle habits can raise your risk of heart disease. These can include: Eating a diet high in saturated fats , refined carbohydrates, and salt . Not getting enough physical activity . Drinking too much alcohol . Smoking and exposure to secondhand smoke . Too much stress . Having other medical conditions can raise your risk of heart diseases. These conditions include: High blood pressure . High cholesterol levels . Diabetes . Obesity . Autoimmune and inflammatory diseases. Chronic kidney disease . Metabolic syndrome . What are the symptoms of heart disease? Your symptoms will depend on the type of heart disease you have. You may not have symptoms at first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out",
+          "score": 0.5931371450424194
+        },
+        {
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "updated": "unknown",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "topic": "heartdiseases",
+          "id": "718711c676bfe0a5a0c3b99342b55cbba7bfda003838a6c450386726e6098c87",
+          "text": "likely to develop heart diseases? There are many different factors that can make you more likely to develop heart disease. Some of these factors you can change, but others you cannot. Age. Your risk of heart disease goes up as you get older. Sex. Some factors may affect heart disease risk differently in women than in men. Family history and genetics. A family history of early heart disease raises your risk. And research has shown that some genes are linked to a higher risk of certain heart diseases. Race/ethnicity. Heart disease is the leading cause of death in most racial and ethnic groups in the United States. However, certain groups have higher risks than others. This includes Black people, White people, and American Indian/Alaska Native people. Lifestyle habits. Over time, unhealthy lifestyle habits can raise your risk of heart disease. These can include: Eating a diet high in saturated fats",
+          "score": 0.5203567743301392
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "topic": "heartdiseases",
+          "id": "1644e6a33bc750f287743dd39a396de657e9246c2fc2f3ab5deb0254a2070d1f",
+          "text": "your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may be able to lower your risk of certain heart diseases by making heart-healthy lifestyle changes and managing any other medical conditions you have. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.4878197908401489
+        }
+      ]
+    },
+    {
+      "question": "What should I know about heart disease?",
+      "topic": "heartdiseases",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/heartdiseases.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "topic": "heartdiseases",
+          "updated": "unknown",
+          "id": "05240f50c63ccd499b74aa2f1d0dbb86183d67987c0067699ebf77800620038f",
+          "text": "people, and American Indian/Alaska Native people. Lifestyle habits. Over time, unhealthy lifestyle habits can raise your risk of heart disease. These can include: Eating a diet high in saturated fats , refined carbohydrates, and salt . Not getting enough physical activity . Drinking too much alcohol . Smoking and exposure to secondhand smoke . Too much stress . Having other medical conditions can raise your risk of heart diseases. These conditions include: High blood pressure . High cholesterol levels . Diabetes . Obesity . Autoimmune and inflammatory diseases. Chronic kidney disease . Metabolic syndrome . What are the symptoms of heart disease? Your symptoms will depend on the type of heart disease you have. You may not have symptoms at first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out",
+          "score": 0.6961052417755127
+        },
+        {
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "f8b073d19756410cdcf64ae94712ef848b65f1843fe1fe0ab21aeb924b31cc9d",
+          "text": "What is heart disease? Heart disease is a general term that includes many types of heart problems. It's a type of cardiovascular disease, which means heart and blood vessel disease. Heart disease is the leading cause of death in the United States, but there are ways to prevent and manage many types of heart disease. What are the types of heart disease? There are many different types of heart disease. Some you may be born with, called congenital heart disease . Other types develop during your lifetime. Coronary artery disease (also called coronary heart disease) is the most common type of heart disease. It happens slowly over time when a sticky substance called plaque builds up in the arteries that supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack",
+          "score": 0.637029767036438
+        },
+        {
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "updated": "unknown",
+          "topic": "heartdiseases",
+          "id": "87a54b7376496d643316892354f20f38ea6637c8b4d0c2442b0cdd95d0f9f088",
+          "text": "first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out if you have heart disease, your health care provider will: Ask about your medical history , including your symptoms Ask about your family health history , including relatives who have had heart disease Do a physical exam Likely run heart tests and blood tests In some cases, your provider may refer you to a cardiologist (a doctor who specializes in heart diseases) for tests, diagnosis, and care. What are the treatments for heart disease? Treatment plans for heart disease depend on the type of heart disease you have, how serious your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may",
+          "score": 0.6338459253311157
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "id": "e57f2c32be4990c1485f6180672f4b543590a7f22a7c0da18b437161518dda78",
+          "text": "supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack of blood flow Heart attacks - when part of the heart muscle dies from loss of blood flow Heart failure - when your heart can't pump enough blood to meet your body's needs Arrhythmia - a problem with the rate or rhythm of your heartbeat Other types of heart diseases may affect your heart valves or heart muscle ( cardiomyopathy ). What causes heart diseases? The causes of heart disease depend on the type of disease. Some possible causes include lifestyle, genetics, infections, medicines, and other diseases. Who is more likely to develop heart diseases? There are many different factors that can make you more likely to develop heart disease. Some of these factors you can change, but others you",
+          "score": 0.6181203126907349
+        },
+        {
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "topic": "heartdiseases",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "1644e6a33bc750f287743dd39a396de657e9246c2fc2f3ab5deb0254a2070d1f",
+          "text": "your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may be able to lower your risk of certain heart diseases by making heart-healthy lifestyle changes and managing any other medical conditions you have. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5649622082710266
+        }
+      ]
+    },
+    {
+      "question": "What is stroke?",
+      "topic": "stroke",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/stroke.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "topic": "stroke",
+          "url": "https://medlineplus.gov/stroke.html",
+          "updated": "unknown",
+          "id": "b74aca4f674e407936000013a83f67cec11aeb7de5ced0d4976ed523f9714f29",
+          "text": "What is a stroke? A stroke happens when there is a loss of blood flow to part of the brain. Your brain cells cannot get the oxygen and nutrients they need from blood, and they start to die within a few minutes. This can cause lasting brain damage, long-term disability, or even death. If you think that you or someone else is having a stroke, call 911 right away. Immediate treatment may save someone's life and increase the chances for successful rehabilitation and recovery. What are the types of stroke? There are two types of stroke: Ischemic stroke is caused by a blood clot that blocks or plugs a blood vessel in the brain. This is the most common type; about 80% of strokes are ischemic. Hemorrhagic stroke is caused by a blood vessel that breaks and bleeds into the brain. Another condition that's similar to a stroke is a",
+          "score": 0.6707388162612915
+        },
+        {
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/stroke.html",
+          "topic": "stroke",
+          "id": "6a824bee7b0deb18a0f6c3d0adef5b3de77afa8beffa15aa09782cd978c52758",
+          "text": "about 80% of strokes are ischemic. Hemorrhagic stroke is caused by a blood vessel that breaks and bleeds into the brain. Another condition that's similar to a stroke is a transient ischemic attack (TIA). It's sometimes called a \"mini-stroke.\" TIAs happen when the blood supply to the brain is blocked for a short time. The damage to the brain cells isn't permanent, but having a TIA puts you at much higher risk of having a stroke. Who is at risk for a stroke? Certain factors can raise your risk of a stroke. The major risk factors include: High blood pressure . This is the primary risk factor for a stroke. Diabetes . Heart diseases . Atrial fibrillation and other heart diseases can cause blood clots that lead to stroke. Smoking . When you smoke, you damage your blood vessels and raise your blood pressure. A personal or family history of",
+          "score": 0.646361231803894
+        },
+        {
+          "url": "https://medlineplus.gov/stroke.html",
+          "topic": "stroke",
+          "updated": "unknown",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "id": "2753f70604d404dcadab30f571fda0a69ce05bf0013efd26e8dbfb2019175cd6",
+          "text": "diseases can cause blood clots that lead to stroke. Smoking . When you smoke, you damage your blood vessels and raise your blood pressure. A personal or family history of stroke or TIA Age. Your risk of stroke increases as you get older. Race and ethnicity. People who are African American or Hispanic have a higher risk of stroke. There are also other factors that are linked to a higher risk of stroke, such as: Alcohol and illegal drug use Not getting enough physical activity High cholesterol Unhealthy diet Having obesity What are the symptoms of a stroke? The symptoms of a stroke often happen quickly. They include: Sudden numbness or weakness of the face, arm, or leg (especially on one side of the body) Sudden confusion, trouble speaking, or understanding speech Sudden trouble seeing in one or both eyes Sudden difficulty walking, dizziness, loss of balance or coordination Sudden",
+          "score": 0.5792513489723206
+        },
+        {
+          "url": "https://medlineplus.gov/stroke.html",
+          "topic": "stroke",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "updated": "unknown",
+          "id": "faa491eb23a9c08b28844e14922b4fdf4209a0b4be6f98d3985759362741055e",
+          "text": "one side of the body) Sudden confusion, trouble speaking, or understanding speech Sudden trouble seeing in one or both eyes Sudden difficulty walking, dizziness, loss of balance or coordination Sudden severe headache with no known cause The F.A.S.T. test can help you remember what to look for if you think someone is having a stroke. Think \"FAST\" and look for: F ace drooping on one side when smiling. A rm weakness occurs when the arms are raised, and one arm drifts downward. S peech is slurred or strange. T ime to call 911. If you think that you or someone else is having a stroke, call 911 right away. Every minute counts during a stroke. How are strokes diagnosed? To make a diagnosis, your health care provider will: Ask about your symptoms and medical history Do a physical exam, including a check of: Your mental alertness Your coordination and balance",
+          "score": 0.5763388276100159
+        },
+        {
+          "url": "https://medlineplus.gov/stroke.html",
+          "updated": "unknown",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "topic": "stroke",
+          "id": "a29e58252b69a99eb4fe6ce6434661cb268958963e3083fe2291efa3dde6904b",
+          "text": "a stroke, you may need an AVM repair. An AVM is a tangle of faulty arteries and veins that can rupture within the brain. An AVM repair may be done through: Surgery Injecting a substance into the blood vessels of the AVM to block blood flow Radiation to shrink the blood vessels of the AVM Stroke rehabilitation can help you relearn skills you lost because of the damage. The goal is to help you become as independent as possible and have the best possible quality of life. Prevention of another stroke is also important, since having a stroke increases the risk of getting another one. Prevention may include heart-healthy lifestyle changes and medicines. Can strokes be prevented? If you have already had a stroke or are at risk of having a stroke, you can make some heart-healthy lifestyle changes to try to prevent a future stroke: Eating a heart-healthy diet",
+          "score": 0.5322847962379456
+        }
+      ]
+    },
+    {
+      "question": "What should I know about stroke?",
+      "topic": "stroke",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/stroke.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "stroke",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/stroke.html",
+          "id": "faa491eb23a9c08b28844e14922b4fdf4209a0b4be6f98d3985759362741055e",
+          "text": "one side of the body) Sudden confusion, trouble speaking, or understanding speech Sudden trouble seeing in one or both eyes Sudden difficulty walking, dizziness, loss of balance or coordination Sudden severe headache with no known cause The F.A.S.T. test can help you remember what to look for if you think someone is having a stroke. Think \"FAST\" and look for: F ace drooping on one side when smiling. A rm weakness occurs when the arms are raised, and one arm drifts downward. S peech is slurred or strange. T ime to call 911. If you think that you or someone else is having a stroke, call 911 right away. Every minute counts during a stroke. How are strokes diagnosed? To make a diagnosis, your health care provider will: Ask about your symptoms and medical history Do a physical exam, including a check of: Your mental alertness Your coordination and balance",
+          "score": 0.6795065999031067
+        },
+        {
+          "topic": "stroke",
+          "url": "https://medlineplus.gov/stroke.html",
+          "updated": "unknown",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "id": "2753f70604d404dcadab30f571fda0a69ce05bf0013efd26e8dbfb2019175cd6",
+          "text": "diseases can cause blood clots that lead to stroke. Smoking . When you smoke, you damage your blood vessels and raise your blood pressure. A personal or family history of stroke or TIA Age. Your risk of stroke increases as you get older. Race and ethnicity. People who are African American or Hispanic have a higher risk of stroke. There are also other factors that are linked to a higher risk of stroke, such as: Alcohol and illegal drug use Not getting enough physical activity High cholesterol Unhealthy diet Having obesity What are the symptoms of a stroke? The symptoms of a stroke often happen quickly. They include: Sudden numbness or weakness of the face, arm, or leg (especially on one side of the body) Sudden confusion, trouble speaking, or understanding speech Sudden trouble seeing in one or both eyes Sudden difficulty walking, dizziness, loss of balance or coordination Sudden",
+          "score": 0.6626460552215576
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/stroke.html",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "topic": "stroke",
+          "id": "793dcf8281a7aae83fc1d1046b7b7d4ac6292816252a86ad2902dd2ae070af33",
+          "text": "make a diagnosis, your health care provider will: Ask about your symptoms and medical history Do a physical exam, including a check of: Your mental alertness Your coordination and balance Any numbness or weakness in your face, arms, and legs Any trouble speaking and seeing clearly Run some tests, which may include: Diagnostic imaging of the brain, such as a CT scan or MRI . Heart tests , which can help detect heart problems or blood clots that may have led to a stroke. Possible tests include an electrocardiogram (EKG) and an echocardiography. What are the treatments for stroke? Treatments for stroke include medicines, surgery, and rehabilitation. Which treatments you get depend on the type of stroke and the stage of treatment. The different stages are: Acute treatment , to try to stop a stroke while it is happening Post-stroke rehabilitation , to overcome the disabilities caused by the stroke",
+          "score": 0.6619983315467834
+        },
+        {
+          "updated": "unknown",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "url": "https://medlineplus.gov/stroke.html",
+          "topic": "stroke",
+          "id": "6a824bee7b0deb18a0f6c3d0adef5b3de77afa8beffa15aa09782cd978c52758",
+          "text": "about 80% of strokes are ischemic. Hemorrhagic stroke is caused by a blood vessel that breaks and bleeds into the brain. Another condition that's similar to a stroke is a transient ischemic attack (TIA). It's sometimes called a \"mini-stroke.\" TIAs happen when the blood supply to the brain is blocked for a short time. The damage to the brain cells isn't permanent, but having a TIA puts you at much higher risk of having a stroke. Who is at risk for a stroke? Certain factors can raise your risk of a stroke. The major risk factors include: High blood pressure . This is the primary risk factor for a stroke. Diabetes . Heart diseases . Atrial fibrillation and other heart diseases can cause blood clots that lead to stroke. Smoking . When you smoke, you damage your blood vessels and raise your blood pressure. A personal or family history of",
+          "score": 0.6483833193778992
+        },
+        {
+          "updated": "unknown",
+          "topic": "stroke",
+          "url": "https://medlineplus.gov/stroke.html",
+          "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+          "id": "b74aca4f674e407936000013a83f67cec11aeb7de5ced0d4976ed523f9714f29",
+          "text": "What is a stroke? A stroke happens when there is a loss of blood flow to part of the brain. Your brain cells cannot get the oxygen and nutrients they need from blood, and they start to die within a few minutes. This can cause lasting brain damage, long-term disability, or even death. If you think that you or someone else is having a stroke, call 911 right away. Immediate treatment may save someone's life and increase the chances for successful rehabilitation and recovery. What are the types of stroke? There are two types of stroke: Ischemic stroke is caused by a blood clot that blocks or plugs a blood vessel in the brain. This is the most common type; about 80% of strokes are ischemic. Hemorrhagic stroke is caused by a blood vessel that breaks and bleeds into the brain. Another condition that's similar to a stroke is a",
+          "score": 0.6360969543457031
+        }
+      ]
+    },
+    {
+      "question": "What is cholesterol?",
+      "topic": "cholesterol",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/cholesterol.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "topic": "cholesterol",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "id": "cc322d092ec3cfafdfbef9c320a08de498eb9cfd80d34199468bc724610dda27",
+          "text": "What is cholesterol? Cholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your body needs some cholesterol to make hormones , vitamin D , and substances that help you digest foods. Your body makes all the cholesterol it needs. Cholesterol is also found in foods from animal sources, such as egg yolks, meat, and cheese. If you have too much cholesterol in your blood, it can combine with other substances in the blood to form plaque. Plaque sticks to the walls of your arteries. This buildup of plaque is known as atherosclerosis . It can lead to coronary artery disease , a condition in which your coronary arteries become narrow or even blocked. What are HDL, LDL, and VLDL? HDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so",
+          "score": 0.6923511624336243
+        },
+        {
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "topic": "cholesterol",
+          "updated": "unknown",
+          "id": "dc5ef59e756fdf46e1be358d858b8ccff520a5eb24fa3ea06338ecdde13e140e",
+          "text": "it can mostly or completely block blood flow in a coronary artery. If the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina (chest pain) or a heart attack . Plaque also can build up in other arteries in your body, including the arteries that bring oxygen-rich blood to your brain and limbs. This can lead to problems such as carotid artery disease , stroke , and peripheral arterial disease . How is high cholesterol diagnosed? There are usually no signs or symptoms that you have high cholesterol. A blood test can measure your cholesterol levels . When and how often you should get this test depends on your age, risk factors, and family history. The general recommendations are: For people who are age 19 or younger: The first test should be between ages 9 to 11 Children should have the test again",
+          "score": 0.5751851797103882
+        },
+        {
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "updated": "unknown",
+          "topic": "cholesterol",
+          "id": "5247b22a28786f9fbe449c9dc096676eeb86fcd143388f60498330bb77b1fe5a",
+          "text": "including children and teens , can also have high cholesterol. Sex. Between ages 20 and 39, men have a greater risk of high total cholesterol than women. But after menopause , a woman's risk goes up. This happens because menopause lowers levels of female hormones that may protect against high blood cholesterol. Family history. High blood cholesterol can run in families. Other health conditions. Conditions such as diabetes , chronic kidney disease , HIV , and lupus can raise your risk of high cholesterol. Medicines. Certain medicines can raise your level of LDL cholesterol or lower your level of HDL cholesterol, including: Steroids Some chemotherapy medicines Medicines taken after an organ transplant Medicines for certain heart conditions Certain acne medicines Race or ethnicity. People from certain racial or ethnic groups may have an increased risk of high cholesterol. For example, Asian Americans are more likely to have high levels of",
+          "score": 0.535183846950531
+        },
+        {
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "topic": "cholesterol",
+          "updated": "unknown",
+          "id": "8167b7b1569c4debd1e4a3af91435a40000660f5b134634961e4c0371ba2d855",
+          "text": "are HDL, LDL, and VLDL? HDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so they can move through the blood. Different types of lipoproteins have different purposes: HDL stands for high-density lipoprotein. It is sometimes called \"good\" cholesterol because it helps your body get rid of cholesterol. It carries cholesterol from other parts of your body back to your liver. Your liver then removes the cholesterol from your body. LDL stands for low-density lipoprotein. It is sometimes called \"bad\" cholesterol because a high LDL level leads to the buildup of plaque in your arteries. VLDL stands for very low-density lipoprotein. Some people also call VLDL a \"bad\" cholesterol because it too contributes to the buildup of plaque in your arteries. But VLDL and LDL are different; VLDL mainly carries triglycerides and LDL mainly carries",
+          "score": 0.5342490077018738
+        },
+        {
+          "updated": "unknown",
+          "topic": "cholesterol",
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "id": "a910735881a4a81a8b48ebb4ce08dd7d0efb93934604b27bf332a25e8ed47f0f",
+          "text": "include a heart-healthy eating plan , weight management , and regular physical activity . If the lifestyle changes alone do not lower your cholesterol enough, you may also need to take medicines. There are several types of cholesterol-lowering medicines available, including statins . If you take medicines to lower your cholesterol, you still should continue with the lifestyle changes. Some people with familial hypercholesterolemia (FH) may receive a treatment called lipoprotein apheresis. This treatment uses a filtering machine to remove LDL cholesterol from the blood. Then the machine returns the rest of the blood back to the person. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5202657580375671
+        }
+      ]
+    },
+    {
+      "question": "What should I know about cholesterol?",
+      "topic": "cholesterol",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/cholesterol.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "topic": "cholesterol",
+          "id": "dc5ef59e756fdf46e1be358d858b8ccff520a5eb24fa3ea06338ecdde13e140e",
+          "text": "it can mostly or completely block blood flow in a coronary artery. If the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina (chest pain) or a heart attack . Plaque also can build up in other arteries in your body, including the arteries that bring oxygen-rich blood to your brain and limbs. This can lead to problems such as carotid artery disease , stroke , and peripheral arterial disease . How is high cholesterol diagnosed? There are usually no signs or symptoms that you have high cholesterol. A blood test can measure your cholesterol levels . When and how often you should get this test depends on your age, risk factors, and family history. The general recommendations are: For people who are age 19 or younger: The first test should be between ages 9 to 11 Children should have the test again",
+          "score": 0.642187774181366
+        },
+        {
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "topic": "cholesterol",
+          "updated": "unknown",
+          "id": "cc322d092ec3cfafdfbef9c320a08de498eb9cfd80d34199468bc724610dda27",
+          "text": "What is cholesterol? Cholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your body needs some cholesterol to make hormones , vitamin D , and substances that help you digest foods. Your body makes all the cholesterol it needs. Cholesterol is also found in foods from animal sources, such as egg yolks, meat, and cheese. If you have too much cholesterol in your blood, it can combine with other substances in the blood to form plaque. Plaque sticks to the walls of your arteries. This buildup of plaque is known as atherosclerosis . It can lead to coronary artery disease , a condition in which your coronary arteries become narrow or even blocked. What are HDL, LDL, and VLDL? HDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so",
+          "score": 0.6342582106590271
+        },
+        {
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "updated": "unknown",
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "topic": "cholesterol",
+          "id": "44cf28c362dd5df3d2e7e4bc1a9541465913941d848d0ecc9dbaa7293cae6850",
+          "text": "family history. The general recommendations are: For people who are age 19 or younger: The first test should be between ages 9 to 11 Children should have the test again every 5 years Some children may have this test starting at age 2 if there is a family history of high blood cholesterol, heart attack, or stroke For people who are ages 20 to 65: Younger adults should have the test every 5 years Men ages 45 to 65 and women ages 55 to 65 should have it every 1 to 2 years For people over age 65: They should be tested every year How can I lower my cholesterol? You can lower your cholesterol through heart-healthy lifestyle changes. They include a heart-healthy eating plan , weight management , and regular physical activity . If the lifestyle changes alone do not lower your cholesterol enough, you may also need to",
+          "score": 0.6272047758102417
+        },
+        {
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "topic": "cholesterol",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "updated": "unknown",
+          "id": "5247b22a28786f9fbe449c9dc096676eeb86fcd143388f60498330bb77b1fe5a",
+          "text": "including children and teens , can also have high cholesterol. Sex. Between ages 20 and 39, men have a greater risk of high total cholesterol than women. But after menopause , a woman's risk goes up. This happens because menopause lowers levels of female hormones that may protect against high blood cholesterol. Family history. High blood cholesterol can run in families. Other health conditions. Conditions such as diabetes , chronic kidney disease , HIV , and lupus can raise your risk of high cholesterol. Medicines. Certain medicines can raise your level of LDL cholesterol or lower your level of HDL cholesterol, including: Steroids Some chemotherapy medicines Medicines taken after an organ transplant Medicines for certain heart conditions Certain acne medicines Race or ethnicity. People from certain racial or ethnic groups may have an increased risk of high cholesterol. For example, Asian Americans are more likely to have high levels of",
+          "score": 0.5809686183929443
+        },
+        {
+          "title": "Cholesterol | High Cholesterol | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/cholesterol.html",
+          "topic": "cholesterol",
+          "id": "d5adae088f7e11de847555c634e9153d472beaa27616ff6007e52efda03658ee",
+          "text": "Race or ethnicity. People from certain racial or ethnic groups may have an increased risk of high cholesterol. For example, Asian Americans are more likely to have high levels of LDL cholesterol than other groups. And non-Hispanic White people are more likely than other groups to have high levels of total cholesterol. Weight. Being overweight or having obesity raises your cholesterol level. What other health problems can high cholesterol cause? Undiagnosed or untreated high blood cholesterol can lead to serious health problems: If you have large deposits of plaque in your arteries, an area of plaque can rupture (break open). This can cause a blood clot to form on the surface of the plaque. If the clot becomes large enough, it can mostly or completely block blood flow in a coronary artery. If the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina",
+          "score": 0.5641078352928162
+        }
+      ]
+    },
+    {
+      "question": "What is obesity?",
+      "topic": "obesity",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/obesity.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/obesity.html",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "topic": "obesity",
+          "updated": "unknown",
+          "id": "017f5d0cd0ca6625afd85d2b560e3047af8c66aa43c8e4e59dcb6e15c352329b",
+          "text": "What is obesity? Obesity is a disease that means having too much body fat. It is different from being overweight, which means weighing too much. Both terms mean that your weight is greater than what's considered healthy for your height. Body Mass Index (BMI) measures how much you weigh compared to how tall you are. An adult who has a BMI of 30 or more is considered to have obesity. Severe obesity is having a BMI of 40 or higher. Obesity increases your risk for many other diseases and health problems, especially if the extra body fat is carried around the waist. What raises your risk of obesity? Obesity happens over time from taking in more calories (through food and drinks) than used up from physical activity and daily living. Your body stores the extra calories as fat. The right balance between calories and activity is different for everyone. There",
+          "score": 0.673964262008667
+        },
+        {
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "url": "https://medlineplus.gov/obesity.html",
+          "topic": "obesity",
+          "updated": "unknown",
+          "id": "5dc0afa931c300d1c3adb4a070dc261affadec0b1d8eae5c02b2a0cadb9c0ef9",
+          "text": "have not been able to lose enough weight. A healthy lifestyle that includes healthy eating patterns and regular physical activity can help you lose weight and lower your chance of developing complications related to obesity. NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+          "score": 0.5509387254714966
+        },
+        {
+          "url": "https://medlineplus.gov/obesity.html",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "updated": "unknown",
+          "topic": "obesity",
+          "id": "43ce44fbf2a8b47e6e4995aa40e6038264f027c4f42512a6b00d2c31ca72911c",
+          "text": "can obesity cause? Having a larger body size can make your heart work harder, put extra pressure on your joints, and may increase your risk for many health conditions, including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers. If you have obesity, losing even 5 to 10% of your weight can delay or prevent some of these diseases. For example, that means losing 10 to 20 pounds if you weigh 200 pounds. What are the treatments for obesity? Treatment plans for obesity may depend on your overall weight, other health conditions, and your willingness to participate in a weight-loss plan . Your provider can tell you what a healthy weight is for you, help you set goals, and give you tips on how to lose weight. They may refer",
+          "score": 0.5094372034072876
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/obesity.html",
+          "topic": "obesity",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "id": "f94b465efedec9701ee4d2b770914a5e6d2d084d1b7a16981a3bff4f8fa8457d",
+          "text": "as listening to your heart and lungs. Order blood tests or other imaging tests , which may include checking any known health problems, as well as for other weight-related diseases and health conditions. Calculate your BMI , to check your risk for certain diseases. The higher your BMI, the higher your risk. BMI does not distinguish between fat, muscle, and bone mass. It may also overestimate body fat in athletes or those with a muscular build, or underestimate body fat in older persons, or others who have lost muscle. Check your waist size , since a large waistline, with more body fat around your abdomen (belly) rather than your hips, increases your risk for weight-related health problems. What health problems can obesity cause? Having a larger body size can make your heart work harder, put extra pressure on your joints, and may increase your risk for many health conditions, including:",
+          "score": 0.4476747512817383
+        },
+        {
+          "updated": "unknown",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "url": "https://medlineplus.gov/obesity.html",
+          "topic": "obesity",
+          "id": "1a1162380a5001ce4bc3417c7a0ef83556a1c6be1e6de27a537b2c0bf5dd77a7",
+          "text": "plan . Your provider can tell you what a healthy weight is for you, help you set goals, and give you tips on how to lose weight. They may refer you to other providers that specialize in nutrition or weight loss to help you make realistic goals and provide support. Possible treatments may include: Dietary changes and exercise goals to help you learn how to adopt healthy nutrition, exercise , and lifestyle changes to lose weight safely and keep it off long term. Counseling or support groups can give you encouragement and help you understand what's behind weight changes. Weight-loss medicines to treat obesity. Weight loss procedures or surgery if you have severe obesity or serious obesity-related health problems and have not been able to lose enough weight. A healthy lifestyle that includes healthy eating patterns and regular physical activity can help you lose weight and lower your chance of",
+          "score": 0.3922268748283386
+        }
+      ]
+    },
+    {
+      "question": "What should I know about obesity?",
+      "topic": "obesity",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/obesity.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/obesity.html",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "topic": "obesity",
+          "updated": "unknown",
+          "id": "017f5d0cd0ca6625afd85d2b560e3047af8c66aa43c8e4e59dcb6e15c352329b",
+          "text": "What is obesity? Obesity is a disease that means having too much body fat. It is different from being overweight, which means weighing too much. Both terms mean that your weight is greater than what's considered healthy for your height. Body Mass Index (BMI) measures how much you weigh compared to how tall you are. An adult who has a BMI of 30 or more is considered to have obesity. Severe obesity is having a BMI of 40 or higher. Obesity increases your risk for many other diseases and health problems, especially if the extra body fat is carried around the waist. What raises your risk of obesity? Obesity happens over time from taking in more calories (through food and drinks) than used up from physical activity and daily living. Your body stores the extra calories as fat. The right balance between calories and activity is different for everyone. There",
+          "score": 0.6203713417053223
+        },
+        {
+          "updated": "unknown",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "url": "https://medlineplus.gov/obesity.html",
+          "topic": "obesity",
+          "id": "43ce44fbf2a8b47e6e4995aa40e6038264f027c4f42512a6b00d2c31ca72911c",
+          "text": "can obesity cause? Having a larger body size can make your heart work harder, put extra pressure on your joints, and may increase your risk for many health conditions, including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers. If you have obesity, losing even 5 to 10% of your weight can delay or prevent some of these diseases. For example, that means losing 10 to 20 pounds if you weigh 200 pounds. What are the treatments for obesity? Treatment plans for obesity may depend on your overall weight, other health conditions, and your willingness to participate in a weight-loss plan . Your provider can tell you what a healthy weight is for you, help you set goals, and give you tips on how to lose weight. They may refer",
+          "score": 0.5956118106842041
+        },
+        {
+          "topic": "obesity",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/obesity.html",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "id": "f94b465efedec9701ee4d2b770914a5e6d2d084d1b7a16981a3bff4f8fa8457d",
+          "text": "as listening to your heart and lungs. Order blood tests or other imaging tests , which may include checking any known health problems, as well as for other weight-related diseases and health conditions. Calculate your BMI , to check your risk for certain diseases. The higher your BMI, the higher your risk. BMI does not distinguish between fat, muscle, and bone mass. It may also overestimate body fat in athletes or those with a muscular build, or underestimate body fat in older persons, or others who have lost muscle. Check your waist size , since a large waistline, with more body fat around your abdomen (belly) rather than your hips, increases your risk for weight-related health problems. What health problems can obesity cause? Having a larger body size can make your heart work harder, put extra pressure on your joints, and may increase your risk for many health conditions, including:",
+          "score": 0.5510294437408447
+        },
+        {
+          "topic": "obesity",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/obesity.html",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "id": "5dc0afa931c300d1c3adb4a070dc261affadec0b1d8eae5c02b2a0cadb9c0ef9",
+          "text": "have not been able to lose enough weight. A healthy lifestyle that includes healthy eating patterns and regular physical activity can help you lose weight and lower your chance of developing complications related to obesity. NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+          "score": 0.5431728363037109
+        },
+        {
+          "updated": "unknown",
+          "title": "Obesity | Obesity and Health | MedlinePlus",
+          "url": "https://medlineplus.gov/obesity.html",
+          "topic": "obesity",
+          "id": "b5565c92cd5de70f2315155929ceb858d4841ac714dc90c852847321a50bb0cf",
+          "text": "drinks) than used up from physical activity and daily living. Your body stores the extra calories as fat. The right balance between calories and activity is different for everyone. There are many different factors that can affect your body weight . Certain medicines or medical conditions may affect your weight. Other factors include your: Genetic makeup Eating habits Sex Race or ethnicity Physical activity level How is obesity diagnosed? To find out if you have obesity, your health care provider may: Ask about your health history , which may include reviewing your weight history, weight-loss efforts, and how physically active you are. Do a physical exam , which may include checking your height, weight, and vital signs , as well as listening to your heart and lungs. Order blood tests or other imaging tests , which may include checking any known health problems, as well as for other weight-related diseases",
+          "score": 0.5336114168167114
+        }
+      ]
+    },
+    {
+      "question": "What is pneumonia?",
+      "topic": "pneumonia",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/pneumonia.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "id": "8cdd068017866865170398620e8ff42ff0a9311fc00c6d1155c7b18f3d14dc30",
+          "text": "What is pneumonia? Pneumonia is an infection in one or both of your lungs. It causes the air sacs of your lungs to fill up with fluid or pus. Pneumonia can range from mild to severe, depending on what caused it, your age, and your overall health. What causes pneumonia? Bacterial , viral , and fungal infections can cause pneumonia. Bacteria are the most common cause. Bacterial pneumonia can occur on its own. It can also develop after you've had certain viral infections such as a cold or the flu . Several different types of bacteria can cause pneumonia, including: Streptococcus pneumoniae Legionella pneumophila ; this type of pneumonia is often called Legionnaires' disease Mycoplasma pneumoniae Chlamydia pneumoniae Haemophilus influenzae type b (Hib) Viruses that infect the respiratory tract may cause pneumonia. Viral pneumonia is often mild and goes away on its own within a few weeks. But sometimes it",
+          "score": 0.6930842399597168
+        },
+        {
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "topic": "pneumonia",
+          "updated": "unknown",
+          "id": "b220e4cb19a38e73bee6bd50e98bd66e5b3a00eefda26fde28859f3397f528f5",
+          "text": "type b (Hib) Viruses that infect the respiratory tract may cause pneumonia. Viral pneumonia is often mild and goes away on its own within a few weeks. But sometimes it is serious enough that you need to get treatment in a hospital. If you have viral pneumonia, you are at risk of also getting bacterial pneumonia. The different viruses that can cause pneumonia include: Respiratory syncytial virus (RSV) Some common cold and flu viruses SARS-CoV-2, the virus that causes COVID-19 Fungal pneumonia is more common in people who have chronic health problems or weakened immune systems . Some of the types include: Pneumocystis pneumonia (PCP) Valley fever (Coccidioidomycosis) Histoplasmosis Cryptococcal pneumonia Aspiration can also cause pneumonia. It can happen when you aspirate (accidentally breathe in) food or fluid into the lungs. If you are not able to cough out the food or fluid, it may cause an infection. Who is",
+          "score": 0.6463124752044678
+        },
+        {
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "updated": "unknown",
+          "id": "756e2ba90d7b36c1b7e28b19043ac83bae9bacf2b3008ae72da2c8a5648e4a10",
+          "text": "trouble coughing or swallowing , from a stroke or other condition. Recently having been sick with a cold or the flu. Other chronic (long-lasting) health conditions, including diabetes , heart failure , sickle cell disease , liver disease , and kidney disease . What are the symptoms of pneumonia? The symptoms of pneumonia can range from mild to severe and include: Fever Chills Cough, usually with phlegm (a type of thick mucus made in your lungs) Shortness of breath Chest pain when you breathe or cough Nausea and/or vomiting Diarrhea The symptoms can vary for different groups. Newborns and infants may not show any signs of the infection. Others may vomit and have a fever and cough. They might seem sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a",
+          "score": 0.6175269484519958
+        },
+        {
+          "updated": "unknown",
+          "topic": "pneumonia",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "3dd2b6dd537ca6d34096c33d7f8664bc3a32d53d3fb86f6656bb3fe91b62df07",
+          "text": "sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a lower-than-normal temperature. Older adults who have pneumonia sometimes may feel weak or suddenly get confused. What other problems can pneumonia cause? Sometimes pneumonia can cause serious complications such as: Bacteremia, which happens when the bacteria move into the bloodstream. It is serious and can lead to septic shock . Lung abscesses , which are collections of pus in cavities of the lungs. Pleural disorders , which are conditions that affect the pleura. The pleura is the tissue that covers the outside of the lungs and lines the inside of your chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms",
+          "score": 0.6051082015037537
+        },
+        {
+          "topic": "pneumonia",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "3b7858314786d2f008034e42eee942897d6386f1ed4931bf4348a02d3786bec1",
+          "text": "low, you may receive oxygen therapy . It may take time to recover from pneumonia. Some people feel better within a week. For other people, it can take a month or more. Can pneumonia be prevented? Vaccines can help prevent pneumonia caused by pneumococcal bacteria or the flu virus . Washing your hands often , not smoking, and having a healthy lifestyle may also help prevent pneumonia. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5626163482666016
+        }
+      ]
+    },
+    {
+      "question": "What should I know about pneumonia?",
+      "topic": "pneumonia",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/pneumonia.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "updated": "unknown",
+          "topic": "pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "756e2ba90d7b36c1b7e28b19043ac83bae9bacf2b3008ae72da2c8a5648e4a10",
+          "text": "trouble coughing or swallowing , from a stroke or other condition. Recently having been sick with a cold or the flu. Other chronic (long-lasting) health conditions, including diabetes , heart failure , sickle cell disease , liver disease , and kidney disease . What are the symptoms of pneumonia? The symptoms of pneumonia can range from mild to severe and include: Fever Chills Cough, usually with phlegm (a type of thick mucus made in your lungs) Shortness of breath Chest pain when you breathe or cough Nausea and/or vomiting Diarrhea The symptoms can vary for different groups. Newborns and infants may not show any signs of the infection. Others may vomit and have a fever and cough. They might seem sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a",
+          "score": 0.7514197826385498
+        },
+        {
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "topic": "pneumonia",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "updated": "unknown",
+          "id": "3dd2b6dd537ca6d34096c33d7f8664bc3a32d53d3fb86f6656bb3fe91b62df07",
+          "text": "sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a lower-than-normal temperature. Older adults who have pneumonia sometimes may feel weak or suddenly get confused. What other problems can pneumonia cause? Sometimes pneumonia can cause serious complications such as: Bacteremia, which happens when the bacteria move into the bloodstream. It is serious and can lead to septic shock . Lung abscesses , which are collections of pus in cavities of the lungs. Pleural disorders , which are conditions that affect the pleura. The pleura is the tissue that covers the outside of the lungs and lines the inside of your chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms",
+          "score": 0.6855393052101135
+        },
+        {
+          "updated": "unknown",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "5cb1f7c481cdec47ba0a36a9f38febf621ffcf442866c1ecc0366a529cc9fc27",
+          "text": "chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms as a cold or the flu. It may take time for you to realize that you have a more serious condition. To find out if you have pneumonia, your health care provider: Will take your medical history, which includes asking about your symptoms Will do a physical exam, which includes listening to your lungs with a stethoscope May order various tests, such as: A chest x-ray Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream If you are in the hospital, have serious symptoms, are older, or have other health problems,",
+          "score": 0.6639791131019592
+        },
+        {
+          "topic": "pneumonia",
+          "updated": "unknown",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "b220e4cb19a38e73bee6bd50e98bd66e5b3a00eefda26fde28859f3397f528f5",
+          "text": "type b (Hib) Viruses that infect the respiratory tract may cause pneumonia. Viral pneumonia is often mild and goes away on its own within a few weeks. But sometimes it is serious enough that you need to get treatment in a hospital. If you have viral pneumonia, you are at risk of also getting bacterial pneumonia. The different viruses that can cause pneumonia include: Respiratory syncytial virus (RSV) Some common cold and flu viruses SARS-CoV-2, the virus that causes COVID-19 Fungal pneumonia is more common in people who have chronic health problems or weakened immune systems . Some of the types include: Pneumocystis pneumonia (PCP) Valley fever (Coccidioidomycosis) Histoplasmosis Cryptococcal pneumonia Aspiration can also cause pneumonia. It can happen when you aspirate (accidentally breathe in) food or fluid into the lungs. If you are not able to cough out the food or fluid, it may cause an infection. Who is",
+          "score": 0.6535937190055847
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "topic": "pneumonia",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "id": "a42013d087f7aa4028e07ba83f234b7c4006c33d18e0e455b496aa393e57772d",
+          "text": "level test, to check how much oxygen is in your blood. Bronchoscopy, a procedure used to look inside your lungs' airways. What are the treatments for pneumonia? Treatment for pneumonia depends on the type of pneumonia, which germ is causing it, and how severe it is: Antibiotics treat bacterial pneumonia and some types of fungal pneumonia. They do not work for viral pneumonia. In some cases, your provider may prescribe antiviral medicines for viral pneumonia. Antifungal medicines treat other types of fungal pneumonia. You may need to be treated in a hospital if your symptoms are severe or if you are at risk for complications. While there, you may get additional treatments. For example, if your blood oxygen level is low, you may receive oxygen therapy . It may take time to recover from pneumonia. Some people feel better within a week. For other people, it can take a month",
+          "score": 0.6490669846534729
+        }
+      ]
+    },
+    {
+      "question": "What is kidney disease?",
+      "topic": "kidneydiseases",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/kidneydiseases.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/kidneydiseases.html",
+          "topic": "kidneydiseases",
+          "id": "d8d42fb259096ac2663e3ab3ca5af2a5c1128d4fbf53ae1336f06fb3874fb4ed",
+          "text": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom. Most kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have",
+          "score": 0.6333494186401367
+        },
+        {
+          "topic": "kidneydiseases",
+          "url": "https://medlineplus.gov/kidneydiseases.html",
+          "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+          "updated": "unknown",
+          "id": "0599091a3b334d81ede9d532b0ccfe19e3187a5876ea1ff700e6f1b192e26dcd",
+          "text": "kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have kidney disease. If your kidneys fail , you will need dialysis or a kidney transplant . NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+          "score": 0.597399890422821
+        },
+        {
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "updated": "unknown",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "topic": "heartdiseases",
+          "id": "f8b073d19756410cdcf64ae94712ef848b65f1843fe1fe0ab21aeb924b31cc9d",
+          "text": "What is heart disease? Heart disease is a general term that includes many types of heart problems. It's a type of cardiovascular disease, which means heart and blood vessel disease. Heart disease is the leading cause of death in the United States, but there are ways to prevent and manage many types of heart disease. What are the types of heart disease? There are many different types of heart disease. Some you may be born with, called congenital heart disease . Other types develop during your lifetime. Coronary artery disease (also called coronary heart disease) is the most common type of heart disease. It happens slowly over time when a sticky substance called plaque builds up in the arteries that supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack",
+          "score": 0.37368273735046387
+        },
+        {
+          "updated": "unknown",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "5cb1f7c481cdec47ba0a36a9f38febf621ffcf442866c1ecc0366a529cc9fc27",
+          "text": "chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms as a cold or the flu. It may take time for you to realize that you have a more serious condition. To find out if you have pneumonia, your health care provider: Will take your medical history, which includes asking about your symptoms Will do a physical exam, which includes listening to your lungs with a stethoscope May order various tests, such as: A chest x-ray Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream If you are in the hospital, have serious symptoms, are older, or have other health problems,",
+          "score": 0.3244195580482483
+        },
+        {
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+          "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+          "score": 0.31120383739471436
+        }
+      ]
+    },
+    {
+      "question": "What should I know about kidney disease?",
+      "topic": "kidneydiseases",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/kidneydiseases.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "topic": "kidneydiseases",
+          "url": "https://medlineplus.gov/kidneydiseases.html",
+          "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+          "id": "d8d42fb259096ac2663e3ab3ca5af2a5c1128d4fbf53ae1336f06fb3874fb4ed",
+          "text": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom. Most kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have",
+          "score": 0.6639804840087891
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/kidneydiseases.html",
+          "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+          "topic": "kidneydiseases",
+          "id": "0599091a3b334d81ede9d532b0ccfe19e3187a5876ea1ff700e6f1b192e26dcd",
+          "text": "kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have kidney disease. If your kidneys fail , you will need dialysis or a kidney transplant . NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+          "score": 0.6550524234771729
+        },
+        {
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "5cb1f7c481cdec47ba0a36a9f38febf621ffcf442866c1ecc0366a529cc9fc27",
+          "text": "chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms as a cold or the flu. It may take time for you to realize that you have a more serious condition. To find out if you have pneumonia, your health care provider: Will take your medical history, which includes asking about your symptoms Will do a physical exam, which includes listening to your lungs with a stethoscope May order various tests, such as: A chest x-ray Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream If you are in the hospital, have serious symptoms, are older, or have other health problems,",
+          "score": 0.41689813137054443
+        },
+        {
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "87a54b7376496d643316892354f20f38ea6637c8b4d0c2442b0cdd95d0f9f088",
+          "text": "first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out if you have heart disease, your health care provider will: Ask about your medical history , including your symptoms Ask about your family health history , including relatives who have had heart disease Do a physical exam Likely run heart tests and blood tests In some cases, your provider may refer you to a cardiologist (a doctor who specializes in heart diseases) for tests, diagnosis, and care. What are the treatments for heart disease? Treatment plans for heart disease depend on the type of heart disease you have, how serious your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may",
+          "score": 0.37631916999816895
+        },
+        {
+          "topic": "dehydration",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "d910fff563815ec8dacb87e5cd695cad4ae04d98d3cd4391ef26baef75f0e4bd",
+          "text": "be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing Shock How is dehydration diagnosed? To find out if you have dehydration, your health care provider will: Do a physical exam Check your vital signs Ask about your symptoms Your provider may also order tests, such as: Blood tests to check your electrolyte levels, especially potassium and sodium . Electrolytes are minerals in your body that have an electric charge. They have many important jobs, including helping to keep a balance of fluids in your body. Blood tests to check your kidney function . Urine tests to check for dehydration and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just",
+          "score": 0.36547261476516724
+        }
+      ]
+    },
+    {
+      "question": "What is migraine?",
+      "topic": "migraine",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/migraine.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/migraine.html",
+          "topic": "migraine",
+          "id": "ac95202ccddf428097efbf867017bb85097865196e8cb662a52fe26561a87c3d",
+          "text": "What are migraines? Migraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound. What causes migraines? Researchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include: Stress Anxiety Hormonal changes in women Bright or flashing lights Loud noises Strong smells Medicines Too much or not enough sleep Sudden changes in weather or environment Overexertion (too much physical activity) Tobacco Caffeine or caffeine withdrawal Skipped meals Medication overuse (taking medicine for migraines too often) Some people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers.",
+          "score": 0.6501743793487549
+        },
+        {
+          "updated": "unknown",
+          "topic": "migraine",
+          "url": "https://medlineplus.gov/migraine.html",
+          "title": "Migraine | MedlinePlus",
+          "id": "deea625ba86e9929adf82beed93a50fe77af173e1433009b61839cb3d79a80e3",
+          "text": "history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms. So you may also have blood tests, an MRI or CT scan, or other tests. How are migraines treated? There is no cure for migraines. Treatment focuses on relieving symptoms and preventing additional attacks. There are different types of medicines to relieve symptoms. They include triptan drugs, ergotamine drugs, and pain relievers . The sooner you take the medicine, the more effective it is. There are also other things you can do to feel better: Resting with your eyes closed in a quiet, darkened room Placing a cool cloth or ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce",
+          "score": 0.6034955978393555
+        },
+        {
+          "url": "https://medlineplus.gov/migraine.html",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "topic": "migraine",
+          "id": "e4907c88a58d8731bbb8304c13deaffef4fe4ba8971e1e4d7a6a8a629f5a851f",
+          "text": "severe. It typically causes throbbing or pulsing pain, which is often on one side of your head. But sometimes you can have a migraine without a headache. Other migraine symptoms may include Increased sensitivity to light, noise, and odors Nausea and vomiting Worsened pain when you move, cough, or sneeze Postdrome (following the headache). You may feel exhausted, weak, and confused after a migraine. This can last up to a day. Migraines are more common in the morning; people often wake up with them. Some people have migraines at predictable times, such as before menstruation or on weekends following a stressful week of work. How are migraines diagnosed? To make a diagnosis, your health care provider will: Take your medical history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms.",
+          "score": 0.5903893709182739
+        },
+        {
+          "url": "https://medlineplus.gov/migraine.html",
+          "topic": "migraine",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "id": "329c1492ca480f126cc0fb7efd276fb78c9e3b1683a828b95ba4dcfc51293c74",
+          "text": "ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce the number and severity of migraines. Biofeedback uses electronic devices to teach you to control certain body functions, such as your heartbeat, blood pressure, and muscle tension. Make a log of what seems to trigger your migraines. You can learn what you need to avoid, such as certain foods and medicines. It also help you figure out what you should do, such as establishing a consistent sleep schedule and eating regular meals. Hormone therapy may help some women whose migraines seem to be linked to their menstrual cycle If you have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health",
+          "score": 0.5882086753845215
+        },
+        {
+          "updated": "unknown",
+          "topic": "migraine",
+          "title": "Migraine | MedlinePlus",
+          "url": "https://medlineplus.gov/migraine.html",
+          "id": "c4e12418c3a3b2fae53395b4e3b64a377af9b91d0996d948bf82016101a5bf90",
+          "text": "have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health care provider about which drug would be right for you. Certain natural treatments, such as riboflavin (vitamin B2) and coenzyme Q10, may help prevent migraines. If your magnesium level is low, you can try taking magnesium. There is also an herb, butterbur, which some people take to prevent migraines. But butterbur may not be safe for long-term use. Always check with your health care provider before taking any supplements. NIH: National Institute of Neurological Disorders and Stroke",
+          "score": 0.5389000177383423
+        }
+      ]
+    },
+    {
+      "question": "What should I know about migraine?",
+      "topic": "migraine",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/migraine.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "migraine",
+          "title": "Migraine | MedlinePlus",
+          "url": "https://medlineplus.gov/migraine.html",
+          "updated": "unknown",
+          "id": "deea625ba86e9929adf82beed93a50fe77af173e1433009b61839cb3d79a80e3",
+          "text": "history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms. So you may also have blood tests, an MRI or CT scan, or other tests. How are migraines treated? There is no cure for migraines. Treatment focuses on relieving symptoms and preventing additional attacks. There are different types of medicines to relieve symptoms. They include triptan drugs, ergotamine drugs, and pain relievers . The sooner you take the medicine, the more effective it is. There are also other things you can do to feel better: Resting with your eyes closed in a quiet, darkened room Placing a cool cloth or ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce",
+          "score": 0.6884180307388306
+        },
+        {
+          "topic": "migraine",
+          "url": "https://medlineplus.gov/migraine.html",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "id": "ac95202ccddf428097efbf867017bb85097865196e8cb662a52fe26561a87c3d",
+          "text": "What are migraines? Migraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound. What causes migraines? Researchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include: Stress Anxiety Hormonal changes in women Bright or flashing lights Loud noises Strong smells Medicines Too much or not enough sleep Sudden changes in weather or environment Overexertion (too much physical activity) Tobacco Caffeine or caffeine withdrawal Skipped meals Medication overuse (taking medicine for migraines too often) Some people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers.",
+          "score": 0.6674509048461914
+        },
+        {
+          "url": "https://medlineplus.gov/migraine.html",
+          "topic": "migraine",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "id": "329c1492ca480f126cc0fb7efd276fb78c9e3b1683a828b95ba4dcfc51293c74",
+          "text": "ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce the number and severity of migraines. Biofeedback uses electronic devices to teach you to control certain body functions, such as your heartbeat, blood pressure, and muscle tension. Make a log of what seems to trigger your migraines. You can learn what you need to avoid, such as certain foods and medicines. It also help you figure out what you should do, such as establishing a consistent sleep schedule and eating regular meals. Hormone therapy may help some women whose migraines seem to be linked to their menstrual cycle If you have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health",
+          "score": 0.6536186933517456
+        },
+        {
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/migraine.html",
+          "topic": "migraine",
+          "id": "c4e12418c3a3b2fae53395b4e3b64a377af9b91d0996d948bf82016101a5bf90",
+          "text": "have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health care provider about which drug would be right for you. Certain natural treatments, such as riboflavin (vitamin B2) and coenzyme Q10, may help prevent migraines. If your magnesium level is low, you can try taking magnesium. There is also an herb, butterbur, which some people take to prevent migraines. But butterbur may not be safe for long-term use. Always check with your health care provider before taking any supplements. NIH: National Institute of Neurological Disorders and Stroke",
+          "score": 0.6413301825523376
+        },
+        {
+          "url": "https://medlineplus.gov/migraine.html",
+          "title": "Migraine | MedlinePlus",
+          "topic": "migraine",
+          "updated": "unknown",
+          "id": "e4907c88a58d8731bbb8304c13deaffef4fe4ba8971e1e4d7a6a8a629f5a851f",
+          "text": "severe. It typically causes throbbing or pulsing pain, which is often on one side of your head. But sometimes you can have a migraine without a headache. Other migraine symptoms may include Increased sensitivity to light, noise, and odors Nausea and vomiting Worsened pain when you move, cough, or sneeze Postdrome (following the headache). You may feel exhausted, weak, and confused after a migraine. This can last up to a day. Migraines are more common in the morning; people often wake up with them. Some people have migraines at predictable times, such as before menstruation or on weekends following a stressful week of work. How are migraines diagnosed? To make a diagnosis, your health care provider will: Take your medical history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms.",
+          "score": 0.6372089982032776
+        }
+      ]
+    },
+    {
+      "question": "What is allergies?",
+      "topic": "allergy",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/allergy.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/allergy.html",
+          "topic": "allergy",
+          "updated": "unknown",
+          "title": "Allergies | Hypersensivity | MedlinePlus",
+          "id": "d31effe198aa043516559f0ce52feb7f27e31c2f2fb4385faa4dcd1143800995",
+          "text": "An allergy is a reaction by your immune system to something that does not bother most other people. People who have allergies often are sensitive to more than one thing. Substances that often cause reactions are: Pollen Dust mites Mold spores Pet dander Food Insect stings Medicines Normally, your immune system fights germs. It is your body's defense system. In most allergic reactions, however, it is responding to a false alarm. Genes and the environment probably both play a role. Allergies can cause a variety of symptoms such as a runny nose, sneezing, itching, rashes , swelling, or asthma . Allergies can range from minor to severe. Anaphylaxis is a severe reaction that can be life-threatening. Doctors use skin and blood tests to diagnose allergies. Treatments include medicines, allergy shots, and avoiding the substances that cause the reactions.",
+          "score": 0.7303375601768494
+        },
+        {
+          "updated": "unknown",
+          "topic": "asthma",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "url": "https://medlineplus.gov/asthma.html",
+          "id": "65549d29cd1b7ef2a728339a2687e1b6954fc818f85024201d7b6e17fc80c870",
+          "text": "asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such as cockroaches and mice Nonallergic asthma is caused by triggers that are not allergens, such as: Breathing in cold air Certain medicines Household chemicals Infections such as colds and the flu Outdoor air pollution Tobacco smoke Occupational asthma is caused by breathing in chemicals or industrial dusts at work Exercise-induced asthma happens during physical exercise, especially when the air is dry Asthma triggers may be different for each person and can change over time. Who is at risk for asthma? Asthma affects people of all ages, but it often starts during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child.",
+          "score": 0.5692071914672852
+        },
+        {
+          "url": "https://medlineplus.gov/asthma.html",
+          "topic": "asthma",
+          "updated": "unknown",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "id": "514746b63cb5e0b77fc84aaf05177dc808114bd088fb1295babb38041b56c8d9",
+          "text": "What is asthma? Asthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing , and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up. What causes asthma? The exact cause of asthma is unknown. Genetics and your environment likely play a role in who gets asthma. An asthma attack can happen when you are exposed to an asthma trigger. An asthma trigger is something that can set off or worsen your asthma symptoms. Different triggers can cause different types of asthma: Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such",
+          "score": 0.5609886646270752
+        },
+        {
+          "updated": "unknown",
+          "topic": "asthma",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "url": "https://medlineplus.gov/asthma.html",
+          "id": "329cf6711a160784bbd2820c2dafd38ec2ffdcdfdcdea5cc03706ef69661806b",
+          "text": "allergies. These tests check which allergens cause a reaction from your immune system. What are the treatments for asthma? If you have asthma, you will work with your health care provider to create a treatment plan. The plan will include ways to manage your asthma symptoms and prevent asthma attacks. It will include: Strategies to avoid triggers. For example, if tobacco smoke is a trigger for you, you should not smoke or allow other people to smoke in your home or car. Short-term relief medicines, also called quick-relief medicines. They help prevent symptoms or relieve symptoms during an asthma attack. They include an inhaler to carry with you all the time. It may also include other types of medicines which work quickly to help open your airways. Control medicines. You take them every day to help prevent symptoms. They work by reducing airway inflammation and preventing narrowing of the airways.",
+          "score": 0.46953749656677246
+        },
+        {
+          "url": "https://medlineplus.gov/asthma.html",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "updated": "unknown",
+          "topic": "asthma",
+          "id": "91626320b4c0dbb7b7a1e6aa267f178164f8a8860eb6753d30ddffbdcff62dc2",
+          "text": "during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child. Being exposed to certain substances at work , such as chemical irritants or industrial dusts. Genetics and family history. You are more likely to have asthma if one of your parents has it, especially if it's your mother. Race or ethnicity. Black and African Americans and Puerto Ricans are at higher risk of asthma than people of other races or ethnicities. Having other diseases or conditions such as obesity and allergies . Often having viral respiratory infections as a young child. Sex. In children, asthma is more common in boys. In teens and adults, it is more common in women. What are the symptoms of asthma? The symptoms of asthma include: Chest tightness Coughing, especially at night or early morning",
+          "score": 0.3810770511627197
+        }
+      ]
+    },
+    {
+      "question": "What should I know about allergies?",
+      "topic": "allergy",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/allergy.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/allergy.html",
+          "updated": "unknown",
+          "title": "Allergies | Hypersensivity | MedlinePlus",
+          "topic": "allergy",
+          "id": "d31effe198aa043516559f0ce52feb7f27e31c2f2fb4385faa4dcd1143800995",
+          "text": "An allergy is a reaction by your immune system to something that does not bother most other people. People who have allergies often are sensitive to more than one thing. Substances that often cause reactions are: Pollen Dust mites Mold spores Pet dander Food Insect stings Medicines Normally, your immune system fights germs. It is your body's defense system. In most allergic reactions, however, it is responding to a false alarm. Genes and the environment probably both play a role. Allergies can cause a variety of symptoms such as a runny nose, sneezing, itching, rashes , swelling, or asthma . Allergies can range from minor to severe. Anaphylaxis is a severe reaction that can be life-threatening. Doctors use skin and blood tests to diagnose allergies. Treatments include medicines, allergy shots, and avoiding the substances that cause the reactions.",
+          "score": 0.7009681463241577
+        },
+        {
+          "updated": "unknown",
+          "topic": "asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "id": "329cf6711a160784bbd2820c2dafd38ec2ffdcdfdcdea5cc03706ef69661806b",
+          "text": "allergies. These tests check which allergens cause a reaction from your immune system. What are the treatments for asthma? If you have asthma, you will work with your health care provider to create a treatment plan. The plan will include ways to manage your asthma symptoms and prevent asthma attacks. It will include: Strategies to avoid triggers. For example, if tobacco smoke is a trigger for you, you should not smoke or allow other people to smoke in your home or car. Short-term relief medicines, also called quick-relief medicines. They help prevent symptoms or relieve symptoms during an asthma attack. They include an inhaler to carry with you all the time. It may also include other types of medicines which work quickly to help open your airways. Control medicines. You take them every day to help prevent symptoms. They work by reducing airway inflammation and preventing narrowing of the airways.",
+          "score": 0.5264618992805481
+        },
+        {
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "url": "https://medlineplus.gov/asthma.html",
+          "updated": "unknown",
+          "topic": "asthma",
+          "id": "65549d29cd1b7ef2a728339a2687e1b6954fc818f85024201d7b6e17fc80c870",
+          "text": "asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such as cockroaches and mice Nonallergic asthma is caused by triggers that are not allergens, such as: Breathing in cold air Certain medicines Household chemicals Infections such as colds and the flu Outdoor air pollution Tobacco smoke Occupational asthma is caused by breathing in chemicals or industrial dusts at work Exercise-induced asthma happens during physical exercise, especially when the air is dry Asthma triggers may be different for each person and can change over time. Who is at risk for asthma? Asthma affects people of all ages, but it often starts during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child.",
+          "score": 0.5234556198120117
+        },
+        {
+          "url": "https://medlineplus.gov/asthma.html",
+          "topic": "asthma",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "updated": "unknown",
+          "id": "514746b63cb5e0b77fc84aaf05177dc808114bd088fb1295babb38041b56c8d9",
+          "text": "What is asthma? Asthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing , and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up. What causes asthma? The exact cause of asthma is unknown. Genetics and your environment likely play a role in who gets asthma. An asthma attack can happen when you are exposed to an asthma trigger. An asthma trigger is something that can set off or worsen your asthma symptoms. Different triggers can cause different types of asthma: Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include: Dust mites Mold Pets Pollen from grass, trees, and weeds Waste from pests such",
+          "score": 0.49243301153182983
+        },
+        {
+          "updated": "unknown",
+          "topic": "asthma",
+          "title": "Asthma | Asthma Attack | MedlinePlus",
+          "url": "https://medlineplus.gov/asthma.html",
+          "id": "91626320b4c0dbb7b7a1e6aa267f178164f8a8860eb6753d30ddffbdcff62dc2",
+          "text": "during childhood. Certain factors can raise your risk of having asthma: Being exposed to secondhand smoke when your mother is pregnant with you or when you are a small child. Being exposed to certain substances at work , such as chemical irritants or industrial dusts. Genetics and family history. You are more likely to have asthma if one of your parents has it, especially if it's your mother. Race or ethnicity. Black and African Americans and Puerto Ricans are at higher risk of asthma than people of other races or ethnicities. Having other diseases or conditions such as obesity and allergies . Often having viral respiratory infections as a young child. Sex. In children, asthma is more common in boys. In teens and adults, it is more common in women. What are the symptoms of asthma? The symptoms of asthma include: Chest tightness Coughing, especially at night or early morning",
+          "score": 0.4515247344970703
+        }
+      ]
+    },
+    {
+      "question": "What is dehydration?",
+      "topic": "dehydration",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/dehydration.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+          "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+          "score": 0.6368981599807739
+        },
+        {
+          "url": "https://medlineplus.gov/dehydration.html",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "updated": "unknown",
+          "topic": "dehydration",
+          "id": "ab837e114aba2afbe9daa0445412913bf67a24fb75aacace75df339b9248d355",
+          "text": "diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines that cause them to urinate or sweat more People who exercise or work outdoors during hot weather What are the symptoms of dehydration? In adults , the symptoms of dehydration include: Feeling very thirsty Dry mouth Urinating and sweating less than usual Dark-colored urine Dry skin Feeling tired Dizziness In infants and young children , the symptoms of dehydration include: Dry mouth and tongue Crying without tears No wet diapers for 3 hours or more A high fever Being unusually sleepy or drowsy Irritability Eyes that look sunken Dehydration can be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing",
+          "score": 0.5464620590209961
+        },
+        {
+          "topic": "dehydration",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "id": "6d92287387ca17472d4eb6b952c9460f7f117fb4b4629947a92423271cf5129e",
+          "text": "and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just need to drink lots of water. If you lost electrolytes, sports drinks may help. There are also oral rehydration solutions for children. You can buy those without a prescription. Severe cases may be treated with intravenous (IV) fluids with salt in a hospital. Can dehydration be prevented? The key to preventing dehydration is making sure that you get enough fluids: Drink enough water every day. Each person's needs can be different, so ask your health care provider how much you should be drinking each day. Avoid drinks that have sugar and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports",
+          "score": 0.5184817314147949
+        },
+        {
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "d910fff563815ec8dacb87e5cd695cad4ae04d98d3cd4391ef26baef75f0e4bd",
+          "text": "be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing Shock How is dehydration diagnosed? To find out if you have dehydration, your health care provider will: Do a physical exam Check your vital signs Ask about your symptoms Your provider may also order tests, such as: Blood tests to check your electrolyte levels, especially potassium and sodium . Electrolytes are minerals in your body that have an electric charge. They have many important jobs, including helping to keep a balance of fluids in your body. Blood tests to check your kidney function . Urine tests to check for dehydration and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just",
+          "score": 0.4017876386642456
+        },
+        {
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "topic": "dehydration",
+          "id": "70f00d77ae89e54c35165f61500dc11b77a94cce7938942f58cd5ce97781d08d",
+          "text": "and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports drinks can help you. But some sports drinks have lots of sugar, so be careful not to drink too much of them. Get extra fluids when you are sick. If you are having trouble keeping liquids down, you can try taking small sips of water or sucking on ice chips.",
+          "score": 0.33775603771209717
+        }
+      ]
+    },
+    {
+      "question": "What should I know about dehydration?",
+      "topic": "dehydration",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/dehydration.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "id": "ab837e114aba2afbe9daa0445412913bf67a24fb75aacace75df339b9248d355",
+          "text": "diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines that cause them to urinate or sweat more People who exercise or work outdoors during hot weather What are the symptoms of dehydration? In adults , the symptoms of dehydration include: Feeling very thirsty Dry mouth Urinating and sweating less than usual Dark-colored urine Dry skin Feeling tired Dizziness In infants and young children , the symptoms of dehydration include: Dry mouth and tongue Crying without tears No wet diapers for 3 hours or more A high fever Being unusually sleepy or drowsy Irritability Eyes that look sunken Dehydration can be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing",
+          "score": 0.6736962795257568
+        },
+        {
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+          "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+          "score": 0.6493625044822693
+        },
+        {
+          "topic": "dehydration",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "6d92287387ca17472d4eb6b952c9460f7f117fb4b4629947a92423271cf5129e",
+          "text": "and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just need to drink lots of water. If you lost electrolytes, sports drinks may help. There are also oral rehydration solutions for children. You can buy those without a prescription. Severe cases may be treated with intravenous (IV) fluids with salt in a hospital. Can dehydration be prevented? The key to preventing dehydration is making sure that you get enough fluids: Drink enough water every day. Each person's needs can be different, so ask your health care provider how much you should be drinking each day. Avoid drinks that have sugar and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports",
+          "score": 0.6477034091949463
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "topic": "dehydration",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "id": "d910fff563815ec8dacb87e5cd695cad4ae04d98d3cd4391ef26baef75f0e4bd",
+          "text": "be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing Shock How is dehydration diagnosed? To find out if you have dehydration, your health care provider will: Do a physical exam Check your vital signs Ask about your symptoms Your provider may also order tests, such as: Blood tests to check your electrolyte levels, especially potassium and sodium . Electrolytes are minerals in your body that have an electric charge. They have many important jobs, including helping to keep a balance of fluids in your body. Blood tests to check your kidney function . Urine tests to check for dehydration and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just",
+          "score": 0.5808192491531372
+        },
+        {
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "id": "70f00d77ae89e54c35165f61500dc11b77a94cce7938942f58cd5ce97781d08d",
+          "text": "and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports drinks can help you. But some sports drinks have lots of sugar, so be careful not to drink too much of them. Get extra fluids when you are sick. If you are having trouble keeping liquids down, you can try taking small sips of water or sucking on ice chips.",
+          "score": 0.4310649633407593
+        }
+      ]
+    },
+    {
+      "question": "What is influenza?",
+      "topic": "influenza",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/influenza.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "topic": "influenza",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/influenza.html",
+          "id": "61e58fd6e7cb4d612979d51d18f642a11e88dd86d5f58b474d6866593085aa05",
+          "text": "What is the flu? The flu, also called influenza, is a respiratory infection caused by viruses. Each year, millions of Americans get sick with the flu. Sometimes it causes mild illness. But it can also be serious or even deadly, especially for people over 65, newborn babies, and people with certain chronic illnesses. What causes the flu? The flu is caused by flu viruses that spread from person to person. When someone with the flu coughs, sneezes, or talks, they spray tiny droplets. These droplets can land in the mouths or noses of people who are nearby. Less often, a person may get flu by touching a surface or object that has flu virus on it and then touching their own mouth, nose, or possibly their eyes. What are the symptoms of the flu? Symptoms of the flu come on suddenly and may include: Fever or feeling feverish/chills Cough Sore",
+          "score": 0.6197906732559204
+        },
+        {
+          "updated": "unknown",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "topic": "influenza",
+          "url": "https://medlineplus.gov/influenza.html",
+          "id": "01a87278410fbf62eff859b104d5f9cafa8549b1dbb6da10d8561fb0fe745a8c",
+          "text": "something else. For example, \"stomach flu\" isn't the flu; it's gastroenteritis . What other problems can the flu cause? Some people who get the flu will develop complications. Some of these complications can be serious or even life-threatening. They include: Bronchitis Ear infection Sinus infection Pneumonia Inflammation of the heart (myocarditis), brain ( encephalitis ), or muscle tissues ( myositis , rhabdomyolysis) The flu also can make chronic health problems worse. For example, people with asthma may have asthma attacks while they have flu. Certain people are more likely to have complications from the flu, including: Adults 65 and older Pregnant women Children younger than 5 People with certain chronic health conditions, such as asthma, diabetes, and heart disease How is the flu diagnosed? To diagnose the flu, health care providers will first do a medical history and ask about your symptoms. There are several tests for the flu .",
+          "score": 0.49440526962280273
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/influenza.html",
+          "topic": "influenza",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "id": "3c9e29ce162ef26cd1fb0660761d896f295bddca3199985647698e5a732e00c0",
+          "text": "cough and washing your hands often. This can help stop the spread of germs and prevent the flu. Centers for Disease Control and Prevention",
+          "score": 0.46548497676849365
+        },
+        {
+          "url": "https://medlineplus.gov/influenza.html",
+          "updated": "unknown",
+          "topic": "influenza",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "id": "f6714f783b561c9abca8b818362cdd5af1cfc7f14cb27ad08b1897ebef0a79a9",
+          "text": "own mouth, nose, or possibly their eyes. What are the symptoms of the flu? Symptoms of the flu come on suddenly and may include: Fever or feeling feverish/chills Cough Sore throat Runny or stuffy nose Muscle or body aches Headaches Fatigue (tiredness) Some people may also have vomiting and diarrhea . This is more common in children. Sometimes people have trouble figuring out whether they have a cold or the flu. There are differences between them: Signs and Symptoms Cold Flu Start of symptoms Slowly Suddenly Fever Rarely Usually Aches Sometimes (slight) Usually Fatigue, weakness Sometimes Usually Headache Rarely Common Stuffy nose, sneezing, or sore throat Common Sometimes Sometimes people say that they have a \"flu\" when they really have something else. For example, \"stomach flu\" isn't the flu; it's gastroenteritis . What other problems can the flu cause? Some people who get the flu will develop complications. Some of",
+          "score": 0.45490479469299316
+        },
+        {
+          "url": "https://medlineplus.gov/influenza.html",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "topic": "influenza",
+          "updated": "unknown",
+          "id": "27d85f7fcbd88c1f36292e85793f1934b39a00521fc513cd9e2c8d63c65ab8cf",
+          "text": "the flu should stay home and avoid contact with others, except to get medical care. But if you have symptoms of flu and are in a high risk group or are very sick or worried about your illness, contact your health care provider. You might need antiviral medicines to treat your flu. Antiviral medicines can make the illness milder and shorten the time you are sick. They also can prevent serious flu complications. They usually work best when you start taking them within 2 days of getting sick. Can the flu be prevented? The best way to prevent the flu is to get a flu vaccine every year. But it's also important to have good health habits like covering your cough and washing your hands often. This can help stop the spread of germs and prevent the flu. Centers for Disease Control and Prevention",
+          "score": 0.4293307065963745
+        }
+      ]
+    },
+    {
+      "question": "What should I know about influenza?",
+      "topic": "influenza",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/influenza.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/influenza.html",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "updated": "unknown",
+          "topic": "influenza",
+          "id": "61e58fd6e7cb4d612979d51d18f642a11e88dd86d5f58b474d6866593085aa05",
+          "text": "What is the flu? The flu, also called influenza, is a respiratory infection caused by viruses. Each year, millions of Americans get sick with the flu. Sometimes it causes mild illness. But it can also be serious or even deadly, especially for people over 65, newborn babies, and people with certain chronic illnesses. What causes the flu? The flu is caused by flu viruses that spread from person to person. When someone with the flu coughs, sneezes, or talks, they spray tiny droplets. These droplets can land in the mouths or noses of people who are nearby. Less often, a person may get flu by touching a surface or object that has flu virus on it and then touching their own mouth, nose, or possibly their eyes. What are the symptoms of the flu? Symptoms of the flu come on suddenly and may include: Fever or feeling feverish/chills Cough Sore",
+          "score": 0.6546380519866943
+        },
+        {
+          "topic": "influenza",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/influenza.html",
+          "id": "01a87278410fbf62eff859b104d5f9cafa8549b1dbb6da10d8561fb0fe745a8c",
+          "text": "something else. For example, \"stomach flu\" isn't the flu; it's gastroenteritis . What other problems can the flu cause? Some people who get the flu will develop complications. Some of these complications can be serious or even life-threatening. They include: Bronchitis Ear infection Sinus infection Pneumonia Inflammation of the heart (myocarditis), brain ( encephalitis ), or muscle tissues ( myositis , rhabdomyolysis) The flu also can make chronic health problems worse. For example, people with asthma may have asthma attacks while they have flu. Certain people are more likely to have complications from the flu, including: Adults 65 and older Pregnant women Children younger than 5 People with certain chronic health conditions, such as asthma, diabetes, and heart disease How is the flu diagnosed? To diagnose the flu, health care providers will first do a medical history and ask about your symptoms. There are several tests for the flu .",
+          "score": 0.6200220584869385
+        },
+        {
+          "url": "https://medlineplus.gov/influenza.html",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "topic": "influenza",
+          "updated": "unknown",
+          "id": "3c9e29ce162ef26cd1fb0660761d896f295bddca3199985647698e5a732e00c0",
+          "text": "cough and washing your hands often. This can help stop the spread of germs and prevent the flu. Centers for Disease Control and Prevention",
+          "score": 0.614018976688385
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/influenza.html",
+          "topic": "influenza",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "id": "27d85f7fcbd88c1f36292e85793f1934b39a00521fc513cd9e2c8d63c65ab8cf",
+          "text": "the flu should stay home and avoid contact with others, except to get medical care. But if you have symptoms of flu and are in a high risk group or are very sick or worried about your illness, contact your health care provider. You might need antiviral medicines to treat your flu. Antiviral medicines can make the illness milder and shorten the time you are sick. They also can prevent serious flu complications. They usually work best when you start taking them within 2 days of getting sick. Can the flu be prevented? The best way to prevent the flu is to get a flu vaccine every year. But it's also important to have good health habits like covering your cough and washing your hands often. This can help stop the spread of germs and prevent the flu. Centers for Disease Control and Prevention",
+          "score": 0.5798832178115845
+        },
+        {
+          "url": "https://medlineplus.gov/influenza.html",
+          "title": "Flu | Flu Symptoms | Stomach Flu | Influenza | MedlinePlus",
+          "topic": "influenza",
+          "updated": "unknown",
+          "id": "f6714f783b561c9abca8b818362cdd5af1cfc7f14cb27ad08b1897ebef0a79a9",
+          "text": "own mouth, nose, or possibly their eyes. What are the symptoms of the flu? Symptoms of the flu come on suddenly and may include: Fever or feeling feverish/chills Cough Sore throat Runny or stuffy nose Muscle or body aches Headaches Fatigue (tiredness) Some people may also have vomiting and diarrhea . This is more common in children. Sometimes people have trouble figuring out whether they have a cold or the flu. There are differences between them: Signs and Symptoms Cold Flu Start of symptoms Slowly Suddenly Fever Rarely Usually Aches Sometimes (slight) Usually Fatigue, weakness Sometimes Usually Headache Rarely Common Stuffy nose, sneezing, or sore throat Common Sometimes Sometimes people say that they have a \"flu\" when they really have something else. For example, \"stomach flu\" isn't the flu; it's gastroenteritis . What other problems can the flu cause? Some people who get the flu will develop complications. Some of",
+          "score": 0.5792236924171448
+        }
+      ]
+    },
+    {
+      "question": "What is sleep disorders?",
+      "topic": "sleepdisorders",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/sleepdisorders.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "title": "Sleep Disorders | MedlinePlus",
+          "updated": "unknown",
+          "topic": "sleepdisorders",
+          "id": "6f79a7552fced6fbbd6d85c05db1a3031d8fedff680d0219eda4b13bd4e47527",
+          "text": "What is sleep? While you are sleeping your brain and body functions are still active. Sleep is a natural process that helps your body restore energy, supports learning and memory, and keeps you healthy. It's not just the number of hours of sleep you get that matters. The quality of your sleep is also important. During the night, your brain cycles through different stages of non-rapid eye movement (non-REM) sleep and rapid eye movement (REM) sleep. If your sleep is often interrupted, you may not get enough time in certain stages of sleep. Poor-quality sleep does more than make you feel tired. It can affect your physical and mental health, thinking, and daily functioning. What are sleep disorders? Sleep disorders are conditions that disturb your normal sleep patterns. There are many types of sleep disorders. Some general types include: Insomnia , which is trouble falling asleep or staying asleep. Sleep-related",
+          "score": 0.7438121438026428
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "title": "Sleep Disorders | MedlinePlus",
+          "topic": "sleepdisorders",
+          "id": "35f7b59d900e7a8275898eff47aa04a80a560b094d0e814d4680ffd06538f442",
+          "text": "are conditions that disturb your normal sleep patterns. There are many types of sleep disorders. Some general types include: Insomnia , which is trouble falling asleep or staying asleep. Sleep-related breathing disorders such as sleep apnea , a condition in which you stop breathing for 10 seconds or more during sleep. Sleep-related movement disorders such as restless leg syndrome (RLS), which involves tingling or prickling sensations in your legs, and a strong urge to move them. Hypersomnia, which is extreme daytime sleepiness. This includes narcolepsy. Circadian rhythm sleep-wake disorders , which are problems falling asleep or waking up at the right times. This may be due to shift work or jet lag. Parasomnia , which is unusual behaviors during sleep or while falling asleep or waking up. This may include sleepwalking, talking, or eating during sleep. Some people who feel tired during the day have a true sleep disorder, while",
+          "score": 0.6833196878433228
+        },
+        {
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "topic": "sleepdisorders",
+          "title": "Sleep Disorders | MedlinePlus",
+          "updated": "unknown",
+          "id": "6325a7aaf6a4be699401824259331f510f00bfbdd9ad60efb0c66c2fc12256ce",
+          "text": "or while falling asleep or waking up. This may include sleepwalking, talking, or eating during sleep. Some people who feel tired during the day have a true sleep disorder, while others simply don't get enough sleep. The amount of sleep you need depends on your age, lifestyle, health, and sleep patterns. Most adults need about 7-9 hours each night. What causes sleep disorders? There are different causes for different sleep disorders. They may include: Other health conditions, such as heart disease , lung disease , nerve disorders , or pain Mental illnesses , including depression and anxiety Medicines Genetics Sometimes the cause is unknown. Other factors that may contribute to sleep problems include: Using caffeine or alcohol Having an irregular schedule, such as working the night shift Aging, since older adults may sleep less, spend less time in deep sleep, and wake easily What are the symptoms of sleep disorders?",
+          "score": 0.6401600241661072
+        },
+        {
+          "updated": "unknown",
+          "title": "Sleep Disorders | MedlinePlus",
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "topic": "sleepdisorders",
+          "id": "cd07273ab06e9d182256972f43f774be7725fd025192482cc2ff7fba1088d312",
+          "text": "(polysomnogram). Most sleep studies monitor and record data about your body during a full night of sleep. The data includes: Brain wave activity Eye movements Breathing rate Blood pressure Heart rate and electrical activity in the heart and other muscles Other types of sleep studies may check how quickly you fall asleep during daytime naps or how well you can stay awake during the day. What are the treatments for sleep disorders? Treatments for sleep disorders depend on which disorder you have. They may include: Practicing good sleep habits and other lifestyle changes, such as eating a healthy diet and getting regular exercise Reducing anxiety about sleep with cognitive behavioral therapy or relaxation techniques Using a CPAP (continuous positive airway pressure) machine for sleep apnea Using bright light therapy (in the morning) Taking sleep aid medicines, or natural products such as melatonin Always check with your provider before taking any",
+          "score": 0.5962381362915039
+        },
+        {
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "title": "Sleep Disorders | MedlinePlus",
+          "updated": "unknown",
+          "topic": "sleepdisorders",
+          "id": "aceb7fdb256d8ca4eb7fa8929debb05fc48128492ed6fed2379416eac40eb19d",
+          "text": "schedule, such as working the night shift Aging, since older adults may sleep less, spend less time in deep sleep, and wake easily What are the symptoms of sleep disorders? The symptoms of sleep disorders depend on the specific disorder. Some signs that you may have a sleep disorder include that: You regularly take more than 30 minutes to fall asleep. You regularly wake up several times and then have trouble falling back to sleep, or you wake up too early in the morning. You often feel sleepy during the day, take frequent naps, or fall asleep at the wrong times during the day. Your bed partner says that when you sleep, you snore loudly, snort, gasp, make choking sounds, or stop breathing for short periods. You have creeping or tingling sensations in your legs or arms that are relieved by moving or massaging them, especially in the evening and",
+          "score": 0.586584210395813
+        }
+      ]
+    },
+    {
+      "question": "What should I know about sleep disorders?",
+      "topic": "sleepdisorders",
+      "expected_answer": "Review source and label expected answer before evaluation",
+      "supporting_url": "https://medlineplus.gov/sleepdisorders.html",
+      "rank": 1,
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "title": "Sleep Disorders | MedlinePlus",
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "topic": "sleepdisorders",
+          "id": "6325a7aaf6a4be699401824259331f510f00bfbdd9ad60efb0c66c2fc12256ce",
+          "text": "or while falling asleep or waking up. This may include sleepwalking, talking, or eating during sleep. Some people who feel tired during the day have a true sleep disorder, while others simply don't get enough sleep. The amount of sleep you need depends on your age, lifestyle, health, and sleep patterns. Most adults need about 7-9 hours each night. What causes sleep disorders? There are different causes for different sleep disorders. They may include: Other health conditions, such as heart disease , lung disease , nerve disorders , or pain Mental illnesses , including depression and anxiety Medicines Genetics Sometimes the cause is unknown. Other factors that may contribute to sleep problems include: Using caffeine or alcohol Having an irregular schedule, such as working the night shift Aging, since older adults may sleep less, spend less time in deep sleep, and wake easily What are the symptoms of sleep disorders?",
+          "score": 0.680315375328064
+        },
+        {
+          "title": "Sleep Disorders | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "topic": "sleepdisorders",
+          "id": "cd07273ab06e9d182256972f43f774be7725fd025192482cc2ff7fba1088d312",
+          "text": "(polysomnogram). Most sleep studies monitor and record data about your body during a full night of sleep. The data includes: Brain wave activity Eye movements Breathing rate Blood pressure Heart rate and electrical activity in the heart and other muscles Other types of sleep studies may check how quickly you fall asleep during daytime naps or how well you can stay awake during the day. What are the treatments for sleep disorders? Treatments for sleep disorders depend on which disorder you have. They may include: Practicing good sleep habits and other lifestyle changes, such as eating a healthy diet and getting regular exercise Reducing anxiety about sleep with cognitive behavioral therapy or relaxation techniques Using a CPAP (continuous positive airway pressure) machine for sleep apnea Using bright light therapy (in the morning) Taking sleep aid medicines, or natural products such as melatonin Always check with your provider before taking any",
+          "score": 0.6635613441467285
+        },
+        {
+          "topic": "sleepdisorders",
+          "title": "Sleep Disorders | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "id": "6f79a7552fced6fbbd6d85c05db1a3031d8fedff680d0219eda4b13bd4e47527",
+          "text": "What is sleep? While you are sleeping your brain and body functions are still active. Sleep is a natural process that helps your body restore energy, supports learning and memory, and keeps you healthy. It's not just the number of hours of sleep you get that matters. The quality of your sleep is also important. During the night, your brain cycles through different stages of non-rapid eye movement (non-REM) sleep and rapid eye movement (REM) sleep. If your sleep is often interrupted, you may not get enough time in certain stages of sleep. Poor-quality sleep does more than make you feel tired. It can affect your physical and mental health, thinking, and daily functioning. What are sleep disorders? Sleep disorders are conditions that disturb your normal sleep patterns. There are many types of sleep disorders. Some general types include: Insomnia , which is trouble falling asleep or staying asleep. Sleep-related",
+          "score": 0.6623303890228271
+        },
+        {
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "updated": "unknown",
+          "title": "Sleep Disorders | MedlinePlus",
+          "topic": "sleepdisorders",
+          "id": "aceb7fdb256d8ca4eb7fa8929debb05fc48128492ed6fed2379416eac40eb19d",
+          "text": "schedule, such as working the night shift Aging, since older adults may sleep less, spend less time in deep sleep, and wake easily What are the symptoms of sleep disorders? The symptoms of sleep disorders depend on the specific disorder. Some signs that you may have a sleep disorder include that: You regularly take more than 30 minutes to fall asleep. You regularly wake up several times and then have trouble falling back to sleep, or you wake up too early in the morning. You often feel sleepy during the day, take frequent naps, or fall asleep at the wrong times during the day. Your bed partner says that when you sleep, you snore loudly, snort, gasp, make choking sounds, or stop breathing for short periods. You have creeping or tingling sensations in your legs or arms that are relieved by moving or massaging them, especially in the evening and",
+          "score": 0.65550696849823
+        },
+        {
+          "title": "Sleep Disorders | MedlinePlus",
+          "topic": "sleepdisorders",
+          "url": "https://medlineplus.gov/sleepdisorders.html",
+          "updated": "unknown",
+          "id": "35f7b59d900e7a8275898eff47aa04a80a560b094d0e814d4680ffd06538f442",
+          "text": "are conditions that disturb your normal sleep patterns. There are many types of sleep disorders. Some general types include: Insomnia , which is trouble falling asleep or staying asleep. Sleep-related breathing disorders such as sleep apnea , a condition in which you stop breathing for 10 seconds or more during sleep. Sleep-related movement disorders such as restless leg syndrome (RLS), which involves tingling or prickling sensations in your legs, and a strong urge to move them. Hypersomnia, which is extreme daytime sleepiness. This includes narcolepsy. Circadian rhythm sleep-wake disorders , which are problems falling asleep or waking up at the right times. This may be due to shift work or jet lag. Parasomnia , which is unusual behaviors during sleep or while falling asleep or waking up. This may include sleepwalking, talking, or eating during sleep. Some people who feel tired during the day have a true sleep disorder, while",
+          "score": 0.6257101893424988
+        }
+      ]
+    }
+  ]
+}

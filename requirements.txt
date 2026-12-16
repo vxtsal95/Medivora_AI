@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+requests
+beautifulsoup4
+chromadb
+sentence-transformers
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+pytest
+piper-tts
+jiwer

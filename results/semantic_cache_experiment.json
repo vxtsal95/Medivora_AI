@@ -1,0 +1,764 @@
+{
+  "development_n": 48,
+  "heldout_n": 42,
+  "development_guarded": [
+    {
+      "threshold": 0.8,
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "tn": 32,
+      "precision": 1.0,
+      "recall": 1.0,
+      "hit_rate": 0.3333333333333333
+    },
+    {
+      "threshold": 0.85,
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "tn": 32,
+      "precision": 1.0,
+      "recall": 1.0,
+      "hit_rate": 0.3333333333333333
+    },
+    {
+      "threshold": 0.9,
+      "tp": 12,
+      "fp": 0,
+      "fn": 4,
+      "tn": 32,
+      "precision": 1.0,
+      "recall": 0.75,
+      "hit_rate": 0.25
+    },
+    {
+      "threshold": 0.95,
+      "tp": 0,
+      "fp": 0,
+      "fn": 16,
+      "tn": 32,
+      "precision": null,
+      "recall": 0.0,
+      "hit_rate": 0.0
+    },
+    {
+      "threshold": 0.98,
+      "tp": 0,
+      "fp": 0,
+      "fn": 16,
+      "tn": 32,
+      "precision": null,
+      "recall": 0.0,
+      "hit_rate": 0.0
+    }
+  ],
+  "development_cosine_only": [
+    {
+      "threshold": 0.8,
+      "tp": 16,
+      "fp": 8,
+      "fn": 0,
+      "tn": 24,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "hit_rate": 0.5
+    },
+    {
+      "threshold": 0.85,
+      "tp": 16,
+      "fp": 8,
+      "fn": 0,
+      "tn": 24,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "hit_rate": 0.5
+    },
+    {
+      "threshold": 0.9,
+      "tp": 12,
+      "fp": 3,
+      "fn": 4,
+      "tn": 29,
+      "precision": 0.8,
+      "recall": 0.75,
+      "hit_rate": 0.3125
+    },
+    {
+      "threshold": 0.95,
+      "tp": 0,
+      "fp": 0,
+      "fn": 16,
+      "tn": 32,
+      "precision": null,
+      "recall": 0.0,
+      "hit_rate": 0.0
+    },
+    {
+      "threshold": 0.98,
+      "tp": 0,
+      "fp": 0,
+      "fn": 16,
+      "tn": 32,
+      "precision": null,
+      "recall": 0.0,
+      "hit_rate": 0.0
+    }
+  ],
+  "selected_threshold": 0.85,
+  "heldout_guarded": {
+    "threshold": 0.85,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "tn": 28,
+    "precision": 1.0,
+    "recall": 1.0,
+    "hit_rate": 0.3333333333333333
+  },
+  "heldout_cosine_only": {
+    "threshold": 0.85,
+    "tp": 14,
+    "fp": 7,
+    "fn": 0,
+    "tn": 21,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "hit_rate": 0.5
+  },
+  "development_pairs": [
+    {
+      "a": "What is diabetes?",
+      "b": "Define diabetes",
+      "label": 1,
+      "similarity": 0.8995868708290083,
+      "intent_match": true
+    },
+    {
+      "a": "What is diabetes?",
+      "b": "Explain diabetes",
+      "label": 1,
+      "similarity": 0.8915880794305963,
+      "intent_match": true
+    },
+    {
+      "a": "What is diabetes?",
+      "b": "What are the symptoms of diabetes?",
+      "label": 0,
+      "similarity": 0.6232660054172424,
+      "intent_match": false
+    },
+    {
+      "a": "What is diabetes?",
+      "b": "What is hypertension?",
+      "label": 0,
+      "similarity": 0.40118704904071406,
+      "intent_match": false
+    },
+    {
+      "a": "What is diabetes?",
+      "b": "Do I have diabetes?",
+      "label": 0,
+      "similarity": 0.6341572102147576,
+      "intent_match": false
+    },
+    {
+      "a": "What is diabetes?",
+      "b": "What is not diabetes?",
+      "label": 0,
+      "similarity": 0.8637817520965402,
+      "intent_match": false
+    },
+    {
+      "a": "What is hypertension?",
+      "b": "Define hypertension",
+      "label": 1,
+      "similarity": 0.9359222042861605,
+      "intent_match": true
+    },
+    {
+      "a": "What is hypertension?",
+      "b": "Explain hypertension",
+      "label": 1,
+      "similarity": 0.9308586912084343,
+      "intent_match": true
+    },
+    {
+      "a": "What is hypertension?",
+      "b": "What are the symptoms of hypertension?",
+      "label": 0,
+      "similarity": 0.6858068668230402,
+      "intent_match": false
+    },
+    {
+      "a": "What is hypertension?",
+      "b": "What is asthma?",
+      "label": 0,
+      "similarity": 0.3329535269472997,
+      "intent_match": false
+    },
+    {
+      "a": "What is hypertension?",
+      "b": "Do I have hypertension?",
+      "label": 0,
+      "similarity": 0.7099958857828707,
+      "intent_match": false
+    },
+    {
+      "a": "What is hypertension?",
+      "b": "What is not hypertension?",
+      "label": 0,
+      "similarity": 0.895986903362613,
+      "intent_match": false
+    },
+    {
+      "a": "What is asthma?",
+      "b": "Define asthma",
+      "label": 1,
+      "similarity": 0.9268136941650501,
+      "intent_match": true
+    },
+    {
+      "a": "What is asthma?",
+      "b": "Explain asthma",
+      "label": 1,
+      "similarity": 0.9216991271359137,
+      "intent_match": true
+    },
+    {
+      "a": "What is asthma?",
+      "b": "What are the symptoms of asthma?",
+      "label": 0,
+      "similarity": 0.6921528975419461,
+      "intent_match": false
+    },
+    {
+      "a": "What is asthma?",
+      "b": "What is anemia?",
+      "label": 0,
+      "similarity": 0.26812382571307447,
+      "intent_match": false
+    },
+    {
+      "a": "What is asthma?",
+      "b": "Do I have asthma?",
+      "label": 0,
+      "similarity": 0.7423709940912857,
+      "intent_match": false
+    },
+    {
+      "a": "What is asthma?",
+      "b": "What is not asthma?",
+      "label": 0,
+      "similarity": 0.897547550251468,
+      "intent_match": false
+    },
+    {
+      "a": "What is anemia?",
+      "b": "Define anemia",
+      "label": 1,
+      "similarity": 0.93208108929761,
+      "intent_match": true
+    },
+    {
+      "a": "What is anemia?",
+      "b": "Explain anemia",
+      "label": 1,
+      "similarity": 0.9378587576746582,
+      "intent_match": true
+    },
+    {
+      "a": "What is anemia?",
+      "b": "What are the symptoms of anemia?",
+      "label": 0,
+      "similarity": 0.6938280540599956,
+      "intent_match": false
+    },
+    {
+      "a": "What is anemia?",
+      "b": "What is heart disease?",
+      "label": 0,
+      "similarity": 0.3405423814042474,
+      "intent_match": false
+    },
+    {
+      "a": "What is anemia?",
+      "b": "Do I have anemia?",
+      "label": 0,
+      "similarity": 0.7468063250732846,
+      "intent_match": false
+    },
+    {
+      "a": "What is anemia?",
+      "b": "What is not anemia?",
+      "label": 0,
+      "similarity": 0.9270912654831892,
+      "intent_match": false
+    },
+    {
+      "a": "What is heart disease?",
+      "b": "Define heart disease",
+      "label": 1,
+      "similarity": 0.925714615275667,
+      "intent_match": true
+    },
+    {
+      "a": "What is heart disease?",
+      "b": "Explain heart disease",
+      "label": 1,
+      "similarity": 0.9164666748628328,
+      "intent_match": true
+    },
+    {
+      "a": "What is heart disease?",
+      "b": "What are the symptoms of heart disease?",
+      "label": 0,
+      "similarity": 0.6967228598716999,
+      "intent_match": false
+    },
+    {
+      "a": "What is heart disease?",
+      "b": "What is stroke?",
+      "label": 0,
+      "similarity": 0.35481454326485334,
+      "intent_match": false
+    },
+    {
+      "a": "What is heart disease?",
+      "b": "Do I have heart disease?",
+      "label": 0,
+      "similarity": 0.7067155250090181,
+      "intent_match": false
+    },
+    {
+      "a": "What is heart disease?",
+      "b": "What is not heart disease?",
+      "label": 0,
+      "similarity": 0.909294175950894,
+      "intent_match": false
+    },
+    {
+      "a": "What is stroke?",
+      "b": "Define stroke",
+      "label": 1,
+      "similarity": 0.9491057980415496,
+      "intent_match": true
+    },
+    {
+      "a": "What is stroke?",
+      "b": "Explain stroke",
+      "label": 1,
+      "similarity": 0.9326075720140558,
+      "intent_match": true
+    },
+    {
+      "a": "What is stroke?",
+      "b": "What are the symptoms of stroke?",
+      "label": 0,
+      "similarity": 0.6535430676321297,
+      "intent_match": false
+    },
+    {
+      "a": "What is stroke?",
+      "b": "What is cholesterol?",
+      "label": 0,
+      "similarity": 0.3320078228740684,
+      "intent_match": false
+    },
+    {
+      "a": "What is stroke?",
+      "b": "Do I have stroke?",
+      "label": 0,
+      "similarity": 0.7292384611673812,
+      "intent_match": false
+    },
+    {
+      "a": "What is stroke?",
+      "b": "What is not stroke?",
+      "label": 0,
+      "similarity": 0.8883831950990728,
+      "intent_match": false
+    },
+    {
+      "a": "What is cholesterol?",
+      "b": "Define cholesterol",
+      "label": 1,
+      "similarity": 0.9131627065344209,
+      "intent_match": true
+    },
+    {
+      "a": "What is cholesterol?",
+      "b": "Explain cholesterol",
+      "label": 1,
+      "similarity": 0.931749345165707,
+      "intent_match": true
+    },
+    {
+      "a": "What is cholesterol?",
+      "b": "What are the symptoms of cholesterol?",
+      "label": 0,
+      "similarity": 0.7122475447107554,
+      "intent_match": false
+    },
+    {
+      "a": "What is cholesterol?",
+      "b": "What is obesity?",
+      "label": 0,
+      "similarity": 0.3569306423680914,
+      "intent_match": false
+    },
+    {
+      "a": "What is cholesterol?",
+      "b": "Do I have cholesterol?",
+      "label": 0,
+      "similarity": 0.7673500337100336,
+      "intent_match": false
+    },
+    {
+      "a": "What is cholesterol?",
+      "b": "What is not cholesterol?",
+      "label": 0,
+      "similarity": 0.9095396603536872,
+      "intent_match": false
+    },
+    {
+      "a": "What is obesity?",
+      "b": "Define obesity",
+      "label": 1,
+      "similarity": 0.8943902696867625,
+      "intent_match": true
+    },
+    {
+      "a": "What is obesity?",
+      "b": "Explain obesity",
+      "label": 1,
+      "similarity": 0.8869772255792853,
+      "intent_match": true
+    },
+    {
+      "a": "What is obesity?",
+      "b": "What are the symptoms of obesity?",
+      "label": 0,
+      "similarity": 0.667705213353595,
+      "intent_match": false
+    },
+    {
+      "a": "What is obesity?",
+      "b": "What is diabetes?",
+      "label": 0,
+      "similarity": 0.5208347286787296,
+      "intent_match": false
+    },
+    {
+      "a": "What is obesity?",
+      "b": "Do I have obesity?",
+      "label": 0,
+      "similarity": 0.6547564662187025,
+      "intent_match": false
+    },
+    {
+      "a": "What is obesity?",
+      "b": "What is not obesity?",
+      "label": 0,
+      "similarity": 0.87643277173822,
+      "intent_match": false
+    }
+  ],
+  "heldout_pairs": [
+    {
+      "a": "What is pneumonia?",
+      "b": "Define pneumonia",
+      "label": 1,
+      "similarity": 0.9345711073297591,
+      "intent_match": true
+    },
+    {
+      "a": "What is pneumonia?",
+      "b": "Explain pneumonia",
+      "label": 1,
+      "similarity": 0.9276211592495978,
+      "intent_match": true
+    },
+    {
+      "a": "What is pneumonia?",
+      "b": "What are the symptoms of pneumonia?",
+      "label": 0,
+      "similarity": 0.6748627921326654,
+      "intent_match": false
+    },
+    {
+      "a": "What is pneumonia?",
+      "b": "What is kidney disease?",
+      "label": 0,
+      "similarity": 0.34011939519035256,
+      "intent_match": false
+    },
+    {
+      "a": "What is pneumonia?",
+      "b": "Do I have pneumonia?",
+      "label": 0,
+      "similarity": 0.7091516172111203,
+      "intent_match": false
+    },
+    {
+      "a": "What is pneumonia?",
+      "b": "What is not pneumonia?",
+      "label": 0,
+      "similarity": 0.915830866722686,
+      "intent_match": false
+    },
+    {
+      "a": "What is kidney disease?",
+      "b": "Define kidney disease",
+      "label": 1,
+      "similarity": 0.9327353076147722,
+      "intent_match": true
+    },
+    {
+      "a": "What is kidney disease?",
+      "b": "Explain kidney disease",
+      "label": 1,
+      "similarity": 0.9410537757202435,
+      "intent_match": true
+    },
+    {
+      "a": "What is kidney disease?",
+      "b": "What are the symptoms of kidney disease?",
+      "label": 0,
+      "similarity": 0.699389533357086,
+      "intent_match": false
+    },
+    {
+      "a": "What is kidney disease?",
+      "b": "What is migraine?",
+      "label": 0,
+      "similarity": 0.18549893939529366,
+      "intent_match": false
+    },
+    {
+      "a": "What is kidney disease?",
+      "b": "Do I have kidney disease?",
+      "label": 0,
+      "similarity": 0.7400790042745267,
+      "intent_match": false
+    },
+    {
+      "a": "What is kidney disease?",
+      "b": "What is not kidney disease?",
+      "label": 0,
+      "similarity": 0.9080326126671295,
+      "intent_match": false
+    },
+    {
+      "a": "What is migraine?",
+      "b": "Define migraine",
+      "label": 1,
+      "similarity": 0.9440464085517355,
+      "intent_match": true
+    },
+    {
+      "a": "What is migraine?",
+      "b": "Explain migraine",
+      "label": 1,
+      "similarity": 0.9428233635249215,
+      "intent_match": true
+    },
+    {
+      "a": "What is migraine?",
+      "b": "What are the symptoms of migraine?",
+      "label": 0,
+      "similarity": 0.69799546242996,
+      "intent_match": false
+    },
+    {
+      "a": "What is migraine?",
+      "b": "What is allergy?",
+      "label": 0,
+      "similarity": 0.29748395056665766,
+      "intent_match": false
+    },
+    {
+      "a": "What is migraine?",
+      "b": "Do I have migraine?",
+      "label": 0,
+      "similarity": 0.7386131728486269,
+      "intent_match": false
+    },
+    {
+      "a": "What is migraine?",
+      "b": "What is not migraine?",
+      "label": 0,
+      "similarity": 0.9090988711294107,
+      "intent_match": false
+    },
+    {
+      "a": "What is allergy?",
+      "b": "Define allergy",
+      "label": 1,
+      "similarity": 0.9184629884680591,
+      "intent_match": true
+    },
+    {
+      "a": "What is allergy?",
+      "b": "Explain allergy",
+      "label": 1,
+      "similarity": 0.9445183301516867,
+      "intent_match": true
+    },
+    {
+      "a": "What is allergy?",
+      "b": "What are the symptoms of allergy?",
+      "label": 0,
+      "similarity": 0.7319913431935687,
+      "intent_match": false
+    },
+    {
+      "a": "What is allergy?",
+      "b": "What is dehydration?",
+      "label": 0,
+      "similarity": 0.21582989836223124,
+      "intent_match": false
+    },
+    {
+      "a": "What is allergy?",
+      "b": "Do I have allergy?",
+      "label": 0,
+      "similarity": 0.774135255058725,
+      "intent_match": false
+    },
+    {
+      "a": "What is allergy?",
+      "b": "What is not allergy?",
+      "label": 0,
+      "similarity": 0.9440911993739547,
+      "intent_match": false
+    },
+    {
+      "a": "What is dehydration?",
+      "b": "Define dehydration",
+      "label": 1,
+      "similarity": 0.9187331232089868,
+      "intent_match": true
+    },
+    {
+      "a": "What is dehydration?",
+      "b": "Explain dehydration",
+      "label": 1,
+      "similarity": 0.9368393111704817,
+      "intent_match": true
+    },
+    {
+      "a": "What is dehydration?",
+      "b": "What are the symptoms of dehydration?",
+      "label": 0,
+      "similarity": 0.734401873278299,
+      "intent_match": false
+    },
+    {
+      "a": "What is dehydration?",
+      "b": "What is influenza?",
+      "label": 0,
+      "similarity": 0.2214902831901849,
+      "intent_match": false
+    },
+    {
+      "a": "What is dehydration?",
+      "b": "Do I have dehydration?",
+      "label": 0,
+      "similarity": 0.7205732305586556,
+      "intent_match": false
+    },
+    {
+      "a": "What is dehydration?",
+      "b": "What is not dehydration?",
+      "label": 0,
+      "similarity": 0.9154005655704492,
+      "intent_match": false
+    },
+    {
+      "a": "What is influenza?",
+      "b": "Define influenza",
+      "label": 1,
+      "similarity": 0.9125060280956839,
+      "intent_match": true
+    },
+    {
+      "a": "What is influenza?",
+      "b": "Explain influenza",
+      "label": 1,
+      "similarity": 0.8946011588379007,
+      "intent_match": true
+    },
+    {
+      "a": "What is influenza?",
+      "b": "What are the symptoms of influenza?",
+      "label": 0,
+      "similarity": 0.6795488633378609,
+      "intent_match": false
+    },
+    {
+      "a": "What is influenza?",
+      "b": "What is sleep disorders?",
+      "label": 0,
+      "similarity": 0.26883221081733694,
+      "intent_match": false
+    },
+    {
+      "a": "What is influenza?",
+      "b": "Do I have influenza?",
+      "label": 0,
+      "similarity": 0.6829336091553089,
+      "intent_match": false
+    },
+    {
+      "a": "What is influenza?",
+      "b": "What is not influenza?",
+      "label": 0,
+      "similarity": 0.8959625814090827,
+      "intent_match": false
+    },
+    {
+      "a": "What is sleep disorders?",
+      "b": "Define sleep disorders",
+      "label": 1,
+      "similarity": 0.9235537264421683,
+      "intent_match": true
+    },
+    {
+      "a": "What is sleep disorders?",
+      "b": "Explain sleep disorders",
+      "label": 1,
+      "similarity": 0.9264719052741055,
+      "intent_match": true
+    },
+    {
+      "a": "What is sleep disorders?",
+      "b": "What are the symptoms of sleep disorders?",
+      "label": 0,
+      "similarity": 0.7190778045043669,
+      "intent_match": false
+    },
+    {
+      "a": "What is sleep disorders?",
+      "b": "What is pneumonia?",
+      "label": 0,
+      "similarity": 0.29698150017984004,
+      "intent_match": false
+    },
+    {
+      "a": "What is sleep disorders?",
+      "b": "Do I have sleep disorders?",
+      "label": 0,
+      "similarity": 0.7080337910151573,
+      "intent_match": false
+    },
+    {
+      "a": "What is sleep disorders?",
+      "b": "What is not sleep disorders?",
+      "label": 0,
+      "similarity": 0.9244367143605626,
+      "intent_match": false
+    }
+  ],
+  "limitation": "Synthetic definition pairs only; evidence overlap, clinical equivalence and production safety not established. Review before enabling."
+}

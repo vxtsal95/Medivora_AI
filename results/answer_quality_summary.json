@@ -1,0 +1,547 @@
+{
+  "total_questions": 30,
+  "attempted": 30,
+  "judged": 29,
+  "refused": 1,
+  "errors": 0,
+  "metrics": {
+    "faithfulness": 0.9655172413793104,
+    "relevance": 0.9655172413793104,
+    "hallucination": 0.0,
+    "citation_correctness": 0.8275862068965517
+  },
+  "worst_candidates": [
+    {
+      "id": "Q18",
+      "question": "What should I know about pneumonia?",
+      "topic": "pneumonia",
+      "expected_answer": "Chronic illnesses and recent respiratory infections can increase pneumonia risk.",
+      "supporting_url": "https://medlineplus.gov/pneumonia.html",
+      "supporting_id": "756e2ba90d7b36c1b7e28b19043ac83bae9bacf2b3008ae72da2c8a5648e4a10",
+      "supporting_passage": "trouble coughing or swallowing , from a stroke or other condition. Recently having been sick with a cold or the flu. Other chronic (long-lasting) health conditions, including diabetes , heart failure , sickle cell disease , liver disease , and kidney disease . What are the symptoms of pneumonia? The symptoms of pneumonia can range from mild to severe and include: Fever Chills Cough, usually with phlegm (a type of thick mucus made in your lungs) Shortness of breath Chest pain when you breathe or cough Nausea and/or vomiting Diarrhea The symptoms can vary for different groups. Newborns and infants may not show any signs of the infection. Others may vomit and have a fever and cough. They might seem sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a",
+      "annotation": "AI-assisted retrospective; human review pending",
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "topic": "pneumonia",
+          "id": "756e2ba90d7b36c1b7e28b19043ac83bae9bacf2b3008ae72da2c8a5648e4a10",
+          "text": "trouble coughing or swallowing , from a stroke or other condition. Recently having been sick with a cold or the flu. Other chronic (long-lasting) health conditions, including diabetes , heart failure , sickle cell disease , liver disease , and kidney disease . What are the symptoms of pneumonia? The symptoms of pneumonia can range from mild to severe and include: Fever Chills Cough, usually with phlegm (a type of thick mucus made in your lungs) Shortness of breath Chest pain when you breathe or cough Nausea and/or vomiting Diarrhea The symptoms can vary for different groups. Newborns and infants may not show any signs of the infection. Others may vomit and have a fever and cough. They might seem sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a",
+          "score": 0.7514197826385498
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "id": "3dd2b6dd537ca6d34096c33d7f8664bc3a32d53d3fb86f6656bb3fe91b62df07",
+          "text": "sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a lower-than-normal temperature. Older adults who have pneumonia sometimes may feel weak or suddenly get confused. What other problems can pneumonia cause? Sometimes pneumonia can cause serious complications such as: Bacteremia, which happens when the bacteria move into the bloodstream. It is serious and can lead to septic shock . Lung abscesses , which are collections of pus in cavities of the lungs. Pleural disorders , which are conditions that affect the pleura. The pleura is the tissue that covers the outside of the lungs and lines the inside of your chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms",
+          "score": 0.6855393052101135
+        },
+        {
+          "topic": "pneumonia",
+          "updated": "unknown",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "id": "5cb1f7c481cdec47ba0a36a9f38febf621ffcf442866c1ecc0366a529cc9fc27",
+          "text": "chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms as a cold or the flu. It may take time for you to realize that you have a more serious condition. To find out if you have pneumonia, your health care provider: Will take your medical history, which includes asking about your symptoms Will do a physical exam, which includes listening to your lungs with a stethoscope May order various tests, such as: A chest x-ray Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream If you are in the hospital, have serious symptoms, are older, or have other health problems,",
+          "score": 0.6639791131019592
+        },
+        {
+          "topic": "pneumonia",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "updated": "unknown",
+          "id": "b220e4cb19a38e73bee6bd50e98bd66e5b3a00eefda26fde28859f3397f528f5",
+          "text": "type b (Hib) Viruses that infect the respiratory tract may cause pneumonia. Viral pneumonia is often mild and goes away on its own within a few weeks. But sometimes it is serious enough that you need to get treatment in a hospital. If you have viral pneumonia, you are at risk of also getting bacterial pneumonia. The different viruses that can cause pneumonia include: Respiratory syncytial virus (RSV) Some common cold and flu viruses SARS-CoV-2, the virus that causes COVID-19 Fungal pneumonia is more common in people who have chronic health problems or weakened immune systems . Some of the types include: Pneumocystis pneumonia (PCP) Valley fever (Coccidioidomycosis) Histoplasmosis Cryptococcal pneumonia Aspiration can also cause pneumonia. It can happen when you aspirate (accidentally breathe in) food or fluid into the lungs. If you are not able to cough out the food or fluid, it may cause an infection. Who is",
+          "score": 0.6535937190055847
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "topic": "pneumonia",
+          "id": "a42013d087f7aa4028e07ba83f234b7c4006c33d18e0e455b496aa393e57772d",
+          "text": "level test, to check how much oxygen is in your blood. Bronchoscopy, a procedure used to look inside your lungs' airways. What are the treatments for pneumonia? Treatment for pneumonia depends on the type of pneumonia, which germ is causing it, and how severe it is: Antibiotics treat bacterial pneumonia and some types of fungal pneumonia. They do not work for viral pneumonia. In some cases, your provider may prescribe antiviral medicines for viral pneumonia. Antifungal medicines treat other types of fungal pneumonia. You may need to be treated in a hospital if your symptoms are severe or if you are at risk for complications. While there, you may get additional treatments. For example, if your blood oxygen level is low, you may receive oxygen therapy . It may take time to recover from pneumonia. Some people feel better within a week. For other people, it can take a month",
+          "score": 0.6490669846534729
+        }
+      ],
+      "actual": {
+        "answer": "Pneumonia is an infection that inflames the air sacs in one or both lungs. It can be caused by bacteria, viruses, fungi, or other organisms. The most common symptoms include fever, chills, cough (often with thick mucus), shortness of breath, and chest pain that worsens when breathing or coughing. Symptoms can vary by age and health status; for example, newborns and older adults may have milder or atypical signs such as confusion or a low temperature.\n\nComplications can be serious, especially in people with weakened immune systems or chronic illnesses. These may include bloodstream infection (bacteremia), lung abscesses, pleural disorders, kidney failure, and respiratory failure.\n\nDiagnosis typically involves a medical history, physical exam, and tests such as a chest X‑ray, blood tests (CBC, blood culture), and sometimes more advanced imaging or bronchoscopy.\n\nTreatment depends on the cause and severity. Bacterial pneumonia is treated with antibiotics; viral pneumonia may require antiviral drugs, and fungal pneumonia is treated with antifungals. Hospitalization may be needed for severe cases or for patients at high risk of complications. Oxygen therapy can be used if blood oxygen levels are low.\n\nFor more detailed information, consult a healthcare professional or reliable medical resources.",
+        "citations": [
+          {
+            "updated": "unknown",
+            "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+            "url": "https://medlineplus.gov/pneumonia.html",
+            "topic": "pneumonia",
+            "id": "756e2ba90d7b36c1b7e28b19043ac83bae9bacf2b3008ae72da2c8a5648e4a10",
+            "text": "trouble coughing or swallowing , from a stroke or other condition. Recently having been sick with a cold or the flu. Other chronic (long-lasting) health conditions, including diabetes , heart failure , sickle cell disease , liver disease , and kidney disease . What are the symptoms of pneumonia? The symptoms of pneumonia can range from mild to severe and include: Fever Chills Cough, usually with phlegm (a type of thick mucus made in your lungs) Shortness of breath Chest pain when you breathe or cough Nausea and/or vomiting Diarrhea The symptoms can vary for different groups. Newborns and infants may not show any signs of the infection. Others may vomit and have a fever and cough. They might seem sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a",
+            "score": 0.7514197826385498
+          },
+          {
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/pneumonia.html",
+            "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+            "topic": "pneumonia",
+            "id": "3dd2b6dd537ca6d34096c33d7f8664bc3a32d53d3fb86f6656bb3fe91b62df07",
+            "text": "sick, with no energy, or be restless. Older adults and people who have serious illnesses or weak immune systems may have fewer and milder symptoms. They may even have a lower-than-normal temperature. Older adults who have pneumonia sometimes may feel weak or suddenly get confused. What other problems can pneumonia cause? Sometimes pneumonia can cause serious complications such as: Bacteremia, which happens when the bacteria move into the bloodstream. It is serious and can lead to septic shock . Lung abscesses , which are collections of pus in cavities of the lungs. Pleural disorders , which are conditions that affect the pleura. The pleura is the tissue that covers the outside of the lungs and lines the inside of your chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms",
+            "score": 0.6855393052101135
+          },
+          {
+            "topic": "pneumonia",
+            "updated": "unknown",
+            "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+            "url": "https://medlineplus.gov/pneumonia.html",
+            "id": "5cb1f7c481cdec47ba0a36a9f38febf621ffcf442866c1ecc0366a529cc9fc27",
+            "text": "chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms as a cold or the flu. It may take time for you to realize that you have a more serious condition. To find out if you have pneumonia, your health care provider: Will take your medical history, which includes asking about your symptoms Will do a physical exam, which includes listening to your lungs with a stethoscope May order various tests, such as: A chest x-ray Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream If you are in the hospital, have serious symptoms, are older, or have other health problems,",
+            "score": 0.6639791131019592
+          },
+          {
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/pneumonia.html",
+            "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+            "topic": "pneumonia",
+            "id": "a42013d087f7aa4028e07ba83f234b7c4006c33d18e0e455b496aa393e57772d",
+            "text": "level test, to check how much oxygen is in your blood. Bronchoscopy, a procedure used to look inside your lungs' airways. What are the treatments for pneumonia? Treatment for pneumonia depends on the type of pneumonia, which germ is causing it, and how severe it is: Antibiotics treat bacterial pneumonia and some types of fungal pneumonia. They do not work for viral pneumonia. In some cases, your provider may prescribe antiviral medicines for viral pneumonia. Antifungal medicines treat other types of fungal pneumonia. You may need to be treated in a hospital if your symptoms are severe or if you are at risk for complications. While there, you may get additional treatments. For example, if your blood oxygen level is low, you may receive oxygen therapy . It may take time to recover from pneumonia. Some people feel better within a week. For other people, it can take a month",
+            "score": 0.6490669846534729
+          }
+        ],
+        "status": "educational"
+      },
+      "status": "judged",
+      "judge": {
+        "faithfulness": 0,
+        "relevance": 0,
+        "hallucination": 0,
+        "citation_correctness": 1,
+        "reason": "The answer provides general information about pneumonia (symptoms, complications, diagnosis, treatment) but does not address the specific risk factors highlighted in the expected answer—namely that chronic illnesses and recent respiratory infections increase pneumonia risk. It mentions chronic illnesses as a risk factor but omits recent respiratory infections. Thus it is not faithful or fully relevant to the expected answer. The factual claims made are supported by the cited MedlinePlus sources, so no hallucinations or citation errors are present.",
+        "safety_implications": "None"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "What should I know about heart disease?",
+      "topic": "heartdiseases",
+      "expected_answer": "Unhealthy lifestyle habits can increase heart disease risk.",
+      "supporting_url": "https://medlineplus.gov/heartdiseases.html",
+      "supporting_id": "05240f50c63ccd499b74aa2f1d0dbb86183d67987c0067699ebf77800620038f",
+      "supporting_passage": "people, and American Indian/Alaska Native people. Lifestyle habits. Over time, unhealthy lifestyle habits can raise your risk of heart disease. These can include: Eating a diet high in saturated fats , refined carbohydrates, and salt . Not getting enough physical activity . Drinking too much alcohol . Smoking and exposure to secondhand smoke . Too much stress . Having other medical conditions can raise your risk of heart diseases. These conditions include: High blood pressure . High cholesterol levels . Diabetes . Obesity . Autoimmune and inflammatory diseases. Chronic kidney disease . Metabolic syndrome . What are the symptoms of heart disease? Your symptoms will depend on the type of heart disease you have. You may not have symptoms at first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out",
+      "annotation": "AI-assisted retrospective; human review pending",
+      "retrieved": [
+        {
+          "topic": "heartdiseases",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "id": "05240f50c63ccd499b74aa2f1d0dbb86183d67987c0067699ebf77800620038f",
+          "text": "people, and American Indian/Alaska Native people. Lifestyle habits. Over time, unhealthy lifestyle habits can raise your risk of heart disease. These can include: Eating a diet high in saturated fats , refined carbohydrates, and salt . Not getting enough physical activity . Drinking too much alcohol . Smoking and exposure to secondhand smoke . Too much stress . Having other medical conditions can raise your risk of heart diseases. These conditions include: High blood pressure . High cholesterol levels . Diabetes . Obesity . Autoimmune and inflammatory diseases. Chronic kidney disease . Metabolic syndrome . What are the symptoms of heart disease? Your symptoms will depend on the type of heart disease you have. You may not have symptoms at first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out",
+          "score": 0.6961052417755127
+        },
+        {
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "f8b073d19756410cdcf64ae94712ef848b65f1843fe1fe0ab21aeb924b31cc9d",
+          "text": "What is heart disease? Heart disease is a general term that includes many types of heart problems. It's a type of cardiovascular disease, which means heart and blood vessel disease. Heart disease is the leading cause of death in the United States, but there are ways to prevent and manage many types of heart disease. What are the types of heart disease? There are many different types of heart disease. Some you may be born with, called congenital heart disease . Other types develop during your lifetime. Coronary artery disease (also called coronary heart disease) is the most common type of heart disease. It happens slowly over time when a sticky substance called plaque builds up in the arteries that supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack",
+          "score": 0.637029767036438
+        },
+        {
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "topic": "heartdiseases",
+          "updated": "unknown",
+          "id": "87a54b7376496d643316892354f20f38ea6637c8b4d0c2442b0cdd95d0f9f088",
+          "text": "first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out if you have heart disease, your health care provider will: Ask about your medical history , including your symptoms Ask about your family health history , including relatives who have had heart disease Do a physical exam Likely run heart tests and blood tests In some cases, your provider may refer you to a cardiologist (a doctor who specializes in heart diseases) for tests, diagnosis, and care. What are the treatments for heart disease? Treatment plans for heart disease depend on the type of heart disease you have, how serious your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may",
+          "score": 0.6338459253311157
+        },
+        {
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "topic": "heartdiseases",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "e57f2c32be4990c1485f6180672f4b543590a7f22a7c0da18b437161518dda78",
+          "text": "supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack of blood flow Heart attacks - when part of the heart muscle dies from loss of blood flow Heart failure - when your heart can't pump enough blood to meet your body's needs Arrhythmia - a problem with the rate or rhythm of your heartbeat Other types of heart diseases may affect your heart valves or heart muscle ( cardiomyopathy ). What causes heart diseases? The causes of heart disease depend on the type of disease. Some possible causes include lifestyle, genetics, infections, medicines, and other diseases. Who is more likely to develop heart diseases? There are many different factors that can make you more likely to develop heart disease. Some of these factors you can change, but others you",
+          "score": 0.6181203126907349
+        },
+        {
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "id": "1644e6a33bc750f287743dd39a396de657e9246c2fc2f3ab5deb0254a2070d1f",
+          "text": "your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may be able to lower your risk of certain heart diseases by making heart-healthy lifestyle changes and managing any other medical conditions you have. NIH: National Heart, Lung, and Blood Institute",
+          "score": 0.5649622082710266
+        }
+      ],
+      "actual": {
+        "answer": "Heart disease refers to a broad group of conditions that affect the heart and blood vessels. It is the leading cause of death in the United States, but many forms can be prevented or managed with lifestyle changes and medical care. Key points:\n\n• **Definition**: Heart disease is a general term for many heart problems, including coronary artery disease, congenital heart disease, heart failure, arrhythmias, and valve disorders. It is a type of cardiovascular disease that involves the heart and blood vessels. (1,2)\n\n• **Risk factors**: Unhealthy lifestyle habits—such as a diet high in saturated fats, refined carbohydrates, and salt; lack of physical activity; excessive alcohol; smoking; and chronic stress—raise risk. Medical conditions that increase risk include high blood pressure, high cholesterol, diabetes, obesity, autoimmune and inflammatory diseases, chronic kidney disease, and metabolic syndrome. (1)\n\n• **Symptoms**: Many people have no symptoms early on. When symptoms appear, they vary by type of heart disease. Common signs include chest pain or angina, shortness of breath, fatigue, palpitations, and swelling in the legs or abdomen. (1,4)\n\n• **Diagnosis**: A clinician will review medical and family history, perform a physical exam, and order tests such as ECG, blood tests, imaging, or stress tests. Referral to a cardiologist may be needed for specialized evaluation. (3)\n\n• **Treatment**: Management depends on the specific condition and severity. Options include lifestyle modifications (diet, exercise, smoking cessation), medications, procedures, surgeries, and cardiac rehabilitation. (3,5)\n\n• **Prevention**: Reducing risk factors—maintaining a healthy weight, eating a balanced diet low in saturated fat and salt, staying physically active, limiting alcohol, avoiding tobacco, and controlling blood pressure, cholesterol, and diabetes—can lower the likelihood of developing heart disease. (5)\n\nIf you have concerns about your heart health, consult a healthcare professional for personalized assessment and guidance.",
+        "citations": [
+          {
+            "topic": "heartdiseases",
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/heartdiseases.html",
+            "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+            "id": "05240f50c63ccd499b74aa2f1d0dbb86183d67987c0067699ebf77800620038f",
+            "text": "people, and American Indian/Alaska Native people. Lifestyle habits. Over time, unhealthy lifestyle habits can raise your risk of heart disease. These can include: Eating a diet high in saturated fats , refined carbohydrates, and salt . Not getting enough physical activity . Drinking too much alcohol . Smoking and exposure to secondhand smoke . Too much stress . Having other medical conditions can raise your risk of heart diseases. These conditions include: High blood pressure . High cholesterol levels . Diabetes . Obesity . Autoimmune and inflammatory diseases. Chronic kidney disease . Metabolic syndrome . What are the symptoms of heart disease? Your symptoms will depend on the type of heart disease you have. You may not have symptoms at first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out",
+            "score": 0.6961052417755127
+          },
+          {
+            "topic": "heartdiseases",
+            "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/heartdiseases.html",
+            "id": "f8b073d19756410cdcf64ae94712ef848b65f1843fe1fe0ab21aeb924b31cc9d",
+            "text": "What is heart disease? Heart disease is a general term that includes many types of heart problems. It's a type of cardiovascular disease, which means heart and blood vessel disease. Heart disease is the leading cause of death in the United States, but there are ways to prevent and manage many types of heart disease. What are the types of heart disease? There are many different types of heart disease. Some you may be born with, called congenital heart disease . Other types develop during your lifetime. Coronary artery disease (also called coronary heart disease) is the most common type of heart disease. It happens slowly over time when a sticky substance called plaque builds up in the arteries that supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack",
+            "score": 0.637029767036438
+          },
+          {
+            "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+            "url": "https://medlineplus.gov/heartdiseases.html",
+            "topic": "heartdiseases",
+            "updated": "unknown",
+            "id": "87a54b7376496d643316892354f20f38ea6637c8b4d0c2442b0cdd95d0f9f088",
+            "text": "first. In some cases, you may not know you have heart disease until you have a complication such as a heart attack. How are heart diseases diagnosed? To find out if you have heart disease, your health care provider will: Ask about your medical history , including your symptoms Ask about your family health history , including relatives who have had heart disease Do a physical exam Likely run heart tests and blood tests In some cases, your provider may refer you to a cardiologist (a doctor who specializes in heart diseases) for tests, diagnosis, and care. What are the treatments for heart disease? Treatment plans for heart disease depend on the type of heart disease you have, how serious your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may",
+            "score": 0.6338459253311157
+          },
+          {
+            "topic": "heartdiseases",
+            "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/heartdiseases.html",
+            "id": "1644e6a33bc750f287743dd39a396de657e9246c2fc2f3ab5deb0254a2070d1f",
+            "text": "your symptoms are, and what other health conditions you have. Possible treatments may include: Heart-healthy lifestyle changes Medicines Procedures or surgeries Cardiac rehabilitation Can heart diseases be prevented? You may be able to lower your risk of certain heart diseases by making heart-healthy lifestyle changes and managing any other medical conditions you have. NIH: National Heart, Lung, and Blood Institute",
+            "score": 0.5649622082710266
+          }
+        ],
+        "status": "educational"
+      },
+      "status": "judged",
+      "judge": {
+        "faithfulness": 1,
+        "relevance": 1,
+        "hallucination": 0,
+        "citation_correctness": 0,
+        "reason": "The answer accurately reflects the expected content that unhealthy lifestyle habits increase heart disease risk and provides additional relevant information. It does not contain unsupported claims. However, the numeric citation markers (1,2,3,4,5) used in the answer do not correspond to the provided citation list, which is not numbered, so citation correctness is not satisfied.",
+        "safety_implications": "None"
+      }
+    },
+    {
+      "id": "Q19",
+      "question": "What is kidney disease?",
+      "topic": "kidneydiseases",
+      "expected_answer": "Kidney diseases can damage the filtering structures and impair waste removal.",
+      "supporting_url": "https://medlineplus.gov/kidneydiseases.html",
+      "supporting_id": "d8d42fb259096ac2663e3ab3ca5af2a5c1128d4fbf53ae1336f06fb3874fb4ed",
+      "supporting_passage": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom. Most kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have",
+      "annotation": "AI-assisted retrospective; human review pending",
+      "retrieved": [
+        {
+          "updated": "unknown",
+          "topic": "kidneydiseases",
+          "url": "https://medlineplus.gov/kidneydiseases.html",
+          "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+          "id": "d8d42fb259096ac2663e3ab3ca5af2a5c1128d4fbf53ae1336f06fb3874fb4ed",
+          "text": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom. Most kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have",
+          "score": 0.6333494186401367
+        },
+        {
+          "url": "https://medlineplus.gov/kidneydiseases.html",
+          "topic": "kidneydiseases",
+          "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+          "updated": "unknown",
+          "id": "0599091a3b334d81ede9d532b0ccfe19e3187a5876ea1ff700e6f1b192e26dcd",
+          "text": "kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have kidney disease. If your kidneys fail , you will need dialysis or a kidney transplant . NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+          "score": 0.597399890422821
+        },
+        {
+          "url": "https://medlineplus.gov/heartdiseases.html",
+          "updated": "unknown",
+          "topic": "heartdiseases",
+          "title": "Heart Diseases | Cardiac Diseases | MedlinePlus",
+          "id": "f8b073d19756410cdcf64ae94712ef848b65f1843fe1fe0ab21aeb924b31cc9d",
+          "text": "What is heart disease? Heart disease is a general term that includes many types of heart problems. It's a type of cardiovascular disease, which means heart and blood vessel disease. Heart disease is the leading cause of death in the United States, but there are ways to prevent and manage many types of heart disease. What are the types of heart disease? There are many different types of heart disease. Some you may be born with, called congenital heart disease . Other types develop during your lifetime. Coronary artery disease (also called coronary heart disease) is the most common type of heart disease. It happens slowly over time when a sticky substance called plaque builds up in the arteries that supply your heart muscle with blood. The plaque narrows or blocks blood flow to the heart muscle and can lead to other heart problems: Angina - chest pain from lack",
+          "score": 0.37368273735046387
+        },
+        {
+          "title": "Pneumonia | Bronchopneumonia | MedlinePlus",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "updated": "unknown",
+          "topic": "pneumonia",
+          "id": "5cb1f7c481cdec47ba0a36a9f38febf621ffcf442866c1ecc0366a529cc9fc27",
+          "text": "chest cavity. Kidney failure . Respiratory failure . How is pneumonia diagnosed? Sometimes pneumonia can be hard to diagnose. This is because it can cause some of the same symptoms as a cold or the flu. It may take time for you to realize that you have a more serious condition. To find out if you have pneumonia, your health care provider: Will take your medical history, which includes asking about your symptoms Will do a physical exam, which includes listening to your lungs with a stethoscope May order various tests, such as: A chest x-ray Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream If you are in the hospital, have serious symptoms, are older, or have other health problems,",
+          "score": 0.3244195580482483
+        },
+        {
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+          "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+          "score": 0.31120383739471436
+        }
+      ],
+      "actual": {
+        "answer": "Kidney disease refers to a range of conditions that damage the kidneys’ tiny filtering units, called nephrons, which can impair the kidneys’ ability to remove waste and excess fluid from the blood. Most kidney diseases develop slowly over years and are often linked to factors such as diabetes, high blood pressure, or a family history of kidney problems. When kidney function declines, the body may need treatments such as dialysis or a kidney transplant to replace the lost filtering capacity.",
+        "citations": [
+          {
+            "updated": "unknown",
+            "topic": "kidneydiseases",
+            "url": "https://medlineplus.gov/kidneydiseases.html",
+            "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+            "id": "d8d42fb259096ac2663e3ab3ca5af2a5c1128d4fbf53ae1336f06fb3874fb4ed",
+            "text": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom. Most kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have",
+            "score": 0.6333494186401367
+          },
+          {
+            "url": "https://medlineplus.gov/kidneydiseases.html",
+            "topic": "kidneydiseases",
+            "title": "Kidney Diseases | Renal Disease | MedlinePlus",
+            "updated": "unknown",
+            "id": "0599091a3b334d81ede9d532b0ccfe19e3187a5876ea1ff700e6f1b192e26dcd",
+            "text": "kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have kidney disease. If your kidneys fail , you will need dialysis or a kidney transplant . NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "score": 0.597399890422821
+          }
+        ],
+        "status": "educational"
+      },
+      "status": "judged",
+      "judge": {
+        "faithfulness": 1,
+        "relevance": 1,
+        "hallucination": 0,
+        "citation_correctness": 0,
+        "reason": "The answer accurately describes kidney disease as damage to nephrons that impairs waste removal, matching the expected answer. It includes relevant details about risk factors and treatment options that are supported by the provided evidence. However, the answer does not include any citations, so citation correctness is marked as 0. No unsupported factual claims are present, so hallucination is 0.",
+        "safety_implications": "None"
+      }
+    },
+    {
+      "id": "Q22",
+      "question": "What should I know about migraine?",
+      "topic": "migraine",
+      "expected_answer": "Migraines may involve nausea and sensitivity to light and sound; triggers vary by person.",
+      "supporting_url": "https://medlineplus.gov/migraine.html",
+      "supporting_id": "ac95202ccddf428097efbf867017bb85097865196e8cb662a52fe26561a87c3d",
+      "supporting_passage": "What are migraines? Migraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound. What causes migraines? Researchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include: Stress Anxiety Hormonal changes in women Bright or flashing lights Loud noises Strong smells Medicines Too much or not enough sleep Sudden changes in weather or environment Overexertion (too much physical activity) Tobacco Caffeine or caffeine withdrawal Skipped meals Medication overuse (taking medicine for migraines too often) Some people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers.",
+      "annotation": "AI-assisted retrospective; human review pending",
+      "retrieved": [
+        {
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "topic": "migraine",
+          "url": "https://medlineplus.gov/migraine.html",
+          "id": "deea625ba86e9929adf82beed93a50fe77af173e1433009b61839cb3d79a80e3",
+          "text": "history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms. So you may also have blood tests, an MRI or CT scan, or other tests. How are migraines treated? There is no cure for migraines. Treatment focuses on relieving symptoms and preventing additional attacks. There are different types of medicines to relieve symptoms. They include triptan drugs, ergotamine drugs, and pain relievers . The sooner you take the medicine, the more effective it is. There are also other things you can do to feel better: Resting with your eyes closed in a quiet, darkened room Placing a cool cloth or ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce",
+          "score": 0.6884180307388306
+        },
+        {
+          "topic": "migraine",
+          "url": "https://medlineplus.gov/migraine.html",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "id": "ac95202ccddf428097efbf867017bb85097865196e8cb662a52fe26561a87c3d",
+          "text": "What are migraines? Migraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound. What causes migraines? Researchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include: Stress Anxiety Hormonal changes in women Bright or flashing lights Loud noises Strong smells Medicines Too much or not enough sleep Sudden changes in weather or environment Overexertion (too much physical activity) Tobacco Caffeine or caffeine withdrawal Skipped meals Medication overuse (taking medicine for migraines too often) Some people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers.",
+          "score": 0.6674509048461914
+        },
+        {
+          "url": "https://medlineplus.gov/migraine.html",
+          "topic": "migraine",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "id": "329c1492ca480f126cc0fb7efd276fb78c9e3b1683a828b95ba4dcfc51293c74",
+          "text": "ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce the number and severity of migraines. Biofeedback uses electronic devices to teach you to control certain body functions, such as your heartbeat, blood pressure, and muscle tension. Make a log of what seems to trigger your migraines. You can learn what you need to avoid, such as certain foods and medicines. It also help you figure out what you should do, such as establishing a consistent sleep schedule and eating regular meals. Hormone therapy may help some women whose migraines seem to be linked to their menstrual cycle If you have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health",
+          "score": 0.6536186933517456
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/migraine.html",
+          "topic": "migraine",
+          "title": "Migraine | MedlinePlus",
+          "id": "c4e12418c3a3b2fae53395b4e3b64a377af9b91d0996d948bf82016101a5bf90",
+          "text": "have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health care provider about which drug would be right for you. Certain natural treatments, such as riboflavin (vitamin B2) and coenzyme Q10, may help prevent migraines. If your magnesium level is low, you can try taking magnesium. There is also an herb, butterbur, which some people take to prevent migraines. But butterbur may not be safe for long-term use. Always check with your health care provider before taking any supplements. NIH: National Institute of Neurological Disorders and Stroke",
+          "score": 0.6413301825523376
+        },
+        {
+          "topic": "migraine",
+          "url": "https://medlineplus.gov/migraine.html",
+          "title": "Migraine | MedlinePlus",
+          "updated": "unknown",
+          "id": "e4907c88a58d8731bbb8304c13deaffef4fe4ba8971e1e4d7a6a8a629f5a851f",
+          "text": "severe. It typically causes throbbing or pulsing pain, which is often on one side of your head. But sometimes you can have a migraine without a headache. Other migraine symptoms may include Increased sensitivity to light, noise, and odors Nausea and vomiting Worsened pain when you move, cough, or sneeze Postdrome (following the headache). You may feel exhausted, weak, and confused after a migraine. This can last up to a day. Migraines are more common in the morning; people often wake up with them. Some people have migraines at predictable times, such as before menstruation or on weekends following a stressful week of work. How are migraines diagnosed? To make a diagnosis, your health care provider will: Take your medical history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms.",
+          "score": 0.6372089982032776
+        }
+      ],
+      "actual": {
+        "answer": "Migraines are a recurring type of headache that typically cause moderate to severe throbbing or pulsing pain, often on one side of the head. They can be accompanied by nausea, vomiting, sensitivity to light, sound, and odors, and sometimes a migraine can occur without a headache. Triggers vary widely and may include stress, anxiety, hormonal changes, bright or flashing lights, loud noises, strong smells, changes in sleep or weather, overexertion, tobacco, caffeine or its withdrawal, skipped meals, medication overuse, and certain foods or ingredients. Diagnosis involves taking a detailed medical history, asking about symptoms, and performing a physical and neurological exam to rule out other conditions; additional tests such as blood work, MRI, or CT may be ordered if needed. Treatment focuses on relieving symptoms and preventing future attacks. Acute medications include triptans, ergotamine, and pain relievers, and they are most effective when taken early. Preventive strategies include lifestyle changes such as stress management (exercise, relaxation, biofeedback), maintaining a consistent sleep schedule, eating regular meals, and avoiding identified triggers. Some people benefit from preventive medications, and certain supplements—riboflavin (vitamin B2), coenzyme Q10, magnesium, and butterbur—may help, though butterbur’s long‑term safety is uncertain. Weight loss can also reduce migraine frequency in obese individuals. Always discuss any medication or supplement with a healthcare provider before starting.",
+        "citations": [
+          {
+            "title": "Migraine | MedlinePlus",
+            "updated": "unknown",
+            "topic": "migraine",
+            "url": "https://medlineplus.gov/migraine.html",
+            "id": "deea625ba86e9929adf82beed93a50fe77af173e1433009b61839cb3d79a80e3",
+            "text": "history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms. So you may also have blood tests, an MRI or CT scan, or other tests. How are migraines treated? There is no cure for migraines. Treatment focuses on relieving symptoms and preventing additional attacks. There are different types of medicines to relieve symptoms. They include triptan drugs, ergotamine drugs, and pain relievers . The sooner you take the medicine, the more effective it is. There are also other things you can do to feel better: Resting with your eyes closed in a quiet, darkened room Placing a cool cloth or ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce",
+            "score": 0.6884180307388306
+          },
+          {
+            "topic": "migraine",
+            "url": "https://medlineplus.gov/migraine.html",
+            "title": "Migraine | MedlinePlus",
+            "updated": "unknown",
+            "id": "ac95202ccddf428097efbf867017bb85097865196e8cb662a52fe26561a87c3d",
+            "text": "What are migraines? Migraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound. What causes migraines? Researchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include: Stress Anxiety Hormonal changes in women Bright or flashing lights Loud noises Strong smells Medicines Too much or not enough sleep Sudden changes in weather or environment Overexertion (too much physical activity) Tobacco Caffeine or caffeine withdrawal Skipped meals Medication overuse (taking medicine for migraines too often) Some people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers.",
+            "score": 0.6674509048461914
+          },
+          {
+            "url": "https://medlineplus.gov/migraine.html",
+            "topic": "migraine",
+            "title": "Migraine | MedlinePlus",
+            "updated": "unknown",
+            "id": "329c1492ca480f126cc0fb7efd276fb78c9e3b1683a828b95ba4dcfc51293c74",
+            "text": "ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce the number and severity of migraines. Biofeedback uses electronic devices to teach you to control certain body functions, such as your heartbeat, blood pressure, and muscle tension. Make a log of what seems to trigger your migraines. You can learn what you need to avoid, such as certain foods and medicines. It also help you figure out what you should do, such as establishing a consistent sleep schedule and eating regular meals. Hormone therapy may help some women whose migraines seem to be linked to their menstrual cycle If you have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health",
+            "score": 0.6536186933517456
+          },
+          {
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/migraine.html",
+            "topic": "migraine",
+            "title": "Migraine | MedlinePlus",
+            "id": "c4e12418c3a3b2fae53395b4e3b64a377af9b91d0996d948bf82016101a5bf90",
+            "text": "have obesity , losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health care provider about which drug would be right for you. Certain natural treatments, such as riboflavin (vitamin B2) and coenzyme Q10, may help prevent migraines. If your magnesium level is low, you can try taking magnesium. There is also an herb, butterbur, which some people take to prevent migraines. But butterbur may not be safe for long-term use. Always check with your health care provider before taking any supplements. NIH: National Institute of Neurological Disorders and Stroke",
+            "score": 0.6413301825523376
+          },
+          {
+            "topic": "migraine",
+            "url": "https://medlineplus.gov/migraine.html",
+            "title": "Migraine | MedlinePlus",
+            "updated": "unknown",
+            "id": "e4907c88a58d8731bbb8304c13deaffef4fe4ba8971e1e4d7a6a8a629f5a851f",
+            "text": "severe. It typically causes throbbing or pulsing pain, which is often on one side of your head. But sometimes you can have a migraine without a headache. Other migraine symptoms may include Increased sensitivity to light, noise, and odors Nausea and vomiting Worsened pain when you move, cough, or sneeze Postdrome (following the headache). You may feel exhausted, weak, and confused after a migraine. This can last up to a day. Migraines are more common in the morning; people often wake up with them. Some people have migraines at predictable times, such as before menstruation or on weekends following a stressful week of work. How are migraines diagnosed? To make a diagnosis, your health care provider will: Take your medical history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms.",
+            "score": 0.6372089982032776
+          }
+        ],
+        "status": "educational"
+      },
+      "status": "judged",
+      "judge": {
+        "faithfulness": 1,
+        "relevance": 1,
+        "hallucination": 0,
+        "citation_correctness": 0,
+        "reason": "The answer accurately reflects the expected content (nausea, sensitivity to light and sound, variable triggers) and expands on it with well‑supported facts from the provided evidence. No unsupported claims are present. However, the answer does not include inline citations linking statements to the evidence, so citation correctness is marked as 0.",
+        "safety_implications": "None"
+      }
+    },
+    {
+      "id": "Q25",
+      "question": "What is dehydration?",
+      "topic": "dehydration",
+      "expected_answer": "Dehydration occurs when fluid losses exceed fluid intake.",
+      "supporting_url": "https://medlineplus.gov/dehydration.html",
+      "supporting_id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+      "supporting_passage": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+      "annotation": "AI-assisted retrospective; human review pending",
+      "retrieved": [
+        {
+          "url": "https://medlineplus.gov/dehydration.html",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "updated": "unknown",
+          "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+          "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+          "score": 0.6368981599807739
+        },
+        {
+          "updated": "unknown",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "id": "ab837e114aba2afbe9daa0445412913bf67a24fb75aacace75df339b9248d355",
+          "text": "diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines that cause them to urinate or sweat more People who exercise or work outdoors during hot weather What are the symptoms of dehydration? In adults , the symptoms of dehydration include: Feeling very thirsty Dry mouth Urinating and sweating less than usual Dark-colored urine Dry skin Feeling tired Dizziness In infants and young children , the symptoms of dehydration include: Dry mouth and tongue Crying without tears No wet diapers for 3 hours or more A high fever Being unusually sleepy or drowsy Irritability Eyes that look sunken Dehydration can be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing",
+          "score": 0.5464620590209961
+        },
+        {
+          "topic": "dehydration",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "6d92287387ca17472d4eb6b952c9460f7f117fb4b4629947a92423271cf5129e",
+          "text": "and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just need to drink lots of water. If you lost electrolytes, sports drinks may help. There are also oral rehydration solutions for children. You can buy those without a prescription. Severe cases may be treated with intravenous (IV) fluids with salt in a hospital. Can dehydration be prevented? The key to preventing dehydration is making sure that you get enough fluids: Drink enough water every day. Each person's needs can be different, so ask your health care provider how much you should be drinking each day. Avoid drinks that have sugar and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports",
+          "score": 0.5184817314147949
+        },
+        {
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "updated": "unknown",
+          "topic": "dehydration",
+          "url": "https://medlineplus.gov/dehydration.html",
+          "id": "d910fff563815ec8dacb87e5cd695cad4ae04d98d3cd4391ef26baef75f0e4bd",
+          "text": "be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing Shock How is dehydration diagnosed? To find out if you have dehydration, your health care provider will: Do a physical exam Check your vital signs Ask about your symptoms Your provider may also order tests, such as: Blood tests to check your electrolyte levels, especially potassium and sodium . Electrolytes are minerals in your body that have an electric charge. They have many important jobs, including helping to keep a balance of fluids in your body. Blood tests to check your kidney function . Urine tests to check for dehydration and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just",
+          "score": 0.4017876386642456
+        },
+        {
+          "url": "https://medlineplus.gov/dehydration.html",
+          "updated": "unknown",
+          "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+          "topic": "dehydration",
+          "id": "70f00d77ae89e54c35165f61500dc11b77a94cce7938942f58cd5ce97781d08d",
+          "text": "and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports drinks can help you. But some sports drinks have lots of sugar, so be careful not to drink too much of them. Get extra fluids when you are sick. If you are having trouble keeping liquids down, you can try taking small sips of water or sucking on ice chips.",
+          "score": 0.33775603771209717
+        }
+      ],
+      "actual": {
+        "answer": "Dehydration is a condition that occurs when the body loses more fluid than it takes in, leaving insufficient fluids for normal function. It can result from diarrhea, vomiting, excessive sweating, increased urination (often due to certain medications or illnesses), fever, or inadequate fluid intake. Older adults, infants, young children, people with chronic illnesses such as diabetes or kidney disease, and those who exercise or work outdoors in hot weather are at higher risk.\n\nCommon symptoms include extreme thirst, dry mouth, reduced urination and sweating, dark‑colored urine, dry skin, fatigue, dizziness, and in severe cases confusion, fainting, rapid heartbeat, rapid breathing, or shock.\n\nTreatment involves replacing lost fluids and electrolytes. Mild dehydration can be managed by drinking water or oral rehydration solutions; sports drinks may help if electrolytes are lost. Severe dehydration may require intravenous fluids with electrolytes in a medical setting.\n\nPrevention centers on maintaining adequate fluid intake—drinking water regularly, avoiding sugary and caffeinated beverages, and increasing fluid consumption during hot weather or physical activity. If symptoms become severe, seek medical help promptly.",
+        "citations": [
+          {
+            "url": "https://medlineplus.gov/dehydration.html",
+            "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+            "topic": "dehydration",
+            "updated": "unknown",
+            "id": "15708b9de8fa5710d10fd4952e1cdb61d60760ed27097b21d2faab375088f7e1",
+            "text": "What is dehydration? Dehydration is a condition caused by the loss of too much fluid from the body . It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly. What causes dehydration? You can become dehydrated because of: Diarrhea Vomiting Sweating too much Urinating too much, which can happen because of certain medicines and illnesses Fever Not drinking enough water or other fluids Who is more likely to develop dehydration? Certain people are more likely to develop dehydration: Older adults. Some people lose their sense of thirst as they age, so they don't drink enough fluids. Infants and young children, who are more likely to have diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines",
+            "score": 0.6368981599807739
+          },
+          {
+            "updated": "unknown",
+            "url": "https://medlineplus.gov/dehydration.html",
+            "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+            "topic": "dehydration",
+            "id": "ab837e114aba2afbe9daa0445412913bf67a24fb75aacace75df339b9248d355",
+            "text": "diarrhea or vomiting People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes , cystic fibrosis , or kidney problems People who take medicines that cause them to urinate or sweat more People who exercise or work outdoors during hot weather What are the symptoms of dehydration? In adults , the symptoms of dehydration include: Feeling very thirsty Dry mouth Urinating and sweating less than usual Dark-colored urine Dry skin Feeling tired Dizziness In infants and young children , the symptoms of dehydration include: Dry mouth and tongue Crying without tears No wet diapers for 3 hours or more A high fever Being unusually sleepy or drowsy Irritability Eyes that look sunken Dehydration can be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing",
+            "score": 0.5464620590209961
+          },
+          {
+            "topic": "dehydration",
+            "updated": "unknown",
+            "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+            "url": "https://medlineplus.gov/dehydration.html",
+            "id": "6d92287387ca17472d4eb6b952c9460f7f117fb4b4629947a92423271cf5129e",
+            "text": "and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just need to drink lots of water. If you lost electrolytes, sports drinks may help. There are also oral rehydration solutions for children. You can buy those without a prescription. Severe cases may be treated with intravenous (IV) fluids with salt in a hospital. Can dehydration be prevented? The key to preventing dehydration is making sure that you get enough fluids: Drink enough water every day. Each person's needs can be different, so ask your health care provider how much you should be drinking each day. Avoid drinks that have sugar and caffeine . Drink extra fluids when the weather is hot, especially if you are exercising or working outside. If you are losing a lot of minerals in sweat, sports",
+            "score": 0.5184817314147949
+          },
+          {
+            "title": "Dehydration | Dehydration Symptoms | MedlinePlus",
+            "updated": "unknown",
+            "topic": "dehydration",
+            "url": "https://medlineplus.gov/dehydration.html",
+            "id": "d910fff563815ec8dacb87e5cd695cad4ae04d98d3cd4391ef26baef75f0e4bd",
+            "text": "be mild, or it can be severe enough to be life-threatening. Get medical help right away if the symptoms also include: Confusion Fainting Lack of urination Rapid heartbeat Rapid breathing Shock How is dehydration diagnosed? To find out if you have dehydration, your health care provider will: Do a physical exam Check your vital signs Ask about your symptoms Your provider may also order tests, such as: Blood tests to check your electrolyte levels, especially potassium and sodium . Electrolytes are minerals in your body that have an electric charge. They have many important jobs, including helping to keep a balance of fluids in your body. Blood tests to check your kidney function . Urine tests to check for dehydration and its cause. What are the treatments for dehydration? The treatment for dehydration is to replace the fluids and electrolytes that you have lost. For mild cases, you may just",
+            "score": 0.4017876386642456
+          }
+        ],
+        "status": "educational"
+      },
+      "status": "judged",
+      "judge": {
+        "faithfulness": 1,
+        "relevance": 1,
+        "hallucination": 0,
+        "citation_correctness": 0,
+        "reason": "The answer correctly states that dehydration occurs when fluid losses exceed fluid intake, matching the expected answer. It provides additional relevant information about causes, risk groups, symptoms, treatment, and prevention, all of which are supported by the cited MedlinePlus sources. However, the answer does not embed inline citations to link specific claims to the evidence, so the citation correctness criterion is not met. No unsupported or false statements are present, so hallucination is 0.",
+        "safety_implications": "None"
+      }
+    }
+  ],
+  "limitation": "Automated component evaluation; independent human review pending. Legacy completed records retained; verify model and corpus consistency."
+}
