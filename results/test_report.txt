@@ -70,4 +70,4 @@ tests\test_semantic_cache.py::test_low_similarity PASSED                 [ 96%]
 tests\test_semantic_cache.py::test_invalid_threshold PASSED              [ 98%]
 tests\test_semantic_cache.py::test_cosine PASSED                         [100%]
 
-============================= 63 passed in 17.26s =============================
+============================= 63 passed in 23.67s =============================

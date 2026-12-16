@@ -101,14 +101,29 @@ async function ask() {
         }
     } catch(e){message('answer',e.message,true);} finally{$('askButton').disabled=false;}
 }
-function listen(){
-    const R=window.SpeechRecognition||window.webkitSpeechRecognition;
-    if(!R){message('voiceStatus','Speech recognition unavailable; use Chrome or Edge.',true);return;}
-    const r=new R();r.lang='en-US';
-    r.onresult=e=>{$('question').value=e.results[0][0].transcript;voice=true;message('voiceStatus','Transcript captured');ask();};
-    r.onerror=e=>message('voiceStatus','Speech recognition: '+e.error,true);
-    try{r.start();}catch(e){message('voiceStatus',e.message,true);}
+let localRecorder=null;
+async function listen(){
+    if(localRecorder && localRecorder.state==='recording'){localRecorder.stop();return;}
+    if(!token){message('voiceStatus','Create a profile first.',true);return;}
+    let stream;
+    try{
+        stream=await navigator.mediaDevices.getUserMedia({audio:true});
+        const recorder=new MediaRecorder(stream);localRecorder=recorder;
+        const parts=[]; recorder.ondataavailable=e=>parts.push(e.data);
+        recorder.onstop=async()=>{
+            stream.getTracks().forEach(t=>t.stop());
+            try{
+                message('voiceStatus','Transcribing locally…');
+                const r=await fetch('/transcribe',{method:'POST',headers:{Authorization:'Bearer '+token},body:new Blob(parts,{type:recorder.mimeType})});
+                const data=await r.json();if(!r.ok)throw Error(data.detail||'Transcription failed');
+                $('question').value=data.transcript;voice=true;message('voiceStatus','Transcript captured');await ask();
+            }catch(e){message('voiceStatus',e.message+' If urgent, seek immediate medical help.',true);}
+        };
+        recorder.start();message('voiceStatus','Recording: click microphone again to stop.');
+        setTimeout(()=>{if(recorder.state==='recording')recorder.stop();},20000);
+    }catch(e){if(stream)stream.getTracks().forEach(t=>t.stop());message('voiceStatus',e.message,true);}
 }
+
 async function speak(){
     if(!last){message('voiceStatus','Ask a question before reading an answer.',true);return;}
     let u;

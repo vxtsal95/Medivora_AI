@@ -1,0 +1,148 @@
+{
+  "engine": "Faster-Whisper CPU INT8",
+  "n": 12,
+  "wer": 0.3023255813953488,
+  "cer": 0.10545454545454545,
+  "exact_matches": 9,
+  "samples": [
+    {
+      "filename": "Q01.wav",
+      "reference": "What is diabetes?",
+      "medical_terms": "diabetes",
+      "transcript": "What is diabetes?",
+      "duration_seconds": 1.6263125,
+      "latency_seconds": 17.397,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q02.wav",
+      "reference": "What is hypertension?",
+      "medical_terms": "hypertension",
+      "transcript": "What is hypertension?",
+      "duration_seconds": 1.879375,
+      "latency_seconds": 1.901,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q03.wav",
+      "reference": "Explain cardiovascular disease.",
+      "medical_terms": "cardiovascular disease",
+      "transcript": "X-Plane Cardiomascular Disease",
+      "duration_seconds": 2.8254375,
+      "latency_seconds": 2.038,
+      "wer": 1.0,
+      "cer": 0.16666666666666666,
+      "missing_terms": [
+        "cardiovascular disease"
+      ]
+    },
+    {
+      "filename": "Q04.wav",
+      "reference": "What are the symptoms of anemia?",
+      "medical_terms": "anemia",
+      "transcript": "What are the simps of an e-meer?",
+      "duration_seconds": 2.2865,
+      "latency_seconds": 1.919,
+      "wer": 0.6666666666666666,
+      "cer": 0.2903225806451613,
+      "missing_terms": [
+        "anemia"
+      ]
+    },
+    {
+      "filename": "Q05.wav",
+      "reference": "What is bronchial asthma?",
+      "medical_terms": "bronchial asthma",
+      "transcript": "What is bronchial asthma?",
+      "duration_seconds": 1.9073125,
+      "latency_seconds": 1.988,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q06.wav",
+      "reference": "Explain hypothyroidism.",
+      "medical_terms": "hypothyroidism",
+      "transcript": "explain hypothyroidism.",
+      "duration_seconds": 2.325125,
+      "latency_seconds": 1.933,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q07.wav",
+      "reference": "What is pneumonia?",
+      "medical_terms": "pneumonia",
+      "transcript": "What is pneumonia?",
+      "duration_seconds": 1.4751875,
+      "latency_seconds": 2.004,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q08.wav",
+      "reference": "What is cholesterol?",
+      "medical_terms": "cholesterol",
+      "transcript": "What is cholesterol?",
+      "duration_seconds": 1.67175,
+      "latency_seconds": 2.023,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q09.wav",
+      "reference": "What is hypoglycemia?",
+      "medical_terms": "hypoglycemia",
+      "transcript": "What is hypoglycemia?",
+      "duration_seconds": 1.929625,
+      "latency_seconds": 2.0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q10.wav",
+      "reference": "What is osteoporosis?",
+      "medical_terms": "osteoporosis",
+      "transcript": "What in us did I borrow this?",
+      "duration_seconds": 1.9631875,
+      "latency_seconds": 1.954,
+      "wer": 2.0,
+      "cer": 0.75,
+      "missing_terms": [
+        "osteoporosis"
+      ]
+    },
+    {
+      "filename": "Q11.wav",
+      "reference": "I have severe chest pain.",
+      "medical_terms": "chest pain",
+      "transcript": "I have severe chest pain.",
+      "duration_seconds": 2.192125,
+      "latency_seconds": 2.109,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    },
+    {
+      "filename": "Q12.wav",
+      "reference": "I am having difficulty breathing.",
+      "medical_terms": "difficulty breathing",
+      "transcript": "I am having difficulty breathing.",
+      "duration_seconds": 2.401,
+      "latency_seconds": 2.092,
+      "wer": 0.0,
+      "cer": 0.0,
+      "missing_terms": []
+    }
+  ],
+  "limitation": "Review missing terms, substitutions and potential safety impact manually."
+}
